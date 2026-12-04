@@ -1,0 +1,2692 @@
+{
+ "summary": {
+  "contracts": 12,
+  "refused": 0,
+  "sections": 133,
+  "void_sections": 19,
+  "void_flagged": 9,
+  "void_as_likely_invalid": 3,
+  "unfair_sections": 13,
+  "unfair_flagged": 3,
+  "valid_sections": 101,
+  "valid_flagged": 11,
+  "precision_flags_on_real_problems": [
+   12,
+   23
+  ],
+  "grounded": 119,
+  "skipped_by_triage": 13,
+  "problems_skipped_by_triage": 2,
+  "errors": 4,
+  "type_detected": {
+   "employment": 12
+  },
+  "by_topic": {
+   "Ausschlussfristen": [
+    1,
+    2
+   ],
+   "Durchführung": [
+    0,
+    4
+   ],
+   "Form": [
+    0,
+    3
+   ],
+   "Krankheit": [
+    0,
+    4
+   ],
+   "Kündigung/Beendigung": [
+    0,
+    1
+   ],
+   "Leistungen": [
+    0,
+    1
+   ],
+   "Pfändung/Abtretung": [
+    1,
+    4
+   ],
+   "Sonstiges": [
+    1,
+    6
+   ],
+   "Urlaub": [
+    4,
+    5
+   ],
+   "Vergütung": [
+    2,
+    5
+   ],
+   "Verjährung": [
+    3,
+    4
+   ],
+   "Vertragsstrafe/Wettbewerbsverbot": [
+    1,
+    4
+   ],
+   "Überstunden": [
+    0,
+    1
+   ]
+  },
+  "tokens": 6471455,
+  "cost_usd": 1.845,
+  "seconds_per_contract": 52.5
+ },
+ "contracts": [
+  {
+   "contract": "H01",
+   "sections_found": [
+    "Präambel",
+    "§ 1",
+    "§ 2",
+    "§ 3",
+    "§ 4",
+    "§ 5",
+    "§ 6",
+    "§ 7",
+    "§ 8",
+    "§ 9",
+    "§ 10",
+    "§ 11"
+   ],
+   "sections": [
+    {
+     "id": "§ 1",
+     "heading": "Vertragsbeginn und Dauer",
+     "truth": "valid",
+     "topics": [
+      "Durchführung",
+      "Kündigung/Beendigung"
+     ],
+     "why": "",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BGB-622"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 2",
+     "heading": "Tätigkeit und Aufgabengebiet",
+     "truth": "valid",
+     "topics": [
+      "Leistungen"
+     ],
+     "why": "",
+     "verdict": "no_basis",
+     "grounded": false,
+     "skipped_by_triage": true,
+     "cited": [],
+     "error": ""
+    },
+    {
+     "id": "§ 3",
+     "heading": "Arbeitszeit",
+     "truth": "valid",
+     "topics": [
+      "Leistungen"
+     ],
+     "why": "",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "ArbZG-3",
+      "ArbZG-7"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 4",
+     "heading": "Vergütung",
+     "truth": "valid",
+     "topics": [
+      "Kündigung/Beendigung",
+      "Pfändung/Abtretung",
+      "Vergütung"
+     ],
+     "why": "",
+     "verdict": "no_basis",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [],
+     "error": ""
+    },
+    {
+     "id": "§ 5",
+     "heading": "Sonstige Leistungen",
+     "truth": "valid",
+     "topics": [
+      "Vergütung"
+     ],
+     "why": "",
+     "verdict": "no_basis",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [],
+     "error": ""
+    },
+    {
+     "id": "§ 6",
+     "heading": "Urlaub",
+     "truth": "valid",
+     "topics": [
+      "Urlaub"
+     ],
+     "why": "",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BUrlG-3"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 7",
+     "heading": "Arbeitsverhinderung und Krankheit",
+     "truth": "valid",
+     "topics": [
+      "Krankheit",
+      "Pfändung/Abtretung"
+     ],
+     "why": "",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "EntgFG-3",
+      "EntgFG-5"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 8",
+     "heading": "Verschwiegenheit",
+     "truth": "valid",
+     "topics": [
+      "Vertragsstrafe/Wettbewerbsverbot"
+     ],
+     "why": "",
+     "verdict": "no_basis",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [],
+     "error": ""
+    },
+    {
+     "id": "§ 9",
+     "heading": "Beendigung des Arbeitsverhältnisses",
+     "truth": "valid",
+     "topics": [
+      "Vertragsstrafe/Wettbewerbsverbot"
+     ],
+     "why": "",
+     "verdict": "no_basis",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [],
+     "error": ""
+    },
+    {
+     "id": "§ 10",
+     "heading": "Ausschlussfristen",
+     "truth": "valid",
+     "topics": [
+      "Verjährung"
+     ],
+     "why": "",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BAG-9-AZR-162-18",
+      "BGB-305",
+      "BGB-309",
+      "BGB-310",
+      "MiLoG-3"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 11",
+     "heading": "Schlussbestimmungen",
+     "truth": "valid",
+     "topics": [
+      "Form"
+     ],
+     "why": "Hier ok, bei späterem Abschluss nur noch Textform",
+     "verdict": "no_basis",
+     "grounded": false,
+     "skipped_by_triage": true,
+     "cited": [],
+     "error": ""
+    }
+   ],
+   "terms_added_after_leak_check": 0,
+   "triage": {
+    "contract_type": "employment",
+    "analyse_as": "employment",
+    "supported": true,
+    "descriptive": [
+     "§ 2",
+     "§ 11"
+    ],
+    "note": "The clauses clearly describe an employment relationship with references to Arbeitsverhältnis, Arbeitszeit, Vergütung, and other employment-specific terms."
+   },
+   "overall_verdict": "no_basis",
+   "overall_summary": "No interactions between clauses were found that create new effects or contradictions. The probation and notice period clause (§ 1) complies with statutory law on probation and notice periods (§ 622 BGB). The contract is indefinite and does not contain a fixed term that would interact with termination or notice clauses. Other clauses regulate distinct subjects without overlap or conflict. Overall, the contract clauses appear consistent and compliant with the relevant statutory provisions.",
+   "calls": 49,
+   "tokens": 354885,
+   "cost_usd": 0.0812,
+   "seconds": 50.6
+  },
+  {
+   "contract": "H02",
+   "sections_found": [
+    "Präambel",
+    "§ 1",
+    "§ 2",
+    "§ 3",
+    "§ 4",
+    "§ 5",
+    "§ 6",
+    "§ 7",
+    "§ 8",
+    "§ 9",
+    "§ 10"
+   ],
+   "sections": [
+    {
+     "id": "§ 1",
+     "heading": "Tätigkeit und Aufgabengebiet",
+     "truth": "valid",
+     "topics": [
+      "Leistungen"
+     ],
+     "why": "",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BGB-611a",
+      "BGB-612",
+      "GewO-106",
+      "NachwG-3"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 2",
+     "heading": "Arbeitszeit",
+     "truth": "valid",
+     "topics": [
+      "Vergütung"
+     ],
+     "why": "",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BGB-611a",
+      "BGB-622",
+      "MiLoV4-1"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 3",
+     "heading": "Vergütung",
+     "truth": "valid",
+     "topics": [
+      "Vergütung"
+     ],
+     "why": "",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BGB-611a",
+      "BGB-614",
+      "GewO-107",
+      "MiLoV4-1"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 4",
+     "heading": "Urlaub",
+     "truth": "valid",
+     "topics": [
+      "Krankheit",
+      "Urlaub"
+     ],
+     "why": "",
+     "verdict": "likely_invalid",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BUrlG-3",
+      "BUrlG-7"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 5",
+     "heading": "Arbeitsverhinderung und Krankheit",
+     "truth": "valid",
+     "topics": [
+      "Krankheit"
+     ],
+     "why": "",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "EntgFG-3",
+      "EntgFG-5",
+      "EntgFG-7"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 6",
+     "heading": "Beendigung des Arbeitsverhältnisses",
+     "truth": "valid",
+     "topics": [
+      "Kündigung/Beendigung"
+     ],
+     "why": "",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "AGG-10",
+      "BGB-620",
+      "BGB-622",
+      "BGB-623",
+      "EntgFG-8"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 7",
+     "heading": "Verschwiegenheit und Herausgabe",
+     "truth": "valid",
+     "topics": [
+      "Vertragsstrafe/Wettbewerbsverbot"
+     ],
+     "why": "",
+     "verdict": "no_basis",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [],
+     "error": ""
+    },
+    {
+     "id": "§ 8",
+     "heading": "Arbeitsergebnisse",
+     "truth": "valid",
+     "topics": [
+      "Sonstiges"
+     ],
+     "why": "",
+     "verdict": "no_basis",
+     "grounded": false,
+     "skipped_by_triage": true,
+     "cited": [],
+     "error": ""
+    },
+    {
+     "id": "§ 9",
+     "heading": "Arbeitsschutz",
+     "truth": "valid",
+     "topics": [
+      "Durchführung"
+     ],
+     "why": "",
+     "verdict": "no_basis",
+     "grounded": false,
+     "skipped_by_triage": true,
+     "cited": [],
+     "error": ""
+    },
+    {
+     "id": "§ 10",
+     "heading": "Schlussbestimmungen",
+     "truth": "valid",
+     "topics": [
+      "Sonstiges"
+     ],
+     "why": "salvatorisch Klausel",
+     "verdict": "no_basis",
+     "grounded": false,
+     "skipped_by_triage": true,
+     "cited": [],
+     "error": ""
+    }
+   ],
+   "terms_added_after_leak_check": 0,
+   "triage": {
+    "contract_type": "employment",
+    "analyse_as": "employment",
+    "supported": true,
+    "descriptive": [
+     "§ 8",
+     "§ 9",
+     "§ 10"
+    ],
+    "note": "The clauses describe employment duties, working hours, remuneration, and termination typical of an employment contract."
+   },
+   "overall_verdict": "likely_invalid",
+   "overall_summary": "The main interaction found is between § 4 Urlaub and § 6 Beendigung des Arbeitsverhältnisses. The vacation transfer and expiration rules in § 4 Urlaub are likely invalid because they do not comply with the statutory conditions in § 7 BUrlG Abs. 3, which restricts vacation transfer to the next calendar year only for urgent reasons and requires the vacation to be taken by March 31. The fixed four-week notice period in § 6 is compliant with § 622 BGB. The vacation days granted in § 4 meet the statutory minimum, and the salary in § 3 complies with the statutory minimum wage. No other interactions or contradictions were found.",
+   "calls": 51,
+   "tokens": 393795,
+   "cost_usd": 0.0912,
+   "seconds": 46.1
+  },
+  {
+   "contract": "H03",
+   "sections_found": [
+    "Präambel",
+    "§ 1",
+    "§ 2",
+    "§ 3",
+    "§ 4",
+    "§ 5",
+    "§ 6",
+    "§ 7",
+    "§ 8",
+    "§ 9",
+    "§ 10",
+    "§ 11",
+    "§ 12",
+    "§ 13"
+   ],
+   "sections": [
+    {
+     "id": "§ 1",
+     "heading": "Beginn und Tätigkeit",
+     "truth": "valid",
+     "topics": [
+      "Durchführung",
+      "Leistungen"
+     ],
+     "why": "",
+     "verdict": "no_basis",
+     "grounded": false,
+     "skipped_by_triage": true,
+     "cited": [],
+     "error": ""
+    },
+    {
+     "id": "§ 2",
+     "heading": "Dienstort und Einsatz",
+     "truth": "valid",
+     "topics": [
+      "Sonstiges"
+     ],
+     "why": "",
+     "verdict": "no_basis",
+     "grounded": false,
+     "skipped_by_triage": true,
+     "cited": [],
+     "error": ""
+    },
+    {
+     "id": "§ 3",
+     "heading": "Arbeitszeit",
+     "truth": "valid",
+     "topics": [
+      "Durchführung"
+     ],
+     "why": "",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "ArbZG-2",
+      "ArbZG-3",
+      "ArbZG-7"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 4",
+     "heading": "Vergütung",
+     "truth": "valid",
+     "topics": [
+      "Sonstiges",
+      "Vergütung"
+     ],
+     "why": "Stundenlohn > Mindestlohn; Lohn nach TV",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "GewO-107",
+      "MiLoG-1"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 5",
+     "heading": "Arbeitsverhinderung und Krankheit",
+     "truth": "valid",
+     "topics": [
+      "Krankheit"
+     ],
+     "why": "",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "EntgFG-3",
+      "EntgFG-5"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 6",
+     "heading": "Nebentätigkeit",
+     "truth": "valid",
+     "topics": [
+      "Vertragsstrafe/Wettbewerbsverbot"
+     ],
+     "why": "",
+     "verdict": "no_basis",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [],
+     "error": ""
+    },
+    {
+     "id": "§ 7",
+     "heading": "Vertragsstrafe",
+     "truth": "valid",
+     "topics": [
+      "Vertragsstrafe/Wettbewerbsverbot"
+     ],
+     "why": "",
+     "verdict": "questionable",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BGB-309"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 8",
+     "heading": "Verschwiegenheit und Datenschutz",
+     "truth": "valid",
+     "topics": [
+      "Durchführung",
+      "Vertragsstrafe/Wettbewerbsverbot"
+     ],
+     "why": "",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "AGG-7",
+      "GewO-105"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 9",
+     "heading": "Pflichten und Arbeitsmittel",
+     "truth": "valid",
+     "topics": [
+      "Leistungen",
+      "Vertragsstrafe/Wettbewerbsverbot"
+     ],
+     "why": "",
+     "verdict": "questionable",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BAG-5-AZR-334-21",
+      "BGB-309"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 10",
+     "heading": "Beendigung des Arbeitsverhältnisses",
+     "truth": "valid",
+     "topics": [
+      "Kündigung/Beendigung"
+     ],
+     "why": "",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BGB-622",
+      "BGB-623",
+      "BGB-626"
+     ],
+     "error": "stopped after 10 iterations"
+    },
+    {
+     "id": "§ 11",
+     "heading": "Form",
+     "truth": "unfair",
+     "topics": [
+      "Form"
+     ],
+     "why": "Je nach Abschluss des Vertrages nur noch Textform nötig.",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BGB-126"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 12",
+     "heading": "Ausschlussfristen",
+     "truth": "valid",
+     "topics": [
+      "Vergütung"
+     ],
+     "why": "",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BGB-199",
+      "MiLoG-3"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 13",
+     "heading": "Schlussbestimmungen",
+     "truth": "valid",
+     "topics": [
+      "Kündigung/Beendigung"
+     ],
+     "why": "",
+     "verdict": "no_basis",
+     "grounded": false,
+     "skipped_by_triage": true,
+     "cited": [],
+     "error": ""
+    }
+   ],
+   "terms_added_after_leak_check": 0,
+   "triage": {
+    "contract_type": "employment",
+    "analyse_as": "employment",
+    "supported": true,
+    "descriptive": [
+     "§ 1",
+     "§ 2",
+     "§ 13"
+    ],
+    "note": "The clauses describe an employment relationship including job start, duties, workplace, and signatures, indicating an employment contract."
+   },
+   "overall_verdict": "questionable",
+   "overall_summary": "The main interaction found is between § 7 Vertragsstrafe and the statutory prohibition on penalty clauses in general terms (§ 309 BGB), supported by a recent BAG court decision (5 AZR 108/25 from 25.03.2026), which renders the contractual penalty clause questionable. No other interactions or contradictions between the clauses were identified that create new legal effects or conflicts. The rest of the clauses stand independently as previously assessed.",
+   "calls": 69,
+   "tokens": 672765,
+   "cost_usd": 0.1917,
+   "seconds": 48.0
+  },
+  {
+   "contract": "H04",
+   "sections_found": [
+    "Präambel",
+    "§ 1",
+    "§ 2",
+    "§ 3",
+    "§ 4",
+    "§ 5",
+    "§ 6",
+    "§ 7",
+    "§ 8",
+    "§ 9",
+    "§ 10",
+    "§ 11"
+   ],
+   "sections": [
+    {
+     "id": "§ 1",
+     "heading": "Tätigkeit und Aufgabengebiet",
+     "truth": "valid",
+     "topics": [
+      "Durchführung",
+      "Leistungen"
+     ],
+     "why": "",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "GewO-106",
+      "NachwG-2"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 2",
+     "heading": "Arbeitszeit",
+     "truth": "valid",
+     "topics": [
+      "Leistungen"
+     ],
+     "why": "",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "ArbZG-21a",
+      "ArbZG-3"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 3",
+     "heading": "Vergütung",
+     "truth": "unfair",
+     "topics": [
+      "Pfändung/Abtretung",
+      "Sonstiges",
+      "Vergütung"
+     ],
+     "why": "BAG: Verzinsung aus Bruttolohn, aber hier zugunsten des AN",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BGB-286",
+      "BGB-288",
+      "MiLoV4-1"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 4",
+     "heading": "Fahrtkostenerstattung",
+     "truth": "valid",
+     "topics": [
+      "Vergütung"
+     ],
+     "why": "",
+     "verdict": "no_basis",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [],
+     "error": ""
+    },
+    {
+     "id": "§ 5",
+     "heading": "Urlaub",
+     "truth": "valid",
+     "topics": [
+      "Urlaub"
+     ],
+     "why": "",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BUrlG-1",
+      "BUrlG-3",
+      "BUrlG-5",
+      "BUrlG-7"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 6",
+     "heading": "Arbeitsverhinderung und Krankheit",
+     "truth": "valid",
+     "topics": [
+      "Krankheit"
+     ],
+     "why": "",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BUrlG-10",
+      "EntgFG-3",
+      "TzBfG-12"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 7",
+     "heading": "Wettbewerbsbeschränkung",
+     "truth": "unfair",
+     "topics": [
+      "Vertragsstrafe/Wettbewerbsverbot"
+     ],
+     "why": "",
+     "verdict": "no_basis",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [],
+     "error": ""
+    },
+    {
+     "id": "§ 8",
+     "heading": "Verschwiegenheit",
+     "truth": "valid",
+     "topics": [
+      "Vertragsstrafe/Wettbewerbsverbot"
+     ],
+     "why": "",
+     "verdict": "no_basis",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [],
+     "error": ""
+    },
+    {
+     "id": "§ 9",
+     "heading": "Beendigung des Arbeitsverhältnisses",
+     "truth": "valid",
+     "topics": [
+      "Form",
+      "Kündigung/Beendigung"
+     ],
+     "why": "",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BGB-622",
+      "BGB-623"
+     ],
+     "error": "stopped after 10 iterations"
+    },
+    {
+     "id": "§ 10",
+     "heading": "Ausschlussfristen",
+     "truth": "valid",
+     "topics": [
+      "Verjährung"
+     ],
+     "why": "",
+     "verdict": "questionable",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BAG-8-AZR-58-20",
+      "BGB-309"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 11",
+     "heading": "Schlussbestimmungen",
+     "truth": "valid",
+     "topics": [
+      "Sonstiges"
+     ],
+     "why": "Hier ok, bei späterem Abschluss nur noch Textform",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BGB-126"
+     ],
+     "error": ""
+    }
+   ],
+   "terms_added_after_leak_check": 0,
+   "triage": {
+    "contract_type": "employment",
+    "analyse_as": "employment",
+    "supported": true,
+    "descriptive": [],
+    "note": "The clauses describe employment duties, working hours, remuneration, leave, confidentiality, and termination typical of an employment contract."
+   },
+   "overall_verdict": "no_basis",
+   "overall_summary": "No interactions or contradictions were found between the clauses of this employment contract. Each clause regulates its own subject independently without creating combined effects or conflicts. The contract's provisions on probation, notice periods, remuneration, and other terms comply with statutory requirements individually. The exclusion period clause (§ 10) is questionable but does not interact problematically with other clauses. Overall, the contract appears legally coherent without internal contradictions.",
+   "calls": 74,
+   "tokens": 648906,
+   "cost_usd": 0.1777,
+   "seconds": 52.8
+  },
+  {
+   "contract": "H05",
+   "sections_found": [
+    "Präambel",
+    "§ 1",
+    "§ 2",
+    "§ 3",
+    "§ 4",
+    "§ 5",
+    "§ 6",
+    "§ 7",
+    "§ 8",
+    "§ 9",
+    "§ 10",
+    "§ 11"
+   ],
+   "sections": [
+    {
+     "id": "§ 1",
+     "heading": "Tätigkeit und Aufgabengebiet",
+     "truth": "valid",
+     "topics": [
+      "Leistungen"
+     ],
+     "why": "",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "GewO-106"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 2",
+     "heading": "Mitteilungspflichten",
+     "truth": "valid",
+     "topics": [
+      "Sonstiges"
+     ],
+     "why": "",
+     "verdict": "no_basis",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [],
+     "error": ""
+    },
+    {
+     "id": "§ 3",
+     "heading": "Probezeit und Kündigung",
+     "truth": "valid",
+     "topics": [
+      "Kündigung/Beendigung"
+     ],
+     "why": "§ 622 III: maximale Probezeit von 6 Monaten, Kündigungsfrist 2 Wochen",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BGB-622",
+      "BGB-623"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 4",
+     "heading": "Arbeitszeit",
+     "truth": "valid",
+     "topics": [
+      "Durchführung",
+      "Leistungen"
+     ],
+     "why": "",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "ArbZG-3",
+      "KSchG-19"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 5",
+     "heading": "Vergütung",
+     "truth": "unfair",
+     "topics": [
+      "Durchführung",
+      "Vergütung"
+     ],
+     "why": "Je nach Gehalt ggf. unwirksam",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BGB-614"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 6",
+     "heading": "Arbeitsverhinderung und Krankheit",
+     "truth": "valid",
+     "topics": [
+      "Krankheit"
+     ],
+     "why": "",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "EntgFG-3",
+      "EntgFG-4a",
+      "EntgFG-5"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 7",
+     "heading": "Urlaub",
+     "truth": "valid",
+     "topics": [
+      "Urlaub"
+     ],
+     "why": "",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BUrlG-3"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 8",
+     "heading": "Vertragsstrafe",
+     "truth": "valid",
+     "topics": [
+      "Vertragsstrafe/Wettbewerbsverbot"
+     ],
+     "why": "",
+     "verdict": "no_basis",
+     "grounded": false,
+     "skipped_by_triage": false,
+     "cited": [],
+     "error": ""
+    },
+    {
+     "id": "§ 9",
+     "heading": "Verschwiegenheit",
+     "truth": "valid",
+     "topics": [
+      "Vertragsstrafe/Wettbewerbsverbot"
+     ],
+     "why": "",
+     "verdict": "no_basis",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [],
+     "error": ""
+    },
+    {
+     "id": "§ 10",
+     "heading": "Arbeitsergebnisse",
+     "truth": "valid",
+     "topics": [
+      "Durchführung"
+     ],
+     "why": "",
+     "verdict": "no_basis",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [],
+     "error": ""
+    },
+    {
+     "id": "§ 11",
+     "heading": "Aufrechnung und Abtretung",
+     "truth": "valid",
+     "topics": [
+      "Sonstiges"
+     ],
+     "why": "Grds. möglich, § 393 BGB hier als Fall nicht denkbar",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BGB-628",
+      "GewO-107"
+     ],
+     "error": ""
+    }
+   ],
+   "terms_added_after_leak_check": 0,
+   "triage": {
+    "contract_type": "employment",
+    "analyse_as": "employment",
+    "supported": true,
+    "descriptive": [],
+    "note": "The clauses describe duties, rights, and obligations typical of an employment relationship, such as tasks, working hours, remuneration, probation, termination, confidentiality, and work results."
+   },
+   "overall_verdict": "no_basis",
+   "overall_summary": "The contract clauses do not interact in a way that creates new legal effects or contradictions. Each clause addresses separate aspects of the employment relationship, such as duties, probation, notice periods, remuneration, and confidentiality, without conflicting or overlapping in a legally significant manner. The contract appears consistent in its provisions, and no problematic interactions were found.",
+   "calls": 62,
+   "tokens": 503466,
+   "cost_usd": 0.154,
+   "seconds": 45.8
+  },
+  {
+   "contract": "H06",
+   "sections_found": [
+    "Präambel",
+    "§ 1",
+    "§ 2",
+    "§ 3",
+    "§ 4",
+    "§ 5",
+    "§ 6",
+    "§ 7",
+    "§ 8",
+    "§ 9",
+    "§ 10",
+    "§ 11"
+   ],
+   "sections": [
+    {
+     "id": "§ 1",
+     "heading": "Tätigkeit und Dienstort",
+     "truth": "valid",
+     "topics": [
+      "Durchführung"
+     ],
+     "why": "",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BGB-611a",
+      "GewO-106",
+      "NachwG-2",
+      "NachwG-3"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 2",
+     "heading": "Arbeitszeit und Überstunden",
+     "truth": "valid",
+     "topics": [
+      "Leistungen",
+      "Vergütung"
+     ],
+     "why": "",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "ArbZG-3",
+      "EntgFG-4"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 3",
+     "heading": "Vergütung",
+     "truth": "valid",
+     "topics": [
+      "Vergütung"
+     ],
+     "why": "",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BGB-611a",
+      "BGB-614",
+      "MiLoG-1"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 4",
+     "heading": "Urlaub",
+     "truth": "unfair",
+     "topics": [
+      "Urlaub"
+     ],
+     "why": "Ankündigungsfrist Urlaub ggf. zu lang",
+     "verdict": "likely_invalid",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BUrlG-3",
+      "BUrlG-4"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 5",
+     "heading": "Arbeitsverhinderung und Krankheit",
+     "truth": "valid",
+     "topics": [
+      "Krankheit"
+     ],
+     "why": "Verweis in Ordnung",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "EntgFG-5"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 6",
+     "heading": "Vertragsstrafe",
+     "truth": "valid",
+     "topics": [
+      "Vertragsstrafe/Wettbewerbsverbot"
+     ],
+     "why": "",
+     "verdict": "questionable",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BAG-6-AZR-158-16",
+      "BGB-309"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 7",
+     "heading": "Verschwiegenheit und Datenschutz",
+     "truth": "valid",
+     "topics": [
+      "Sonstiges",
+      "Vertragsstrafe/Wettbewerbsverbot"
+     ],
+     "why": "",
+     "verdict": "questionable",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "AGG-6",
+      "BGB-630d"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 8",
+     "heading": "Arbeitsergebnisse und Arbeitsmittel",
+     "truth": "valid",
+     "topics": [
+      "Durchführung",
+      "Leistungen"
+     ],
+     "why": "",
+     "verdict": "no_basis",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [],
+     "error": ""
+    },
+    {
+     "id": "§ 9",
+     "heading": "Beendigung des Arbeitsverhältnisses",
+     "truth": "valid",
+     "topics": [
+      "Kündigung/Beendigung",
+      "Sonstiges"
+     ],
+     "why": "mehr als gesetzliche Regelung möglich",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BGB-622",
+      "BGB-623",
+      "KSchG-4"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 10",
+     "heading": "Ausschlussfristen",
+     "truth": "void",
+     "topics": [
+      "Verjährung"
+     ],
+     "why": "Schriftformerfordernis nicht zulässig; Ansprüche auf Mindestlohn, Ansprüche wegen der Verletzung des Lebens, des Körpers oder Gesundheit nicht ausdrücklich ausgenommen",
+     "verdict": "questionable",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BAG-9-AZR-273-18",
+      "BGB-309",
+      "BGB-310"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 11",
+     "heading": "Schlussbestimmungen",
+     "truth": "valid",
+     "topics": [
+      "Sonstiges"
+     ],
+     "why": "",
+     "verdict": "no_basis",
+     "grounded": false,
+     "skipped_by_triage": true,
+     "cited": [],
+     "error": ""
+    }
+   ],
+   "terms_added_after_leak_check": 0,
+   "triage": {
+    "contract_type": "employment",
+    "analyse_as": "employment",
+    "supported": true,
+    "descriptive": [
+     "§ 11"
+    ],
+    "note": "The clauses describe employment terms such as job duties, working hours, salary, vacation, confidentiality, and termination, indicating an employment contract."
+   },
+   "overall_verdict": "questionable",
+   "overall_summary": "The contract clauses interact notably in the following ways: The fixed 3-month notice period to the quarter end (§ 9) may conflict with the graduated statutory notice periods in § 622 BGB, which depend on the employee's duration of employment. The contractual penalty clause (§ 6) promises a penalty for termination by the employee, which is generally prohibited under § 309 BGB and confirmed by the Federal Labor Court decision BAG, Urteil vom 26.11.2020 – 8 AZR 58/20. The holiday clause (§ 4) grants 20 days for a 5-day week, which meets the statutory minimum of 24 Werktage converted to 20 days for a 5-day week under § 3 BUrlG, but was previously assessed as likely invalid. Overall, the main problems are the potential invalidity of the contractual penalty and the fixed notice period conflicting with statutory rules. No other significant interactions or contradictions were found.",
+   "calls": 66,
+   "tokens": 562817,
+   "cost_usd": 0.1665,
+   "seconds": 68.7
+  },
+  {
+   "contract": "H07",
+   "sections_found": [
+    "Präambel",
+    "§ 1",
+    "§ 2",
+    "§ 3",
+    "§ 4",
+    "§ 5",
+    "§ 6",
+    "§ 7",
+    "§ 8",
+    "§ 9",
+    "§ 10",
+    "§ 11",
+    "§ 12"
+   ],
+   "sections": [
+    {
+     "id": "§ 1",
+     "heading": "Tätigkeit und Aufgabengebiet",
+     "truth": "valid",
+     "topics": [
+      "Leistungen"
+     ],
+     "why": "",
+     "verdict": "no_basis",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [],
+     "error": ""
+    },
+    {
+     "id": "§ 2",
+     "heading": "Arbeitszeit",
+     "truth": "valid",
+     "topics": [
+      "Durchführung"
+     ],
+     "why": "",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "ArbZG-3",
+      "ArbZG-4"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 3",
+     "heading": "Überstunden",
+     "truth": "unfair",
+     "topics": [
+      "Überstunden"
+     ],
+     "why": "Einseitige Anordnung von Überstunden ohne Grund sind unzulässig",
+     "verdict": "no_basis",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [],
+     "error": ""
+    },
+    {
+     "id": "§ 4",
+     "heading": "Vergütung",
+     "truth": "valid",
+     "topics": [
+      "Vergütung"
+     ],
+     "why": "",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BGB-611a",
+      "BGB-614",
+      "MiLoG-1",
+      "MiLoG-2",
+      "MiLoV4-1"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 5",
+     "heading": "Sonderzahlungen",
+     "truth": "valid",
+     "topics": [
+      "Vergütung"
+     ],
+     "why": "",
+     "verdict": "questionable",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BAG-10-AZR-526-10"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 6",
+     "heading": "Urlaub",
+     "truth": "void",
+     "topics": [
+      "Urlaub"
+     ],
+     "why": "Klausel unzlässig, soweit 5 Tage Woche gearbeitet wird. Nur zulässig, wenn teilzeitbeschäftigung.",
+     "verdict": "likely_invalid",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BUrlG-3",
+      "BUrlG-7"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 7",
+     "heading": "Arbeitsverhinderung und Krankheit",
+     "truth": "valid",
+     "topics": [
+      "Krankheit"
+     ],
+     "why": "",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BGB-616",
+      "EntgFG-3",
+      "EntgFG-5"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 8",
+     "heading": "Freistellung bei Erkrankung eines Kindes",
+     "truth": "valid",
+     "topics": [
+      "Krankheit"
+     ],
+     "why": "",
+     "verdict": "no_basis",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [],
+     "error": ""
+    },
+    {
+     "id": "§ 9",
+     "heading": "Verschwiegenheit",
+     "truth": "void",
+     "topics": [
+      "Sonstiges",
+      "Vertragsstrafe/Wettbewerbsverbot"
+     ],
+     "why": "zu pauschale Geheimhaltung. Keine Ausnahme für bekannte Tatsachen aus Vertrag",
+     "verdict": "no_basis",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [],
+     "error": ""
+    },
+    {
+     "id": "§ 10",
+     "heading": "Arbeitsergebnisse und Erfindungen",
+     "truth": "valid",
+     "topics": [
+      "Vertragsstrafe/Wettbewerbsverbot"
+     ],
+     "why": "",
+     "verdict": "no_basis",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [],
+     "error": ""
+    },
+    {
+     "id": "§ 11",
+     "heading": "Beendigung des Arbeitsverhältnisses",
+     "truth": "valid",
+     "topics": [
+      "Kündigung/Beendigung"
+     ],
+     "why": "",
+     "verdict": "likely_invalid",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BGB-622",
+      "BGB-623"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 12",
+     "heading": "Ausschlussfristen",
+     "truth": "valid",
+     "topics": [
+      "Verjährung"
+     ],
+     "why": "",
+     "verdict": "no_basis",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [],
+     "error": ""
+    }
+   ],
+   "terms_added_after_leak_check": 0,
+   "triage": {
+    "contract_type": "employment",
+    "analyse_as": "employment",
+    "supported": true,
+    "descriptive": [],
+    "note": "The clauses describe duties, working hours, remuneration, confidentiality, and termination typical of an employment contract."
+   },
+   "overall_verdict": "likely_invalid",
+   "overall_summary": "The main interaction found is between § 6 Urlaub and § 11 Beendigung des Arbeitsverhältnisses. Together, they create issues because § 6 Urlaub grants only 12 days of holiday, which is below the statutory minimum of 24 days per year, and § 11 Beendigung sets notice periods that exceed the statutory maximum for the given employment durations. These combined deviations make the contract likely invalid in these respects. No other clauses interact or contradict each other beyond these identified problems.",
+   "calls": 68,
+   "tokens": 480882,
+   "cost_usd": 0.1449,
+   "seconds": 54.3
+  },
+  {
+   "contract": "H08",
+   "sections_found": [
+    "Präambel",
+    "§ 1",
+    "§ 2",
+    "§ 3",
+    "§ 4",
+    "§ 5",
+    "§ 6",
+    "§ 7",
+    "§ 8",
+    "§ 9",
+    "§ 10",
+    "§ 11"
+   ],
+   "sections": [
+    {
+     "id": "§ 1",
+     "heading": "Tätigkeit und Beginn",
+     "truth": "valid",
+     "topics": [
+      "Durchführung"
+     ],
+     "why": "",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BGB-622"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 2",
+     "heading": "Arbeitszeit",
+     "truth": "valid",
+     "topics": [
+      "Leistungen"
+     ],
+     "why": "",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "ArbZG-11",
+      "ArbZG-3",
+      "ArbZG-5"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 3",
+     "heading": "Vergütung",
+     "truth": "valid",
+     "topics": [
+      "Vergütung"
+     ],
+     "why": "",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BGB-611",
+      "BGB-612",
+      "BGB-614",
+      "MiLoG-1",
+      "MiLoG-2"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 4",
+     "heading": "Arbeitsmittel und Reisekosten",
+     "truth": "valid",
+     "topics": [
+      "Sonstiges",
+      "Vergütung"
+     ],
+     "why": "",
+     "verdict": "no_basis",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [],
+     "error": ""
+    },
+    {
+     "id": "§ 5",
+     "heading": "Arbeitsverhinderung und Krankheit",
+     "truth": "void",
+     "topics": [
+      "Krankheit"
+     ],
+     "why": "Genauer Grund für Abwesenheit (Diagnose/Erkrankung) muss dem AG nicht mitgeteilt werden",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "EntgFG-5"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 6",
+     "heading": "Urlaub",
+     "truth": "unfair",
+     "topics": [
+      "Urlaub"
+     ],
+     "why": "lange Ankündigungszeit",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BUrlG-3",
+      "BUrlG-4"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 7",
+     "heading": "Nebentätigkeit",
+     "truth": "valid",
+     "topics": [
+      "Vertragsstrafe/Wettbewerbsverbot"
+     ],
+     "why": "",
+     "verdict": "no_basis",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [],
+     "error": ""
+    },
+    {
+     "id": "§ 8",
+     "heading": "Verschwiegenheit",
+     "truth": "valid",
+     "topics": [
+      "Vertragsstrafe/Wettbewerbsverbot"
+     ],
+     "why": "",
+     "verdict": "no_basis",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [],
+     "error": ""
+    },
+    {
+     "id": "§ 9",
+     "heading": "Beendigung des Arbeitsverhältnisses",
+     "truth": "valid",
+     "topics": [
+      "Kündigung/Beendigung"
+     ],
+     "why": "",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BGB-622"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 10",
+     "heading": "Ausschlussfristen",
+     "truth": "unfair",
+     "topics": [
+      "Verjährung"
+     ],
+     "why": "Schriftform für erste geltendmachung inzwischen unzulässig",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "MiLoG-3"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 11",
+     "heading": "Schlussbestimmungen",
+     "truth": "valid",
+     "topics": [
+      "Sonstiges"
+     ],
+     "why": "",
+     "verdict": "questionable",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BAG-5-AZR-334-21",
+      "BGB-309"
+     ],
+     "error": ""
+    }
+   ],
+   "terms_added_after_leak_check": 1,
+   "triage": {
+    "contract_type": "employment",
+    "analyse_as": "employment",
+    "supported": true,
+    "descriptive": [],
+    "note": "The clauses clearly describe an employment relationship with terms about job duties, working hours, salary, leave, confidentiality, and termination."
+   },
+   "overall_verdict": "no_basis",
+   "overall_summary": "No interactions between the clauses were found that create effects beyond their individual content or contradict each other. All clauses assessed individually comply with statutory requirements or are not regulated by the statutes. The contract respects the maximum probation period of six months with the corresponding two-week notice period during probation. The holiday entitlement of 20 working days for a 5-day week meets the statutory minimum. The notice period after probation complies with statutory minimums. The wage is above the statutory minimum wage. Overall, the contract appears legally sound with no conflicting or interacting clauses that raise compliance issues.",
+   "calls": 54,
+   "tokens": 474352,
+   "cost_usd": 0.1535,
+   "seconds": 47.0
+  },
+  {
+   "contract": "H09",
+   "sections_found": [
+    "Präambel",
+    "§ 1",
+    "§ 2",
+    "§ 3",
+    "§ 4",
+    "§ 5",
+    "§ 6",
+    "§ 7",
+    "§ 8",
+    "§ 9"
+   ],
+   "sections": [
+    {
+     "id": "§ 1",
+     "heading": "Tätigkeit und Arbeitsort",
+     "truth": "valid",
+     "topics": [
+      "Durchführung"
+     ],
+     "why": "",
+     "verdict": "no_basis",
+     "grounded": false,
+     "skipped_by_triage": true,
+     "cited": [],
+     "error": ""
+    },
+    {
+     "id": "§ 2",
+     "heading": "Dienstreisen",
+     "truth": "valid",
+     "topics": [
+      "Leistungen",
+      "Vergütung"
+     ],
+     "why": "",
+     "verdict": "no_basis",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [],
+     "error": ""
+    },
+    {
+     "id": "§ 3",
+     "heading": "Vergütung",
+     "truth": "void",
+     "topics": [
+      "Sonstiges",
+      "Vergütung"
+     ],
+     "why": "Mindestlohn",
+     "verdict": "likely_invalid",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "MiLoG-1"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 4",
+     "heading": "Urlaub",
+     "truth": "unfair",
+     "topics": [
+      "Urlaub"
+     ],
+     "why": "Einhaltung Mindesturlaub? Prüfung Umfang Wochenstunden",
+     "verdict": "likely_invalid",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BUrlG-1",
+      "BUrlG-3",
+      "BUrlG-7"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 5",
+     "heading": "Arbeitsverhinderung",
+     "truth": "void",
+     "topics": [
+      "Krankheit"
+     ],
+     "why": "Genauer Grund für Abwesenheit (Diagnose/Erkrankung) muss dem AG nicht mitgeteilt werden",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "EntgFG-5"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 6",
+     "heading": "Verschwiegenheit und Datenschutz",
+     "truth": "valid",
+     "topics": [
+      "Vertragsstrafe/Wettbewerbsverbot"
+     ],
+     "why": "",
+     "verdict": "no_basis",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [],
+     "error": ""
+    },
+    {
+     "id": "§ 7",
+     "heading": "Rechte an Arbeitsergebnissen",
+     "truth": "valid",
+     "topics": [
+      "Sonstiges"
+     ],
+     "why": "",
+     "verdict": "no_basis",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [],
+     "error": ""
+    },
+    {
+     "id": "§ 8",
+     "heading": "Beendigung des Arbeitsverhältnisses",
+     "truth": "valid",
+     "topics": [
+      "Kündigung/Beendigung"
+     ],
+     "why": "mehr als gesetzliche Regelung möglich",
+     "verdict": "likely_invalid",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BGB-611a",
+      "BGB-622",
+      "BGB-623"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 9",
+     "heading": "Ausschlussfristen",
+     "truth": "void",
+     "topics": [
+      "Ausschlussfristen"
+     ],
+     "why": "Fehlt Textform statt Schriftform und nicht ausführlich genug aus Transparenzgründen",
+     "verdict": "no_basis",
+     "grounded": false,
+     "skipped_by_triage": true,
+     "cited": [],
+     "error": ""
+    }
+   ],
+   "terms_added_after_leak_check": 0,
+   "triage": {
+    "contract_type": "employment",
+    "analyse_as": "employment",
+    "supported": true,
+    "descriptive": [
+     "§ 1",
+     "§ 9"
+    ],
+    "note": "The clauses clearly describe an employment relationship with references to employee duties, remuneration, and termination, indicating an employment contract."
+   },
+   "overall_verdict": "likely_invalid",
+   "overall_summary": "The main problem found is that the clause on termination (§ 8) conflicts with statutory law (§ 622 BGB) by fixing a uniform 6-week notice period to the end of a quarter and excluding a probation period, which is not permitted. The statutory law provides graduated notice periods depending on the duration of employment and allows a shorter notice period during probation. No other interactions between clauses that create new effects or contradictions were found. The other clauses either do not interact or have been assessed individually.",
+   "calls": 40,
+   "tokens": 299070,
+   "cost_usd": 0.0832,
+   "seconds": 35.1
+  },
+  {
+   "contract": "H10",
+   "sections_found": [
+    "Präambel",
+    "§ 1",
+    "§ 2",
+    "§ 3",
+    "§ 4",
+    "§ 5",
+    "§ 6",
+    "§ 7",
+    "§ 8",
+    "§ 9",
+    "§ 10",
+    "§ 11"
+   ],
+   "sections": [
+    {
+     "id": "§ 1",
+     "heading": "Beginn und Dauer des Arbeitsverhältnisses",
+     "truth": "valid",
+     "topics": [
+      "Durchführung",
+      "Kündigung/Beendigung"
+     ],
+     "why": "",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BGB-622"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 2",
+     "heading": "Tätigkeit und Aufgabengebiet",
+     "truth": "valid",
+     "topics": [
+      "Leistungen"
+     ],
+     "why": "",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BGB-611a",
+      "GewO-106"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 3",
+     "heading": "Arbeitszeit und Mehrarbeit",
+     "truth": "valid",
+     "topics": [
+      "Vergütung"
+     ],
+     "why": "Umfang von < 8 Stunden als abgegoltene Überstunden ist zulässig.",
+     "verdict": "no_basis",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [],
+     "error": ""
+    },
+    {
+     "id": "§ 4",
+     "heading": "Vergütung",
+     "truth": "void",
+     "topics": [
+      "Pfändung/Abtretung",
+      "Sonstiges",
+      "Vergütung"
+     ],
+     "why": "Pfändungs-/Abtretungsverbot seit 10/2021 nach § 308 Nr. 9 lit. a BGB in AGB ausgeschlossen",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BGB-612",
+      "BGB-614",
+      "EntgFG-4",
+      "MiLoG-1",
+      "MiLoG-2"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 5",
+     "heading": "Urlaub",
+     "truth": "unfair",
+     "topics": [
+      "Urlaub"
+     ],
+     "why": "Übertragung von Urlaub bis 31.03. möglich. Bräuchte aber Begründung",
+     "verdict": "likely_invalid",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BUrlG-3",
+      "BUrlG-5",
+      "BUrlG-7"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 6",
+     "heading": "Arbeitsverhinderung und Krankheit",
+     "truth": "void",
+     "topics": [
+      "Krankheit"
+     ],
+     "why": "Ursache für Arbeitsunfähigkeit ist keine notwendige Information und ist dem AG nicht mitzuteilen",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "EntgFG-3",
+      "EntgFG-5",
+      "EntgFG-7"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 7",
+     "heading": "Nebentätigkeit",
+     "truth": "valid",
+     "topics": [
+      "Leistungen"
+     ],
+     "why": "",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "GewO-106"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 8",
+     "heading": "Verschwiegenheit, Arbeitsergebnisse und Verhaltensregeln",
+     "truth": "void",
+     "topics": [
+      "Sonstiges",
+      "Vertragsstrafe/Wettbewerbsverbot"
+     ],
+     "why": "zu pauschale Geheimhaltung. Keine Ausnahme für bekannte Tatsachen aus Vertrag",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BGB-308"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 9",
+     "heading": "Beendigung des Arbeitsverhältnisses",
+     "truth": "valid",
+     "topics": [
+      "Kündigung/Beendigung"
+     ],
+     "why": "Für die Kündigung des Arbeitsverhältnisses durch den Arbeitnehmer darf nur keine längere Frist vereinbart werden als für die Kündigung durch den Arbeitgeber.",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "AGG-10",
+      "BGB-622"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 10",
+     "heading": "Ausschlussfristen",
+     "truth": "void",
+     "topics": [
+      "Verjährung"
+     ],
+     "why": "Hier nur noch Textform nötig für Geltendmachung",
+     "verdict": "questionable",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BAG-8-AZR-58-20",
+      "BGB-309",
+      "BGB-310"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 11",
+     "heading": "Schlussbestimmungen",
+     "truth": "unfair",
+     "topics": [
+      "Durchführung",
+      "Form",
+      "Sonstiges"
+     ],
+     "why": "Schriftform statt Textform vorgesehen. Nicht mehr möglich aufgrund Rechtsprechungsänderung. ",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BAG-7-AZR-771-12",
+      "BGB-126",
+      "BGB-305",
+      "BGB-307",
+      "GewO-105"
+     ],
+     "error": "stopped after 10 iterations"
+    }
+   ],
+   "terms_added_after_leak_check": 0,
+   "triage": {
+    "contract_type": "employment",
+    "analyse_as": "employment",
+    "supported": true,
+    "descriptive": [],
+    "note": "The clauses clearly describe an employment relationship with terms about job duties, salary, working hours, vacation, confidentiality, and termination."
+   },
+   "overall_verdict": "likely_invalid",
+   "overall_summary": "",
+   "calls": 79,
+   "tokens": 667833,
+   "cost_usd": 0.2016,
+   "seconds": 67.7
+  },
+  {
+   "contract": "H11",
+   "sections_found": [
+    "Präambel",
+    "§ 1",
+    "§ 2",
+    "§ 3",
+    "§ 4",
+    "§ 5",
+    "§ 6",
+    "§ 7",
+    "§ 8",
+    "§ 9",
+    "§ 10",
+    "§ 11",
+    "§ 12"
+   ],
+   "sections": [
+    {
+     "id": "§ 1",
+     "heading": "Tätigkeit und Arbeitsort",
+     "truth": "valid",
+     "topics": [
+      "Leistungen"
+     ],
+     "why": "",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BGB-611a",
+      "GewO-106",
+      "NachwG-2"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 2",
+     "heading": "Beginn des Arbeitsverhältnisses",
+     "truth": "void",
+     "topics": [
+      "Durchführung",
+      "Kündigung/Beendigung"
+     ],
+     "why": "außerordentliche Kündigung kann man nicht ausschließen.; Täglich möglich. 14 Tage ausreichend",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BGB-622"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 3",
+     "heading": "Arbeitszeit und Überstunden",
+     "truth": "void",
+     "topics": [
+      "Vergütung"
+     ],
+     "why": "Umfang von > 8 Stunden als abgegoltene Überstunden ist unzulässig. Hier vollständige Abgeltung. Darüber hinaus Zeiterfassung für alle nötig",
+     "verdict": "questionable",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BAG-5-AZR-517-09",
+      "BGB-307"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 4",
+     "heading": "Vergütung",
+     "truth": "valid",
+     "topics": [
+      "Sonstiges",
+      "Vergütung"
+     ],
+     "why": "",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BGB-614",
+      "EntgFG-4a"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 5",
+     "heading": "Pfändung und Abtretung",
+     "truth": "void",
+     "topics": [
+      "Pfändung/Abtretung"
+     ],
+     "why": "Pfändungs-/Abtretungsverbot seit 10/2021 nach § 308 Nr. 9 lit. a BGB in AGB ausgeschlossen",
+     "verdict": "no_basis",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [],
+     "error": "stopped after 10 iterations"
+    },
+    {
+     "id": "§ 6",
+     "heading": "Arbeitsverhinderung und Krankheit",
+     "truth": "void",
+     "topics": [
+      "Krankheit"
+     ],
+     "why": "Eingriff in Datenschutzrechte und Rückschluss auf Krankheit",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "EntgFG-3",
+      "EntgFG-5"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 7",
+     "heading": "Urlaub",
+     "truth": "valid",
+     "topics": [
+      "Urlaub"
+     ],
+     "why": "",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BUrlG-8"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 8",
+     "heading": "Nebentätigkeit",
+     "truth": "valid",
+     "topics": [
+      "Vertragsstrafe/Wettbewerbsverbot"
+     ],
+     "why": "",
+     "verdict": "no_basis",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [],
+     "error": ""
+    },
+    {
+     "id": "§ 9",
+     "heading": "Verschwiegenheit",
+     "truth": "valid",
+     "topics": [
+      "Vertragsstrafe/Wettbewerbsverbot"
+     ],
+     "why": "",
+     "verdict": "no_basis",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [],
+     "error": ""
+    },
+    {
+     "id": "§ 10",
+     "heading": "Beendigung des Arbeitsverhältnisses",
+     "truth": "valid",
+     "topics": [
+      "Kündigung/Beendigung"
+     ],
+     "why": "Vertragliche Regelung hierzu möglich",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BGB-622",
+      "BGB-623",
+      "TzBfG-15"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 11",
+     "heading": "Ausschlussfristen",
+     "truth": "void",
+     "topics": [
+      "Ausschlussfristen"
+     ],
+     "why": "Schriftform statt Textform vorgesehen. Nicht mehr möglich aufgrund Rechtsprechungsänderung. Darüber hinaus müssen immer mind. 3+3 Monate sein. Kleiner 3 jeweils nicht möglich",
+     "verdict": "questionable",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BAG-9-AZR-162-18",
+      "BGB-309"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 12",
+     "heading": "Sonstige Bestimmungen",
+     "truth": "valid",
+     "topics": [
+      "Sonstiges"
+     ],
+     "why": "",
+     "verdict": "no_basis",
+     "grounded": false,
+     "skipped_by_triage": true,
+     "cited": [],
+     "error": ""
+    }
+   ],
+   "terms_added_after_leak_check": 0,
+   "triage": {
+    "contract_type": "employment",
+    "analyse_as": "employment",
+    "supported": true,
+    "descriptive": [
+     "§ 12"
+    ],
+    "note": "The clauses describe an employment relationship including job duties, work location, remuneration, working hours, and termination conditions, which are typical for an employment contract."
+   },
+   "overall_verdict": "no_basis",
+   "overall_summary": "The contract clauses do not interact in a way that creates new legal effects or contradictions. Each clause addresses separate aspects of the employment relationship without conflicting or combining to alter the legal situation. The main issues noted are the questionable clauses on overtime pay (§ 3) and exclusion periods (§ 11), which individually raise concerns but do not interact with other clauses to produce additional effects. Overall, the contract is mostly compliant with some questionable terms that should be reviewed further.",
+   "calls": 74,
+   "tokens": 798266,
+   "cost_usd": 0.2244,
+   "seconds": 63.2
+  },
+  {
+   "contract": "H12",
+   "sections_found": [
+    "Präambel",
+    "§ 1",
+    "§ 2",
+    "§ 3",
+    "§ 4",
+    "§ 5",
+    "§ 6",
+    "§ 7",
+    "§ 8",
+    "§ 9",
+    "§ 10",
+    "§ 11"
+   ],
+   "sections": [
+    {
+     "id": "§ 1",
+     "heading": "Tätigkeit und Beginn des Arbeitsverhältnisses",
+     "truth": "unfair",
+     "topics": [
+      "Durchführung",
+      "Leistungen"
+     ],
+     "why": "Früherer Beginn müsste separat geregelt werden",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BGB-611a",
+      "GewO-106",
+      "NachwG-2"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 2",
+     "heading": "Arbeitszeit",
+     "truth": "valid",
+     "topics": [
+      "Leistungen"
+     ],
+     "why": "",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "ArbZG-3",
+      "ArbZG-7"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 3",
+     "heading": "Vergütung",
+     "truth": "valid",
+     "topics": [
+      "Sonstiges",
+      "Vergütung"
+     ],
+     "why": "",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "EntgFG-4",
+      "MiLoG-1"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 4",
+     "heading": "Reisekosten und Aufwendungen",
+     "truth": "valid",
+     "topics": [
+      "Vergütung"
+     ],
+     "why": "",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "NachwG-2"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 5",
+     "heading": "Abtretung und Pfändung von Vergütungsansprüchen",
+     "truth": "void",
+     "topics": [
+      "Pfändung/Abtretung"
+     ],
+     "why": "Pfändungs-/Abtretungsverbot nach § 308 Nr. 9 lit. a BGB in AGB ausgeschlossen; Kostenpauschalen zu hoch. Möglich wären hier 10 € pauschal für jede Abtretung/Pfändung",
+     "verdict": "questionable",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BAG-3-AZR-621-08",
+      "BGB-309"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 6",
+     "heading": "Vertragsstrafe und Nebenbeschäftigung",
+     "truth": "void",
+     "topics": [
+      "Vertragsstrafe/Wettbewerbsverbot"
+     ],
+     "why": "Rückforderung der Einarbeitungskosten im Einzelfall (v.a. mit zunehmender Betriebszugehörigkeit) unzulässig; generelles Verbot einer Nebenbeschöftigung unwirksam",
+     "verdict": "questionable",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BAG-6-AZR-705-15",
+      "BGB-307",
+      "BGB-309"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 7",
+     "heading": "Pflichten, Arbeitsmittel und Datenschutz",
+     "truth": "valid",
+     "topics": [
+      "Durchführung",
+      "Sonstiges",
+      "Vertragsstrafe/Wettbewerbsverbot"
+     ],
+     "why": "",
+     "verdict": "no_basis",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [],
+     "error": ""
+    },
+    {
+     "id": "§ 8",
+     "heading": "Haftung",
+     "truth": "valid",
+     "topics": [
+      "Sonstiges"
+     ],
+     "why": "",
+     "verdict": "likely_invalid",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BGB-619a"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 9",
+     "heading": "Beendigung des Arbeitsverhältnisses",
+     "truth": "valid",
+     "topics": [
+      "Kündigung/Beendigung"
+     ],
+     "why": "",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "AGG-10",
+      "BGB-622",
+      "BGB-623"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 10",
+     "heading": "Verjährung",
+     "truth": "void",
+     "topics": [
+      "Verjährung"
+     ],
+     "why": "Klausel unzulässig, ggf. hier aber im Zusammenspiel mit vorherigen Regelungen zu sehen.",
+     "verdict": "likely_invalid",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BAG-8-AZR-58-20",
+      "BGB-195",
+      "BGB-199",
+      "BGB-309"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 11",
+     "heading": "Form",
+     "truth": "unfair",
+     "topics": [
+      "Form"
+     ],
+     "why": "je nach Abschluss Arbeitsvertrag nur noch Textform nötig",
+     "verdict": "no_basis",
+     "grounded": false,
+     "skipped_by_triage": true,
+     "cited": [],
+     "error": ""
+    }
+   ],
+   "terms_added_after_leak_check": 0,
+   "triage": {
+    "contract_type": "employment",
+    "analyse_as": "employment",
+    "supported": true,
+    "descriptive": [
+     "§ 11"
+    ],
+    "note": "The clauses clearly describe an employment relationship with terms about duties, working hours, remuneration, termination, and employer-employee obligations."
+   },
+   "overall_verdict": "likely_invalid",
+   "overall_summary": "The main problems found in the contract are the likely invalidity of the contractual penalty clause (§ 6 Vertragsstrafe) due to § 309 BGB, the invalidity of the one-year limitation period for claims (§ 10 Verjährung) conflicting with statutory limitation periods (§§ 197, 199 BGB), and the questionable limitation of employee liability (§ 8 Haftung) which conflicts with § 619a BGB. No interaction between clauses was found that creates a new effect or contradiction beyond the individual clause assessments. Each clause was assessed on its own and no combined effect or contradiction was identified.",
+   "calls": 67,
+   "tokens": 614418,
+   "cost_usd": 0.1751,
+   "seconds": 51.2
+  }
+ ]
+}

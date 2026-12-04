@@ -1,0 +1,44 @@
+# Secrets: your own OpenRouter key lives here (copy .env.example → .env)
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+# Local data: downloaded statutes, vector DB, uploaded contracts
+data/laws/raw/*
+data/laws/processed/*
+data/chroma/*
+data/caselaw/
+data/samples/*
+# saved analysis sessions (LangGraph checkpoints)
+data/sessions.sqlite*
+# long-term memory (settings, past contract summaries, feedback)
+data/memory.sqlite*
+*.analysis.json
+!data/**/.gitkeep
+# the sample contracts used in the README walkthrough
+!data/samples/sample_mietvertrag.pdf
+!data/samples/sample_arbeitsvertrag.pdf
+# Streamlit
+.streamlit/secrets.toml
+# Claude Code / AI-assistant files
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+.mcp.json
+.claude-flow/
+.swarm/
+.hive-mind/
+# macOS
+.DS_Store
+data/eval/
+# assistant handoff brief and the course task text
+prompt.md
+125.md
+# docs: only the evaluation reports and their data are published; the rest is internal
+docs/*
+!docs/EVALUATION*.md
+!docs/evaluation*.json
+!docs/retrieval_phase6.json
+135.md

@@ -1,0 +1,64 @@
+[project]
+name = "contract-checker"
+version = "0.1.0"
+description = "Local-first RAG assistant that flags contract clauses conflicting with German statutory law"
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    # UI
+    "streamlit>=1.40",
+    # Document intake (local)
+    "pymupdf>=1.24,<2.0",
+    "pytesseract>=0.3.10",
+    "pillow>=10",
+    # PII redaction (local)
+    "presidio-analyzer>=2.2.355",
+    "spacy>=3.8,<3.9",
+    "de-core-news-lg @ https://github.com/explosion/spacy-models/releases/download/de_core_news_lg-3.8.0/de_core_news_lg-3.8.0-py3-none-any.whl",
+    # Retrieval (local)
+    "chromadb>=1.0",
+    "sentence-transformers>=3.0",
+    # Remote LLM via OpenRouter (OpenAI-compatible API)
+    "openai>=1.50,<3",
+    # Config, parsing, utilities
+    "pydantic>=2.7",
+    "pydantic-settings>=2.3",
+    "python-dotenv>=1.0",
+    "lxml>=5",
+    "httpx>=0.27",
+    "rapidfuzz>=3.9",
+    "rank-bm25>=0.2.2",
+    "langchain-openai>=1.0",
+    "langchain-core>=1.0",
+    "langgraph>=1.0",
+    "langgraph-checkpoint-sqlite>=2.0",
+]
+
+[project.optional-dependencies]
+# Tracing is off unless configured (LANGFUSE_* in .env); install with `uv sync --extra tracing`
+tracing = [
+    "langfuse>=3",
+]
+dev = [
+    "pytest>=8",
+    "ruff>=0.5",
+    "pip-audit>=2.7",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["contract_checker"]
+
+[tool.hatch.metadata]
+# needed for the spaCy model wheel URL in dependencies
+allow-direct-references = true
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dokumente builddate="20261001000000" doknr="BJNR001950896">
+<norm builddate="20261001000000" doknr="BJNR001950896">
+<metadaten>
+<jurabk>BGB</jurabk>
+<amtabk>BGB</amtabk>
+<ausfertigung-datum manuell="ja">1896-08-18</ausfertigung-datum>
+<fundstelle typ="amtlich"><periodikum>RGBl</periodikum><zitstelle>1896, 195</zitstelle></fundstelle>
+<kurzue>Bürgerliches Gesetzbuch</kurzue>
+<langue>Bürgerliches Gesetzbuch</langue>
+<standangabe checked="ja"><standtyp>Neuf</standtyp><standkommentar>Neugefasst durch Bek. v. 2.1.2002 I 42, 2909; 2003, 738;</standkommentar></standangabe>
+<standangabe checked="ja"><standtyp>Stand</standtyp><standkommentar>Zuletzt geändert durch Art. 1 G v. 1.1.2026 I Nr. 1</standkommentar></standangabe>
+</metadaten>
+<textdaten><text format="XML"><Content><P>Inhaltsübersicht …</P></Content></text></textdaten>
+</norm>
+<norm doknr="BJNR001950896BJNG000100000">
+<metadaten><jurabk>BGB</jurabk><enbez>Inhaltsübersicht</enbez></metadaten>
+<textdaten><text format="XML"><Content><P>Buch 1 Allgemeiner Teil …</P></Content></text></textdaten>
+</norm>
+<norm doknr="BJNR001950896BJNG020000000">
+<metadaten><jurabk>BGB</jurabk>
+<gliederungseinheit><gliederungskennzahl>020</gliederungskennzahl><gliederungsbez>Buch 2</gliederungsbez><gliederungstitel>Recht der Schuldverhältnisse</gliederungstitel></gliederungseinheit>
+</metadaten><textdaten><text format="XML"/></textdaten>
+</norm>
+<norm doknr="BJNR001950896BJNG020050000">
+<metadaten><jurabk>BGB</jurabk>
+<gliederungseinheit><gliederungskennzahl>020050</gliederungskennzahl><gliederungsbez>Abschnitt 8</gliederungsbez><gliederungstitel>Einzelne Schuldverhältnisse</gliederungstitel></gliederungseinheit>
+</metadaten><textdaten><text format="XML"/></textdaten>
+</norm>
+<norm doknr="BJNR001950896BJNG020050080">
+<metadaten><jurabk>BGB</jurabk>
+<gliederungseinheit><gliederungskennzahl>020050080010</gliederungskennzahl><gliederungsbez>Untertitel 2</gliederungsbez><gliederungstitel>Mietverhältnisse über Wohnraum</gliederungstitel></gliederungseinheit>
+</metadaten><textdaten><text format="XML"/></textdaten>
+</norm>
+<norm doknr="BJNR001950896BJNE052500377">
+<metadaten><jurabk>BGB</jurabk><enbez>§ 551</enbez>
+<titel format="parat">Begrenzung und Anlage von Mietsicherheiten</titel>
+</metadaten>
+<textdaten>
+<text format="XML"><Content>
+<P>(1) Hat der Mieter dem Vermieter für die Erfüllung seiner Pflichten Sicherheit zu leisten, so darf diese vorbehaltlich des Absatzes 3 Satz 4 höchstens das Dreifache der auf einen Monat entfallenden Miete ohne die als Pauschale oder als Vorauszahlung ausgewiesenen Betriebskosten betragen.</P>
+<P>(2) Ist als Sicherheit eine Geldsumme bereitzustellen, so ist der Mieter zu drei gleichen monatlichen Teilzahlungen berechtigt.<FnR ID="F1"/> Die erste Teilzahlung ist zu Beginn des Mietverhältnisses fällig.</P>
+<P>(4) Eine zum Nachteil des Mieters abweichende Vereinbarung ist unwirksam.</P>
+</Content></text>
+<fussnoten><Content><P>(+++ § 551: Zur Anwendung vgl. Art. 229 § 3 Abs. 4 BGBEG +++)</P></Content></fussnoten>
+</textdaten>
+</norm>
+<norm doknr="BJNR001950896BJNE053200377">
+<metadaten><jurabk>BGB</jurabk><enbez>§ 556a</enbez>
+<titel format="parat">Abrechnungsmaßstab für Betriebskosten</titel>
+</metadaten>
+<textdaten><text format="XML"><Content>
+<P>(1) Haben die Vertragsparteien nichts anderes vereinbart, sind die Betriebskosten vorbehaltlich anderweitiger Vorschriften nach dem Anteil der Wohnfläche umzulegen.</P>
+<P>(2) Die Vertragsparteien können vereinbaren:
+<DL Font="normal" Type="arabic"><DT>1.</DT><DD><LA>dass Betriebskosten nach dem erfassten Verbrauch umgelegt werden,</LA></DD>
+<DT>2.</DT><DD><LA>dass eine Änderung des Maßstabs nur durch Erklärung in Textform erfolgt.</LA></DD></DL>
+Eine zum Nachteil des Mieters abweichende Vereinbarung ist unwirksam.</P>
+</Content></text></textdaten>
+</norm>
+<norm doknr="BJNR001950896BJNE053800000">
+<metadaten><jurabk>BGB</jurabk><enbez>§ 557b</enbez><titel format="parat">(weggefallen)</titel></metadaten>
+<textdaten><text format="XML"><Content><P>(weggefallen)</P></Content></text></textdaten>
+</norm>
+<norm doknr="BJNR001950896BJNE043300377">
+<metadaten><jurabk>BGB</jurabk><enbez>§ 433</enbez><titel format="parat">Vertragstypische Pflichten beim Kaufvertrag</titel></metadaten>
+<textdaten><text format="XML"><Content><P>(1) Durch den Kaufvertrag wird der Verkäufer einer Sache verpflichtet, dem Käufer die Sache zu übergeben.</P></Content></text></textdaten>
+</norm>
+<norm doknr="BJNR001950896BJNE900000000">
+<metadaten><jurabk>BGB</jurabk><enbez>Anlage 1</enbez><titel format="parat">Muster für die Widerrufsbelehrung</titel></metadaten>
+<textdaten><text format="XML"><Content><P>Widerrufsbelehrung: Sie haben das Recht, binnen vierzehn Tagen zu widerrufen.</P>
+<P>Formel:<table frame="none"><tgroup cols="2"><tbody><row><entry>Q</entry><entry>= 2,5 x V</entry></row><row><entry>V</entry><entry>Volumen in m<SUP>3</SUP></entry></row></tbody></tgroup></table>Dabei gilt:</P></Content></text></textdaten>
+</norm>
+</dokumente>

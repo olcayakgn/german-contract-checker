@@ -1,0 +1,1431 @@
+[
+ {
+  "contract_id": "C01",
+  "employer": {
+   "name": "Nordlicht Logistik GmbH",
+   "address": "Hafenstraße 14, 20457 Hamburg",
+   "represented_by": "Katrin Vollmer"
+  },
+  "employee": {
+   "name": "Tobias Reinhardt",
+   "address": "Lerchenweg 7, 22303 Hamburg",
+   "born": "12.03.1994"
+  },
+  "city": "Hamburg",
+  "date": "09.02.2026",
+  "sections": [
+   {
+    "heading": "Tätigkeit und Aufgabengebiet",
+    "clauses": [
+     706
+    ]
+   },
+   {
+    "heading": "Arbeitszeit",
+    "clauses": [
+     151,
+     411
+    ]
+   },
+   {
+    "heading": "Vergütung",
+    "clauses": [
+     560,
+     483
+    ]
+   },
+   {
+    "heading": "Urlaub",
+    "clauses": [
+     762
+    ]
+   },
+   {
+    "heading": "Arbeitsverhinderung und Krankheit",
+    "clauses": [
+     262,
+     593
+    ]
+   },
+   {
+    "heading": "Datenschutz und Anzeigepflichten",
+    "clauses": [
+     135,
+     646
+    ]
+   },
+   {
+    "heading": "Verschwiegenheit",
+    "clauses": [
+     239,
+     191
+    ]
+   },
+   {
+    "heading": "Nebentätigkeit",
+    "clauses": [
+     872
+    ]
+   },
+   {
+    "heading": "Beendigung des Arbeitsverhältnisses",
+    "clauses": [
+     340,
+     10,
+     120
+    ]
+   },
+   {
+    "heading": "Ausschlussfristen",
+    "clauses": [
+     482,
+     153
+    ]
+   },
+   {
+    "heading": "Schlussbestimmungen",
+    "clauses": [
+     543
+    ]
+   }
+  ]
+ },
+ {
+  "contract_id": "C02",
+  "employer": {
+   "name": "Lindenhof Konsumgüter GmbH",
+   "address": "Schillerstraße 8, 80336 München",
+   "represented_by": "Katharina Vogt"
+  },
+  "employee": {
+   "name": "Jonas Reinhardt",
+   "address": "Gartenweg 21, 81541 München",
+   "born": "17.05.1988"
+  },
+  "city": "München",
+  "date": "18.12.2026",
+  "sections": [
+   {
+    "heading": "Tätigkeit und Aufgabengebiet",
+    "clauses": [
+     118,
+     594
+    ]
+   },
+   {
+    "heading": "Vergütung",
+    "clauses": [
+     524,
+     845,
+     507
+    ]
+   },
+   {
+    "heading": "Urlaub",
+    "clauses": [
+     701
+    ]
+   },
+   {
+    "heading": "Arbeitsverhinderung und Krankheit",
+    "clauses": [
+     537,
+     533
+    ]
+   },
+   {
+    "heading": "Nebentätigkeit",
+    "clauses": [
+     748
+    ]
+   },
+   {
+    "heading": "Datenschutz",
+    "clauses": [
+     404
+    ]
+   },
+   {
+    "heading": "Verschwiegenheit",
+    "clauses": [
+     709
+    ]
+   },
+   {
+    "heading": "Probezeit und Kündigungsfristen",
+    "clauses": [
+     658
+    ]
+   },
+   {
+    "heading": "Beendigung des Arbeitsverhältnisses",
+    "clauses": [
+     312
+    ]
+   },
+   {
+    "heading": "Ausschlussfristen",
+    "clauses": [
+     329
+    ]
+   },
+   {
+    "heading": "Schlussbestimmungen",
+    "clauses": [
+     784
+    ]
+   }
+  ]
+ },
+ {
+  "contract_id": "C03",
+  "employer": {
+   "name": "Brandt Logistik Systeme GmbH",
+   "address": "Lindenweg 8, 04109 Leipzig",
+   "represented_by": "Katrin Wendt"
+  },
+  "employee": {
+   "name": "Jonas Krüger",
+   "address": "Gartenstraße 21, 04107 Leipzig",
+   "born": "17.05.1991"
+  },
+  "city": "Leipzig",
+  "date": "09.12.2026",
+  "sections": [
+   {
+    "heading": "Tätigkeit und Beginn",
+    "clauses": [
+     867,
+     461
+    ]
+   },
+   {
+    "heading": "Arbeitszeit",
+    "clauses": [
+     174,
+     97
+    ]
+   },
+   {
+    "heading": "Vergütung und Leistungen",
+    "clauses": [
+     432
+    ]
+   },
+   {
+    "heading": "Urlaub",
+    "clauses": [
+     294,
+     407
+    ]
+   },
+   {
+    "heading": "Arbeitsverhinderung und Krankheit",
+    "clauses": [
+     614,
+     552
+    ]
+   },
+   {
+    "heading": "Nebentätigkeit",
+    "clauses": [
+     510
+    ]
+   },
+   {
+    "heading": "Verschwiegenheit und Pflichten",
+    "clauses": [
+     544,
+     271
+    ]
+   },
+   {
+    "heading": "Beendigung des Arbeitsverhältnisses",
+    "clauses": [
+     861,
+     732
+    ]
+   },
+   {
+    "heading": "Schlussbestimmungen",
+    "clauses": [
+     470,
+     134
+    ]
+   }
+  ]
+ },
+ {
+  "contract_id": "C04",
+  "employer": {
+   "name": "Nordlicht Verpackungslogistik GmbH",
+   "address": "Industriestraße 14, 28197 Bremen",
+   "represented_by": "Thomas Ahrens"
+  },
+  "employee": {
+   "name": "Lena Brandt",
+   "address": "Feldweg 7, 28195 Bremen",
+   "born": "21.09.1988"
+  },
+  "city": "Bremen",
+  "date": "12.01.2026",
+  "sections": [
+   {
+    "heading": "Tätigkeit und Aufgabengebiet",
+    "clauses": [
+     278
+    ]
+   },
+   {
+    "heading": "Vorbeschäftigung",
+    "clauses": [
+     29
+    ]
+   },
+   {
+    "heading": "Arbeitszeit",
+    "clauses": [
+     634
+    ]
+   },
+   {
+    "heading": "Vergütung",
+    "clauses": [
+     86
+    ]
+   },
+   {
+    "heading": "Urlaub",
+    "clauses": [
+     775,
+     157,
+     39
+    ]
+   },
+   {
+    "heading": "Arbeitsverhinderung und Krankheit",
+    "clauses": [
+     702,
+     582,
+     145
+    ]
+   },
+   {
+    "heading": "Dienstkleidung",
+    "clauses": [
+     502
+    ]
+   },
+   {
+    "heading": "Vertragsstrafe",
+    "clauses": [
+     777
+    ]
+   },
+   {
+    "heading": "Verschwiegenheit",
+    "clauses": [
+     211
+    ]
+   },
+   {
+    "heading": "Beendigung des Arbeitsverhältnisses",
+    "clauses": [
+     578
+    ]
+   },
+   {
+    "heading": "Schlussbestimmungen",
+    "clauses": [
+     269
+    ]
+   }
+  ]
+ },
+ {
+  "contract_id": "C05",
+  "employer": {
+   "name": "Sonnenfeld Medizintechnik GmbH",
+   "address": "Industriestraße 33, 04103 Leipzig",
+   "represented_by": "Dr. Miriam Harnisch"
+  },
+  "employee": {
+   "name": "Jana Kölbel",
+   "address": "Gartenweg 21, 04277 Leipzig",
+   "born": "30.07.1988"
+  },
+  "city": "Leipzig",
+  "date": "17.03.2026",
+  "sections": [
+   {
+    "heading": "Tätigkeit und Aufgabengebiet",
+    "clauses": [
+     705,
+     481
+    ]
+   },
+   {
+    "heading": "Vertragsbeginn und Probezeit",
+    "clauses": [
+     267
+    ]
+   },
+   {
+    "heading": "Vergütung",
+    "clauses": [
+     375,
+     796
+    ]
+   },
+   {
+    "heading": "Arbeitszeit",
+    "clauses": [
+     756
+    ]
+   },
+   {
+    "heading": "Urlaub",
+    "clauses": [
+     632,
+     621
+    ]
+   },
+   {
+    "heading": "Arbeitsverhinderung und Krankheit",
+    "clauses": [
+     113,
+     259
+    ]
+   },
+   {
+    "heading": "Nebentätigkeit",
+    "clauses": [
+     7
+    ]
+   },
+   {
+    "heading": "Verschwiegenheit",
+    "clauses": [
+     522
+    ]
+   },
+   {
+    "heading": "Vertragsstrafe",
+    "clauses": [
+     232
+    ]
+   },
+   {
+    "heading": "Beendigung des Arbeitsverhältnisses",
+    "clauses": [
+     315
+    ]
+   },
+   {
+    "heading": "Ausschlussfristen und Verjährung",
+    "clauses": [
+     127,
+     353,
+     550
+    ]
+   },
+   {
+    "heading": "Schlussbestimmungen",
+    "clauses": [
+     19,
+     111
+    ]
+   }
+  ]
+ },
+ {
+  "contract_id": "C06",
+  "employer": {
+   "name": "Frankenbau Messe und Technik GmbH",
+   "address": "Gewerbestraße 17, 90402 Nürnberg",
+   "represented_by": "Michael Hartwig"
+  },
+  "employee": {
+   "name": "Sabine Kroll",
+   "address": "Lessingstraße 9, 90429 Nürnberg",
+   "born": "03.11.1991"
+  },
+  "city": "Nürnberg",
+  "date": "15.12.2026",
+  "sections": [
+   {
+    "heading": "Tätigkeit und Aufgabengebiet",
+    "clauses": [
+     88
+    ]
+   },
+   {
+    "heading": "Beginn des Arbeitsverhältnisses",
+    "clauses": [
+     824,
+     547
+    ]
+   },
+   {
+    "heading": "Probezeit",
+    "clauses": [
+     443
+    ]
+   },
+   {
+    "heading": "Arbeitszeit",
+    "clauses": [
+     639
+    ]
+   },
+   {
+    "heading": "Vergütung",
+    "clauses": [
+     381,
+     231,
+     398
+    ]
+   },
+   {
+    "heading": "Urlaub",
+    "clauses": [
+     825
+    ]
+   },
+   {
+    "heading": "Arbeitsverhinderung und Krankheit",
+    "clauses": [
+     46,
+     136,
+     797
+    ]
+   },
+   {
+    "heading": "Nebentätigkeit",
+    "clauses": [
+     874
+    ]
+   },
+   {
+    "heading": "Vertragsstrafe",
+    "clauses": [
+     384
+    ]
+   },
+   {
+    "heading": "Verschwiegenheit",
+    "clauses": [
+     517
+    ]
+   },
+   {
+    "heading": "Beendigung des Arbeitsverhältnisses",
+    "clauses": [
+     574,
+     376
+    ]
+   },
+   {
+    "heading": "Schlussbestimmungen",
+    "clauses": [
+     318
+    ]
+   }
+  ]
+ },
+ {
+  "contract_id": "C07",
+  "employer": {
+   "name": "Elbstrom Verpackungstechnik GmbH",
+   "address": "Hafenstraße 14, 20457 Hamburg",
+   "represented_by": "Sabine Hollmann"
+  },
+  "employee": {
+   "name": "Tobias Renner",
+   "address": "Feldweg 3, 22303 Hamburg",
+   "born": "08.11.1984"
+  },
+  "city": "Hamburg",
+  "date": "15.12.2026",
+  "sections": [
+   {
+    "heading": "Tätigkeit und Aufgabengebiet",
+    "clauses": [
+     14,
+     535
+    ]
+   },
+   {
+    "heading": "Beginn des Arbeitsverhältnisses",
+    "clauses": [
+     642
+    ]
+   },
+   {
+    "heading": "Arbeitszeit",
+    "clauses": [
+     358
+    ]
+   },
+   {
+    "heading": "Vergütung und Erstattungen",
+    "clauses": [
+     67,
+     468
+    ]
+   },
+   {
+    "heading": "Urlaub",
+    "clauses": [
+     293
+    ]
+   },
+   {
+    "heading": "Arbeitsverhinderung und Krankheit",
+    "clauses": [
+     828
+    ]
+   },
+   {
+    "heading": "Nebentätigkeit",
+    "clauses": [
+     836
+    ]
+   },
+   {
+    "heading": "Verschwiegenheit und Rückgabe von Unterlagen",
+    "clauses": [
+     373,
+     386
+    ]
+   },
+   {
+    "heading": "Vertragsstrafe",
+    "clauses": [
+     324
+    ]
+   },
+   {
+    "heading": "Beendigung des Arbeitsverhältnisses",
+    "clauses": [
+     844,
+     456
+    ]
+   },
+   {
+    "heading": "Form und Schlussbestimmungen",
+    "clauses": [
+     349,
+     739,
+     226
+    ]
+   }
+  ]
+ },
+ {
+  "contract_id": "C08",
+  "employer": {
+   "name": "Emsland Konsum Vertrieb GmbH",
+   "address": "Am Hafenkai 3, 48143 Münster",
+   "represented_by": "Katrin Vossberg"
+  },
+  "employee": {
+   "name": "Jonas Meinert",
+   "address": "Lindenweg 22, 48149 Münster",
+   "born": "03.07.1985"
+  },
+  "city": "Münster",
+  "date": "19.01.2026",
+  "sections": [
+   {
+    "heading": "Tätigkeit und Beginn des Arbeitsverhältnisses",
+    "clauses": [
+     860
+    ]
+   },
+   {
+    "heading": "Arbeitszeit",
+    "clauses": [
+     68,
+     224
+    ]
+   },
+   {
+    "heading": "Arbeitsmittel und Dienstkleidung",
+    "clauses": [
+     179
+    ]
+   },
+   {
+    "heading": "Vergütung",
+    "clauses": [
+     75,
+     821,
+     570
+    ]
+   },
+   {
+    "heading": "Betriebliche Leistungen",
+    "clauses": [
+     583
+    ]
+   },
+   {
+    "heading": "Urlaub",
+    "clauses": [
+     377
+    ]
+   },
+   {
+    "heading": "Arbeitsverhinderung und Krankheit",
+    "clauses": [
+     615,
+     463,
+     813
+    ]
+   },
+   {
+    "heading": "Vertragsstrafe",
+    "clauses": [
+     364
+    ]
+   },
+   {
+    "heading": "Beendigung des Arbeitsverhältnisses",
+    "clauses": [
+     146,
+     57
+    ]
+   },
+   {
+    "heading": "Schlussbestimmungen",
+    "clauses": [
+     390
+    ]
+   }
+  ]
+ },
+ {
+  "contract_id": "C09",
+  "employer": {
+   "name": "Falkenstein Luftfahrt-Service GmbH",
+   "address": "Flughafenring 5, 60549 Frankfurt am Main",
+   "represented_by": "Oliver Brandt"
+  },
+  "employee": {
+   "name": "Matthias Dorn",
+   "address": "Ahornstraße 18, 65189 Wiesbaden",
+   "born": "05.11.1979"
+  },
+  "city": "Frankfurt am Main",
+  "date": "02.04.2026",
+  "sections": [
+   {
+    "heading": "Beginn und Tätigkeit",
+    "clauses": [
+     170,
+     464
+    ]
+   },
+   {
+    "heading": "Arbeitszeit",
+    "clauses": [
+     880
+    ]
+   },
+   {
+    "heading": "Vergütung",
+    "clauses": [
+     643,
+     801
+    ]
+   },
+   {
+    "heading": "Arbeitsverhinderung und Krankheit",
+    "clauses": [
+     551,
+     677
+    ]
+   },
+   {
+    "heading": "Urlaub",
+    "clauses": [
+     236
+    ]
+   },
+   {
+    "heading": "Dienstpflichten",
+    "clauses": [
+     429
+    ]
+   },
+   {
+    "heading": "Vertragsstrafe",
+    "clauses": [
+     129
+    ]
+   },
+   {
+    "heading": "Sonstige Pflichten",
+    "clauses": [
+     79
+    ]
+   },
+   {
+    "heading": "Beendigung des Arbeitsverhältnisses",
+    "clauses": [
+     629,
+     466,
+     794,
+     515
+    ]
+   },
+   {
+    "heading": "Ausschlussfristen und Verjährung",
+    "clauses": [
+     789,
+     222
+    ]
+   },
+   {
+    "heading": "Schlussbestimmungen",
+    "clauses": [
+     664
+    ]
+   }
+  ]
+ },
+ {
+  "contract_id": "C10",
+  "employer": {
+   "name": "Hanseatische Hausverwaltung GmbH",
+   "address": "Am Dammtor 3, 20354 Hamburg",
+   "represented_by": "Oliver Hansen"
+  },
+  "employee": {
+   "name": "Lena Brandt",
+   "address": "Osterstraße 58, 20259 Hamburg",
+   "born": "22.08.1985"
+  },
+  "city": "Hamburg",
+  "date": "21.12.2026",
+  "sections": [
+   {
+    "heading": "Tätigkeit und Aufgabengebiet",
+    "clauses": [
+     90
+    ]
+   },
+   {
+    "heading": "Probezeit",
+    "clauses": [
+     469
+    ]
+   },
+   {
+    "heading": "Arbeitszeit",
+    "clauses": [
+     366
+    ]
+   },
+   {
+    "heading": "Vergütung",
+    "clauses": [
+     743,
+     102
+    ]
+   },
+   {
+    "heading": "Urlaub",
+    "clauses": [
+     421,
+     450,
+     549
+    ]
+   },
+   {
+    "heading": "Arbeitsverhinderung und Krankheit",
+    "clauses": [
+     523
+    ]
+   },
+   {
+    "heading": "Nebentätigkeit",
+    "clauses": [
+     636
+    ]
+   },
+   {
+    "heading": "Verschwiegenheit",
+    "clauses": [
+     694
+    ]
+   },
+   {
+    "heading": "Sonstige Pflichten",
+    "clauses": [
+     56,
+     141
+    ]
+   },
+   {
+    "heading": "Beendigung des Arbeitsverhältnisses",
+    "clauses": [
+     579
+    ]
+   },
+   {
+    "heading": "Schlussbestimmungen",
+    "clauses": [
+     675
+    ]
+   }
+  ]
+ },
+ {
+  "contract_id": "C11",
+  "employer": {
+   "name": "Ruhr Hochbau Projekt GmbH",
+   "address": "Industriestraße 40, 44787 Bochum",
+   "represented_by": "Heike Lammers"
+  },
+  "employee": {
+   "name": "Lukas Vogt",
+   "address": "Am Hellweg 9, 44801 Bochum",
+   "born": "22.09.1988"
+  },
+  "city": "Bochum",
+  "date": "01.12.2026",
+  "sections": [
+   {
+    "heading": "Tätigkeit und Dienstort",
+    "clauses": [
+     198,
+     227
+    ]
+   },
+   {
+    "heading": "Arbeitszeit",
+    "clauses": [
+     282
+    ]
+   },
+   {
+    "heading": "Vergütung",
+    "clauses": [
+     392,
+     827
+    ]
+   },
+   {
+    "heading": "Urlaub",
+    "clauses": [
+     104,
+     304
+    ]
+   },
+   {
+    "heading": "Arbeitsverhinderung und Krankheit",
+    "clauses": [
+     808
+    ]
+   },
+   {
+    "heading": "Nebentätigkeit",
+    "clauses": [
+     666
+    ]
+   },
+   {
+    "heading": "Verschwiegenheit",
+    "clauses": [
+     237
+    ]
+   },
+   {
+    "heading": "Vertragsstrafe",
+    "clauses": [
+     305
+    ]
+   },
+   {
+    "heading": "Beendigung des Arbeitsverhältnisses",
+    "clauses": [
+     455,
+     650,
+     246
+    ]
+   },
+   {
+    "heading": "Rückgabe von Unterlagen",
+    "clauses": [
+     724
+    ]
+   },
+   {
+    "heading": "Ausschlussfristen",
+    "clauses": [
+     137
+    ]
+   }
+  ]
+ },
+ {
+  "contract_id": "C12",
+  "employer": {
+   "name": "Alpenwald Medizintechnik GmbH",
+   "address": "Gartenstraße 9, 80538 München",
+   "represented_by": "Dr. Florian Hartwig"
+  },
+  "employee": {
+   "name": "Miriam Oberhuber",
+   "address": "Hohenzollernweg 6, 80797 München",
+   "born": "29.11.1991"
+  },
+  "city": "München",
+  "date": "26.01.2026",
+  "sections": [
+   {
+    "heading": "Tätigkeit und Dienstort",
+    "clauses": [
+     462
+    ]
+   },
+   {
+    "heading": "Arbeitsort und Reisetätigkeit",
+    "clauses": [
+     32,
+     171
+    ]
+   },
+   {
+    "heading": "Arbeitszeit",
+    "clauses": [
+     817
+    ]
+   },
+   {
+    "heading": "Nebentätigkeit",
+    "clauses": [
+     348
+    ]
+   },
+   {
+    "heading": "Vergütung und Leistungen",
+    "clauses": [
+     49,
+     556
+    ]
+   },
+   {
+    "heading": "Arbeitsverhinderung und Krankheit",
+    "clauses": [
+     842,
+     548
+    ]
+   },
+   {
+    "heading": "Verschwiegenheit",
+    "clauses": [
+     606
+    ]
+   },
+   {
+    "heading": "Datenschutz und Videoüberwachung",
+    "clauses": [
+     788
+    ]
+   },
+   {
+    "heading": "Probezeit",
+    "clauses": [
+     497
+    ]
+   },
+   {
+    "heading": "Beendigung des Arbeitsverhältnisses",
+    "clauses": [
+     602
+    ]
+   },
+   {
+    "heading": "Pfändung und Abtretung",
+    "clauses": [
+     725
+    ]
+   },
+   {
+    "heading": "Schlussbestimmungen",
+    "clauses": [
+     297
+    ]
+   }
+  ]
+ },
+ {
+  "contract_id": "C13",
+  "employer": {
+   "name": "Rheinkraft Vertriebs GmbH",
+   "address": "Friedrichstraße 88, 40212 Düsseldorf",
+   "represented_by": "Sabine Lorenz"
+  },
+  "employee": {
+   "name": "Anja Stoltz",
+   "address": "Mühlenweg 4, 47051 Duisburg",
+   "born": "21.09.1982"
+  },
+  "city": "Düsseldorf",
+  "date": "26.05.2026",
+  "sections": [
+   {
+    "heading": "Tätigkeit und Aufgabengebiet",
+    "clauses": [
+     603,
+     131,
+     13
+    ]
+   },
+   {
+    "heading": "Arbeitszeit",
+    "clauses": [
+     719
+    ]
+   },
+   {
+    "heading": "Vergütung",
+    "clauses": [
+     36,
+     283,
+     846
+    ]
+   },
+   {
+    "heading": "Arbeitsverhinderung und Krankheit",
+    "clauses": [
+     746,
+     458
+    ]
+   },
+   {
+    "heading": "Urlaub",
+    "clauses": [
+     9
+    ]
+   },
+   {
+    "heading": "Verschwiegenheit und Datenschutz",
+    "clauses": [
+     342,
+     256
+    ]
+   },
+   {
+    "heading": "Wettbewerbsverbot",
+    "clauses": [
+     488
+    ]
+   },
+   {
+    "heading": "Vertragsstrafe",
+    "clauses": [
+     538
+    ]
+   },
+   {
+    "heading": "Beendigung des Arbeitsverhältnisses",
+    "clauses": [
+     412,
+     18,
+     286
+    ]
+   },
+   {
+    "heading": "Ausschlussfristen und Verjährung",
+    "clauses": [
+     731,
+     51
+    ]
+   },
+   {
+    "heading": "Schlussbestimmungen",
+    "clauses": [
+     74
+    ]
+   }
+  ]
+ },
+ {
+  "contract_id": "C14",
+  "employer": {
+   "name": "Weserglas Vertriebs GmbH",
+   "address": "Lange Laube 4, 30159 Hannover",
+   "represented_by": "Dr. Ingrid Solbach"
+  },
+  "employee": {
+   "name": "Tobias Krüger",
+   "address": "Sedanstraße 12, 30161 Hannover",
+   "born": "30.06.1979"
+  },
+  "city": "Hannover",
+  "date": "07.12.2026",
+  "sections": [
+   {
+    "heading": "Tätigkeit und Dienstpflichten",
+    "clauses": [
+     657,
+     822
+    ]
+   },
+   {
+    "heading": "Vertragsbeginn und Vertragsstrafe",
+    "clauses": [
+     202
+    ]
+   },
+   {
+    "heading": "Probezeit",
+    "clauses": [
+     843
+    ]
+   },
+   {
+    "heading": "Vergütung und Leistungen",
+    "clauses": [
+     89,
+     425,
+     820
+    ]
+   },
+   {
+    "heading": "Urlaub",
+    "clauses": [
+     115
+    ]
+   },
+   {
+    "heading": "Arbeitsverhinderung und Krankheit",
+    "clauses": [
+     372,
+     298,
+     707
+    ]
+   },
+   {
+    "heading": "Verschwiegenheit",
+    "clauses": [
+     101
+    ]
+   },
+   {
+    "heading": "Beendigung des Arbeitsverhältnisses",
+    "clauses": [
+     890
+    ]
+   },
+   {
+    "heading": "Ausschlussfristen",
+    "clauses": [
+     559
+    ]
+   },
+   {
+    "heading": "Form",
+    "clauses": [
+     290
+    ]
+   },
+   {
+    "heading": "Schlussbestimmungen",
+    "clauses": [
+     878
+    ]
+   }
+  ]
+ },
+ {
+  "contract_id": "C15",
+  "employer": {
+   "name": "Isarwerk Dienstleistungs GmbH",
+   "address": "Tulpenweg 4, 80939 München",
+   "represented_by": "Julia Hartwig"
+  },
+  "employee": {
+   "name": "Nina Brückner",
+   "address": "Schwabinger Straße 18, 80802 München",
+   "born": "03.07.1993"
+  },
+  "city": "München",
+  "date": "04.12.2026",
+  "sections": [
+   {
+    "heading": "Tätigkeit und Aufgabengebiet",
+    "clauses": [
+     493,
+     71
+    ]
+   },
+   {
+    "heading": "Arbeitszeit",
+    "clauses": [
+     93
+    ]
+   },
+   {
+    "heading": "Vergütung und Leistungen",
+    "clauses": [
+     695,
+     190,
+     273
+    ]
+   },
+   {
+    "heading": "Urlaub",
+    "clauses": [
+     687,
+     128
+    ]
+   },
+   {
+    "heading": "Arbeitsverhinderung und Krankheit",
+    "clauses": [
+     576,
+     55
+    ]
+   },
+   {
+    "heading": "Verschwiegenheit",
+    "clauses": [
+     712,
+     11
+    ]
+   },
+   {
+    "heading": "Nebentätigkeit",
+    "clauses": [
+     596
+    ]
+   },
+   {
+    "heading": "Aufrechnung und Abtretung",
+    "clauses": [
+     850,
+     289
+    ]
+   },
+   {
+    "heading": "Beendigung des Arbeitsverhältnisses",
+    "clauses": [
+     626
+    ]
+   },
+   {
+    "heading": "Ausschlussfristen",
+    "clauses": [
+     132
+    ]
+   },
+   {
+    "heading": "Schlussbestimmungen",
+    "clauses": [
+     150,
+     287
+    ]
+   }
+  ]
+ },
+ {
+  "contract_id": "C16",
+  "employer": {
+   "name": "Rheinbrück Steuerberatung Partnerschaftsgesellschaft mbB",
+   "address": "Kurfürstendamm 214, 10719 Berlin",
+   "represented_by": "Dr. Mirko Lindemann"
+  },
+  "employee": {
+   "name": "Tobias Renner",
+   "address": "Pankstraße 12, 13357 Berlin",
+   "born": "08.04.1989"
+  },
+  "city": "Berlin",
+  "date": "16.02.2026",
+  "sections": [
+   {
+    "heading": "Tätigkeit und Arbeitsort",
+    "clauses": [
+     581
+    ]
+   },
+   {
+    "heading": "Arbeitszeit",
+    "clauses": [
+     495,
+     21
+    ]
+   },
+   {
+    "heading": "Vergütung",
+    "clauses": [
+     64,
+     261
+    ]
+   },
+   {
+    "heading": "Urlaub",
+    "clauses": [
+     82
+    ]
+   },
+   {
+    "heading": "Arbeitsverhinderung und Krankheit",
+    "clauses": [
+     747,
+     43
+    ]
+   },
+   {
+    "heading": "Entgeltfortzahlung im Krankheitsfall",
+    "clauses": [
+     402,
+     311
+    ]
+   },
+   {
+    "heading": "Nebentätigkeit",
+    "clauses": [
+     414
+    ]
+   },
+   {
+    "heading": "Verschwiegenheit",
+    "clauses": [
+     885,
+     730
+    ]
+   },
+   {
+    "heading": "Arbeitsmittel und Arbeitsergebnisse",
+    "clauses": [
+     841,
+     477
+    ]
+   },
+   {
+    "heading": "Beendigung des Arbeitsverhältnisses",
+    "clauses": [
+     868
+    ]
+   },
+   {
+    "heading": "Ausschlussfristen",
+    "clauses": [
+     823
+    ]
+   },
+   {
+    "heading": "Schlussbestimmungen",
+    "clauses": [
+     106
+    ]
+   }
+  ]
+ }
+]

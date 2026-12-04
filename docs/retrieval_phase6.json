@@ -1,0 +1,269 @@
+{
+  "what": "Top-5 retrieval on the 9 tenancy smoke queries of scripts/build_index.py, before and after indexing whole statutes",
+  "before_selected_sections": {
+    "provisions": 174,
+    "chunks": 493,
+    "hits": 8,
+    "of": 9
+  },
+  "after_whole_statutes": {
+    "provisions": 2549,
+    "focus_provisions": 175,
+    "chunks": 5110,
+    "hits_default_focus_search": 9,
+    "hits_whole_law_search": 9,
+    "of": 9
+  },
+  "queries": [
+    {
+      "query": "Der Mieter zahlt eine Kaution in Höhe von vier Monatsmieten.",
+      "expected": [
+        "BGB-551"
+      ],
+      "before_top": [
+        "BGB-562c",
+        "BGB-551",
+        "BGB-569",
+        "BGB-563b",
+        "BGB-566a"
+      ],
+      "after_top": [
+        "BGB-562c",
+        "BGB-551",
+        "BGB-569",
+        "BGB-563b",
+        "BGB-566a"
+      ],
+      "after_top_whole_law": [
+        "BGB-562c",
+        "BGB-551",
+        "BGB-569",
+        "BGB-1585a",
+        "BGB-566a"
+      ]
+    },
+    {
+      "query": "Der Mieter hat die Schönheitsreparaturen alle drei Jahre auf eigene Kosten auszuführen.",
+      "expected": [
+        "BGB-535",
+        "BGB-307",
+        "BGB-538"
+      ],
+      "before_top": [
+        "BGB-555a",
+        "BGB-535",
+        "BGB-555f",
+        "BGB-536a",
+        "BGB-556e"
+      ],
+      "after_top": [
+        "BGB-535",
+        "BGB-536",
+        "BGB-538",
+        "BGB-556e",
+        "BGB-558c"
+      ],
+      "after_top_whole_law": [
+        "BGB-535",
+        "BGB-586",
+        "BGB-538",
+        "BGB-558c",
+        "BGB-536"
+      ]
+    },
+    {
+      "query": "Die Kündigungsfrist für den Mieter beträgt sechs Monate.",
+      "expected": [
+        "BGB-573c"
+      ],
+      "before_top": [
+        "BGB-573c",
+        "BGB-580a",
+        "BGB-573a",
+        "BGB-576",
+        "BGB-573d"
+      ],
+      "after_top": [
+        "BGB-573c",
+        "BGB-580a",
+        "BGB-573a",
+        "BGB-576",
+        "BGB-573d"
+      ],
+      "after_top_whole_law": [
+        "BGB-1202",
+        "BGB-573c",
+        "BGB-1193",
+        "BGB-624",
+        "BGB-622"
+      ]
+    },
+    {
+      "query": "Der Vermieter kann die Miete jederzeit nach billigem Ermessen erhöhen.",
+      "expected": [
+        "BGB-557",
+        "BGB-558"
+      ],
+      "before_top": [
+        "BGB-559e",
+        "BGB-559",
+        "BGB-558",
+        "BGB-560",
+        "BGB-557"
+      ],
+      "after_top": [
+        "BGB-559e",
+        "BGB-559",
+        "BGB-558",
+        "BGB-560",
+        "BGB-557"
+      ],
+      "after_top_whole_law": [
+        "BGB-559e",
+        "BGB-557",
+        "BGB-315",
+        "BGB-1382",
+        "BGB-559"
+      ]
+    },
+    {
+      "query": "Die Kosten der Hausverwaltung trägt der Mieter als Betriebskosten.",
+      "expected": [
+        "BetrKV-1",
+        "BGB-556"
+      ],
+      "before_top": [
+        "BGB-556",
+        "BetrKV-1",
+        "BGB-556c",
+        "BGB-556a",
+        "BetrKV-2"
+      ],
+      "after_top": [
+        "BGB-556",
+        "BetrKV-1",
+        "BGB-556c",
+        "BGB-556a",
+        "BetrKV-2"
+      ],
+      "after_top_whole_law": [
+        "BGB-556",
+        "BetrKV-1",
+        "BGB-556c",
+        "BGB-556a",
+        "BGB-560"
+      ]
+    },
+    {
+      "query": "Die Heizkosten werden zu 100 % nach Wohnfläche umgelegt.",
+      "expected": [
+        "HeizkostenV-7"
+      ],
+      "before_top": [
+        "HeizkostenV-9",
+        "WoFlV-1",
+        "BGB-556a",
+        "HeizkostenV-1",
+        "BGB-556c"
+      ],
+      "after_top": [
+        "HeizkostenV-7",
+        "HeizkostenV-6",
+        "HeizkostenV-8",
+        "HeizkostenV-9a",
+        "WoFlV-1"
+      ],
+      "after_top_whole_law": [
+        "HeizkostenV-7",
+        "HeizkostenV-6",
+        "HeizkostenV-8",
+        "HeizkostenV-9a",
+        "WoFlV-1"
+      ]
+    },
+    {
+      "query": "Der Mieter verzichtet auf sein Recht zur Minderung der Miete.",
+      "expected": [
+        "BGB-536",
+        "BGB-536d"
+      ],
+      "before_top": [
+        "BGB-536d",
+        "BGB-536b",
+        "BGB-536",
+        "BGB-536a",
+        "BGB-566"
+      ],
+      "after_top": [
+        "BGB-536d",
+        "BGB-536b",
+        "BGB-536",
+        "BGB-536a",
+        "BGB-566"
+      ],
+      "after_top_whole_law": [
+        "BGB-536",
+        "BGB-536d",
+        "BGB-327n",
+        "BGB-536b",
+        "BGB-441"
+      ]
+    },
+    {
+      "query": "Bei Auszug zahlt der Mieter eine Bearbeitungsgebühr an den Makler.",
+      "expected": [
+        "WoVermRG-2",
+        "WoVermRG-3"
+      ],
+      "before_top": [
+        "WoVermRG-2",
+        "WoVermRG-3",
+        "WoVermRG-5",
+        "WoVermRG-8",
+        "WoVermRG-4"
+      ],
+      "after_top": [
+        "WoVermRG-2",
+        "WoVermRG-3",
+        "WoVermRG-5",
+        "WoVermRG-8",
+        "WoVermRG-4"
+      ],
+      "after_top_whole_law": [
+        "WoVermRG-2",
+        "WoVermRG-3",
+        "WoVermRG-4",
+        "WoVermRG-5",
+        "WoVermRG-8"
+      ]
+    },
+    {
+      "query": "Die Miete liegt mehr als 20 % über der ortsüblichen Vergleichsmiete.",
+      "expected": [
+        "WiStrG-5",
+        "BGB-556d"
+      ],
+      "before_top": [
+        "BGB-556d",
+        "BGB-558",
+        "BGB-556e",
+        "BGB-559",
+        "WiStrG-5"
+      ],
+      "after_top": [
+        "BGB-556d",
+        "BGB-558",
+        "BGB-556e",
+        "WiStrG-5",
+        "BGB-559"
+      ],
+      "after_top_whole_law": [
+        "BGB-556d",
+        "BGB-558",
+        "BGB-556e",
+        "BGB-1568a",
+        "BGB-559"
+      ]
+    }
+  ]
+}

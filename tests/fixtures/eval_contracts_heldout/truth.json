@@ -1,0 +1,2006 @@
+{
+ "H01": {
+  "§ 1": {
+   "heading": "Vertragsbeginn und Dauer",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 772,
+     "label": "valid",
+     "topic": "Durchführung",
+     "explanation": ""
+    },
+    {
+     "dataset_index": 123,
+     "label": "valid",
+     "topic": "Kündigung/Beendigung",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 2": {
+   "heading": "Tätigkeit und Aufgabengebiet",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 431,
+     "label": "valid",
+     "topic": "Leistungen",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 3": {
+   "heading": "Arbeitszeit",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 863,
+     "label": "valid",
+     "topic": "Leistungen",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 4": {
+   "heading": "Vergütung",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 395,
+     "label": "valid",
+     "topic": "Vergütung",
+     "explanation": ""
+    },
+    {
+     "dataset_index": 506,
+     "label": "valid",
+     "topic": "Pfändung/Abtretung",
+     "explanation": ""
+    },
+    {
+     "dataset_index": 125,
+     "label": "valid",
+     "topic": "Kündigung/Beendigung",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 5": {
+   "heading": "Sonstige Leistungen",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 177,
+     "label": "valid",
+     "topic": "Vergütung",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 6": {
+   "heading": "Urlaub",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 585,
+     "label": "valid",
+     "topic": "Urlaub",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 7": {
+   "heading": "Arbeitsverhinderung und Krankheit",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 35,
+     "label": "valid",
+     "topic": "Krankheit",
+     "explanation": ""
+    },
+    {
+     "dataset_index": 809,
+     "label": "valid",
+     "topic": "Pfändung/Abtretung",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 8": {
+   "heading": "Verschwiegenheit",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 888,
+     "label": "valid",
+     "topic": "Vertragsstrafe/Wettbewerbsverbot",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 9": {
+   "heading": "Beendigung des Arbeitsverhältnisses",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 818,
+     "label": "valid",
+     "topic": "Vertragsstrafe/Wettbewerbsverbot",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 10": {
+   "heading": "Ausschlussfristen",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 197,
+     "label": "valid",
+     "topic": "Verjährung",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 11": {
+   "heading": "Schlussbestimmungen",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 630,
+     "label": "valid",
+     "topic": "Form",
+     "explanation": "Hier ok, bei späterem Abschluss nur noch Textform"
+    }
+   ]
+  }
+ },
+ "H02": {
+  "§ 1": {
+   "heading": "Tätigkeit und Aufgabengebiet",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 328,
+     "label": "valid",
+     "topic": "Leistungen",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 2": {
+   "heading": "Arbeitszeit",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 403,
+     "label": "valid",
+     "topic": "Vergütung",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 3": {
+   "heading": "Vergütung",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 770,
+     "label": "valid",
+     "topic": "Vergütung",
+     "explanation": ""
+    },
+    {
+     "dataset_index": 26,
+     "label": "valid",
+     "topic": "Vergütung",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 4": {
+   "heading": "Urlaub",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 865,
+     "label": "valid",
+     "topic": "Urlaub",
+     "explanation": ""
+    },
+    {
+     "dataset_index": 221,
+     "label": "valid",
+     "topic": "Urlaub",
+     "explanation": ""
+    },
+    {
+     "dataset_index": 210,
+     "label": "valid",
+     "topic": "Krankheit",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 5": {
+   "heading": "Arbeitsverhinderung und Krankheit",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 121,
+     "label": "valid",
+     "topic": "Krankheit",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 6": {
+   "heading": "Beendigung des Arbeitsverhältnisses",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 460,
+     "label": "valid",
+     "topic": "Kündigung/Beendigung",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 7": {
+   "heading": "Verschwiegenheit und Herausgabe",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 715,
+     "label": "valid",
+     "topic": "Vertragsstrafe/Wettbewerbsverbot",
+     "explanation": ""
+    },
+    {
+     "dataset_index": 225,
+     "label": "valid",
+     "topic": "Vertragsstrafe/Wettbewerbsverbot",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 8": {
+   "heading": "Arbeitsergebnisse",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 619,
+     "label": "valid",
+     "topic": "Sonstiges",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 9": {
+   "heading": "Arbeitsschutz",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 869,
+     "label": "valid",
+     "topic": "Durchführung",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 10": {
+   "heading": "Schlussbestimmungen",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 588,
+     "label": "valid",
+     "topic": "Sonstiges",
+     "explanation": ""
+    },
+    {
+     "dataset_index": 156,
+     "label": "valid",
+     "topic": "Sonstiges",
+     "explanation": "salvatorisch Klausel"
+    }
+   ]
+  }
+ },
+ "H03": {
+  "§ 1": {
+   "heading": "Beginn und Tätigkeit",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 126,
+     "label": "valid",
+     "topic": "Durchführung",
+     "explanation": ""
+    },
+    {
+     "dataset_index": 309,
+     "label": "valid",
+     "topic": "Leistungen",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 2": {
+   "heading": "Dienstort und Einsatz",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 325,
+     "label": "valid",
+     "topic": "Sonstiges",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 3": {
+   "heading": "Arbeitszeit",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 96,
+     "label": "valid",
+     "topic": "Durchführung",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 4": {
+   "heading": "Vergütung",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 620,
+     "label": "valid",
+     "topic": "Vergütung",
+     "explanation": "Stundenlohn > Mindestlohn; Lohn nach TV"
+    },
+    {
+     "dataset_index": 798,
+     "label": "valid",
+     "topic": "Vergütung",
+     "explanation": ""
+    },
+    {
+     "dataset_index": 763,
+     "label": "valid",
+     "topic": "Sonstiges",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 5": {
+   "heading": "Arbeitsverhinderung und Krankheit",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 484,
+     "label": "valid",
+     "topic": "Krankheit",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 6": {
+   "heading": "Nebentätigkeit",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 415,
+     "label": "valid",
+     "topic": "Vertragsstrafe/Wettbewerbsverbot",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 7": {
+   "heading": "Vertragsstrafe",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 773,
+     "label": "valid",
+     "topic": "Vertragsstrafe/Wettbewerbsverbot",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 8": {
+   "heading": "Verschwiegenheit und Datenschutz",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 689,
+     "label": "valid",
+     "topic": "Vertragsstrafe/Wettbewerbsverbot",
+     "explanation": ""
+    },
+    {
+     "dataset_index": 766,
+     "label": "valid",
+     "topic": "Durchführung",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 9": {
+   "heading": "Pflichten und Arbeitsmittel",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 871,
+     "label": "valid",
+     "topic": "Leistungen",
+     "explanation": ""
+    },
+    {
+     "dataset_index": 241,
+     "label": "valid",
+     "topic": "Vertragsstrafe/Wettbewerbsverbot",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 10": {
+   "heading": "Beendigung des Arbeitsverhältnisses",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 780,
+     "label": "valid",
+     "topic": "Kündigung/Beendigung",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 11": {
+   "heading": "Form",
+   "label": "unfair",
+   "clauses": [
+    {
+     "dataset_index": 848,
+     "label": "unfair",
+     "topic": "Form",
+     "explanation": "Je nach Abschluss des Vertrages nur noch Textform nötig."
+    }
+   ]
+  },
+  "§ 12": {
+   "heading": "Ausschlussfristen",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 199,
+     "label": "valid",
+     "topic": "Vergütung",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 13": {
+   "heading": "Schlussbestimmungen",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 616,
+     "label": "valid",
+     "topic": "Kündigung/Beendigung",
+     "explanation": ""
+    }
+   ]
+  }
+ },
+ "H04": {
+  "§ 1": {
+   "heading": "Tätigkeit und Aufgabengebiet",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 525,
+     "label": "valid",
+     "topic": "Leistungen",
+     "explanation": ""
+    },
+    {
+     "dataset_index": 501,
+     "label": "valid",
+     "topic": "Durchführung",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 2": {
+   "heading": "Arbeitszeit",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 698,
+     "label": "valid",
+     "topic": "Leistungen",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 3": {
+   "heading": "Vergütung",
+   "label": "unfair",
+   "clauses": [
+    {
+     "dataset_index": 607,
+     "label": "valid",
+     "topic": "Vergütung",
+     "explanation": ""
+    },
+    {
+     "dataset_index": 447,
+     "label": "unfair",
+     "topic": "Sonstiges",
+     "explanation": "BAG: Verzinsung aus Bruttolohn, aber hier zugunsten des AN"
+    },
+    {
+     "dataset_index": 503,
+     "label": "valid",
+     "topic": "Pfändung/Abtretung",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 4": {
+   "heading": "Fahrtkostenerstattung",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 300,
+     "label": "valid",
+     "topic": "Vergütung",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 5": {
+   "heading": "Urlaub",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 50,
+     "label": "valid",
+     "topic": "Urlaub",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 6": {
+   "heading": "Arbeitsverhinderung und Krankheit",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 785,
+     "label": "valid",
+     "topic": "Krankheit",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 7": {
+   "heading": "Wettbewerbsbeschränkung",
+   "label": "unfair",
+   "clauses": [
+    {
+     "dataset_index": 831,
+     "label": "unfair",
+     "topic": "Vertragsstrafe/Wettbewerbsverbot",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 8": {
+   "heading": "Verschwiegenheit",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 255,
+     "label": "valid",
+     "topic": "Vertragsstrafe/Wettbewerbsverbot",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 9": {
+   "heading": "Beendigung des Arbeitsverhältnisses",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 422,
+     "label": "valid",
+     "topic": "Kündigung/Beendigung",
+     "explanation": ""
+    },
+    {
+     "dataset_index": 393,
+     "label": "valid",
+     "topic": "Form",
+     "explanation": ""
+    },
+    {
+     "dataset_index": 504,
+     "label": "valid",
+     "topic": "Kündigung/Beendigung",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 10": {
+   "heading": "Ausschlussfristen",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 546,
+     "label": "valid",
+     "topic": "Verjährung",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 11": {
+   "heading": "Schlussbestimmungen",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 363,
+     "label": "valid",
+     "topic": "Sonstiges",
+     "explanation": "Hier ok, bei späterem Abschluss nur noch Textform"
+    },
+    {
+     "dataset_index": 866,
+     "label": "valid",
+     "topic": "Sonstiges",
+     "explanation": ""
+    }
+   ]
+  }
+ },
+ "H05": {
+  "§ 1": {
+   "heading": "Tätigkeit und Aufgabengebiet",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 451,
+     "label": "valid",
+     "topic": "Leistungen",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 2": {
+   "heading": "Mitteilungspflichten",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 426,
+     "label": "valid",
+     "topic": "Sonstiges",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 3": {
+   "heading": "Probezeit und Kündigung",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 645,
+     "label": "valid",
+     "topic": "Kündigung/Beendigung",
+     "explanation": "§ 622 III: maximale Probezeit von 6 Monaten, Kündigungsfrist 2 Wochen"
+    },
+    {
+     "dataset_index": 644,
+     "label": "valid",
+     "topic": "Kündigung/Beendigung",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 4": {
+   "heading": "Arbeitszeit",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 693,
+     "label": "valid",
+     "topic": "Leistungen",
+     "explanation": ""
+    },
+    {
+     "dataset_index": 467,
+     "label": "valid",
+     "topic": "Durchführung",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 5": {
+   "heading": "Vergütung",
+   "label": "unfair",
+   "clauses": [
+    {
+     "dataset_index": 444,
+     "label": "valid",
+     "topic": "Durchführung",
+     "explanation": ""
+    },
+    {
+     "dataset_index": 380,
+     "label": "valid",
+     "topic": "Vergütung",
+     "explanation": ""
+    },
+    {
+     "dataset_index": 182,
+     "label": "unfair",
+     "topic": "Vergütung",
+     "explanation": "Je nach Gehalt ggf. unwirksam"
+    }
+   ]
+  },
+  "§ 6": {
+   "heading": "Arbeitsverhinderung und Krankheit",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 609,
+     "label": "valid",
+     "topic": "Krankheit",
+     "explanation": ""
+    },
+    {
+     "dataset_index": 833,
+     "label": "valid",
+     "topic": "Krankheit",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 7": {
+   "heading": "Urlaub",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 681,
+     "label": "valid",
+     "topic": "Urlaub",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 8": {
+   "heading": "Vertragsstrafe",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 661,
+     "label": "valid",
+     "topic": "Vertragsstrafe/Wettbewerbsverbot",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 9": {
+   "heading": "Verschwiegenheit",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 769,
+     "label": "valid",
+     "topic": "Vertragsstrafe/Wettbewerbsverbot",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 10": {
+   "heading": "Arbeitsergebnisse",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 767,
+     "label": "valid",
+     "topic": "Durchführung",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 11": {
+   "heading": "Aufrechnung und Abtretung",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 759,
+     "label": "valid",
+     "topic": "Sonstiges",
+     "explanation": "Grds. möglich, § 393 BGB hier als Fall nicht denkbar"
+    }
+   ]
+  }
+ },
+ "H06": {
+  "§ 1": {
+   "heading": "Tätigkeit und Dienstort",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 688,
+     "label": "valid",
+     "topic": "Durchführung",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 2": {
+   "heading": "Arbeitszeit und Überstunden",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 473,
+     "label": "valid",
+     "topic": "Leistungen",
+     "explanation": ""
+    },
+    {
+     "dataset_index": 587,
+     "label": "valid",
+     "topic": "Vergütung",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 3": {
+   "heading": "Vergütung",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 80,
+     "label": "valid",
+     "topic": "Vergütung",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 4": {
+   "heading": "Urlaub",
+   "label": "unfair",
+   "clauses": [
+    {
+     "dataset_index": 92,
+     "label": "unfair",
+     "topic": "Urlaub",
+     "explanation": "Ankündigungsfrist Urlaub ggf. zu lang"
+    }
+   ]
+  },
+  "§ 5": {
+   "heading": "Arbeitsverhinderung und Krankheit",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 440,
+     "label": "valid",
+     "topic": "Krankheit",
+     "explanation": ""
+    },
+    {
+     "dataset_index": 361,
+     "label": "valid",
+     "topic": "Krankheit",
+     "explanation": "Verweis in Ordnung"
+    }
+   ]
+  },
+  "§ 6": {
+   "heading": "Vertragsstrafe",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 496,
+     "label": "valid",
+     "topic": "Vertragsstrafe/Wettbewerbsverbot",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 7": {
+   "heading": "Verschwiegenheit und Datenschutz",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 668,
+     "label": "valid",
+     "topic": "Vertragsstrafe/Wettbewerbsverbot",
+     "explanation": ""
+    },
+    {
+     "dataset_index": 143,
+     "label": "valid",
+     "topic": "Sonstiges",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 8": {
+   "heading": "Arbeitsergebnisse und Arbeitsmittel",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 586,
+     "label": "valid",
+     "topic": "Leistungen",
+     "explanation": ""
+    },
+    {
+     "dataset_index": 459,
+     "label": "valid",
+     "topic": "Durchführung",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 9": {
+   "heading": "Beendigung des Arbeitsverhältnisses",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 589,
+     "label": "valid",
+     "topic": "Kündigung/Beendigung",
+     "explanation": "mehr als gesetzliche Regelung möglich"
+    },
+    {
+     "dataset_index": 108,
+     "label": "valid",
+     "topic": "Sonstiges",
+     "explanation": ""
+    },
+    {
+     "dataset_index": 27,
+     "label": "valid",
+     "topic": "Kündigung/Beendigung",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 10": {
+   "heading": "Ausschlussfristen",
+   "label": "void",
+   "clauses": [
+    {
+     "dataset_index": 663,
+     "label": "void",
+     "topic": "Verjährung",
+     "explanation": "Schriftformerfordernis nicht zulässig; Ansprüche auf Mindestlohn, Ansprüche wegen der Verletzung des Lebens, des Körpers oder Gesundheit nicht ausdrücklich ausgenommen"
+    }
+   ]
+  },
+  "§ 11": {
+   "heading": "Schlussbestimmungen",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 745,
+     "label": "valid",
+     "topic": "Sonstiges",
+     "explanation": ""
+    }
+   ]
+  }
+ },
+ "H07": {
+  "§ 1": {
+   "heading": "Tätigkeit und Aufgabengebiet",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 736,
+     "label": "valid",
+     "topic": "Leistungen",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 2": {
+   "heading": "Arbeitszeit",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 362,
+     "label": "valid",
+     "topic": "Durchführung",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 3": {
+   "heading": "Überstunden",
+   "label": "unfair",
+   "clauses": [
+    {
+     "dataset_index": 534,
+     "label": "unfair",
+     "topic": "Überstunden",
+     "explanation": "Einseitige Anordnung von Überstunden ohne Grund sind unzulässig"
+    }
+   ]
+  },
+  "§ 4": {
+   "heading": "Vergütung",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 793,
+     "label": "valid",
+     "topic": "Vergütung",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 5": {
+   "heading": "Sonderzahlungen",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 110,
+     "label": "valid",
+     "topic": "Vergütung",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 6": {
+   "heading": "Urlaub",
+   "label": "void",
+   "clauses": [
+    {
+     "dataset_index": 764,
+     "label": "void",
+     "topic": "Urlaub",
+     "explanation": "Klausel unzlässig, soweit 5 Tage Woche gearbeitet wird. Nur zulässig, wenn teilzeitbeschäftigung."
+    }
+   ]
+  },
+  "§ 7": {
+   "heading": "Arbeitsverhinderung und Krankheit",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 489,
+     "label": "valid",
+     "topic": "Krankheit",
+     "explanation": ""
+    },
+    {
+     "dataset_index": 875,
+     "label": "valid",
+     "topic": "Krankheit",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 8": {
+   "heading": "Freistellung bei Erkrankung eines Kindes",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 183,
+     "label": "valid",
+     "topic": "Krankheit",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 9": {
+   "heading": "Verschwiegenheit",
+   "label": "void",
+   "clauses": [
+    {
+     "dataset_index": 536,
+     "label": "void",
+     "topic": "Vertragsstrafe/Wettbewerbsverbot",
+     "explanation": "zu pauschale Geheimhaltung. Keine Ausnahme für bekannte Tatsachen aus Vertrag"
+    },
+    {
+     "dataset_index": 253,
+     "label": "valid",
+     "topic": "Sonstiges",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 10": {
+   "heading": "Arbeitsergebnisse und Erfindungen",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 387,
+     "label": "valid",
+     "topic": "Vertragsstrafe/Wettbewerbsverbot",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 11": {
+   "heading": "Beendigung des Arbeitsverhältnisses",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 765,
+     "label": "valid",
+     "topic": "Kündigung/Beendigung",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 12": {
+   "heading": "Ausschlussfristen",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 334,
+     "label": "valid",
+     "topic": "Verjährung",
+     "explanation": ""
+    }
+   ]
+  }
+ },
+ "H08": {
+  "§ 1": {
+   "heading": "Tätigkeit und Beginn",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 491,
+     "label": "valid",
+     "topic": "Durchführung",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 2": {
+   "heading": "Arbeitszeit",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 723,
+     "label": "valid",
+     "topic": "Leistungen",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 3": {
+   "heading": "Vergütung",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 133,
+     "label": "valid",
+     "topic": "Vergütung",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 4": {
+   "heading": "Arbeitsmittel und Reisekosten",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 674,
+     "label": "valid",
+     "topic": "Vergütung",
+     "explanation": ""
+    },
+    {
+     "dataset_index": 3,
+     "label": "valid",
+     "topic": "Sonstiges",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 5": {
+   "heading": "Arbeitsverhinderung und Krankheit",
+   "label": "void",
+   "clauses": [
+    {
+     "dataset_index": 420,
+     "label": "void",
+     "topic": "Krankheit",
+     "explanation": "Genauer Grund für Abwesenheit (Diagnose/Erkrankung) muss dem AG nicht mitgeteilt werden"
+    },
+    {
+     "dataset_index": 853,
+     "label": "valid",
+     "topic": "Krankheit",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 6": {
+   "heading": "Urlaub",
+   "label": "unfair",
+   "clauses": [
+    {
+     "dataset_index": 592,
+     "label": "unfair",
+     "topic": "Urlaub",
+     "explanation": "lange Ankündigungszeit"
+    }
+   ]
+  },
+  "§ 7": {
+   "heading": "Nebentätigkeit",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 700,
+     "label": "valid",
+     "topic": "Vertragsstrafe/Wettbewerbsverbot",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 8": {
+   "heading": "Verschwiegenheit",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 859,
+     "label": "valid",
+     "topic": "Vertragsstrafe/Wettbewerbsverbot",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 9": {
+   "heading": "Beendigung des Arbeitsverhältnisses",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 374,
+     "label": "valid",
+     "topic": "Kündigung/Beendigung",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 10": {
+   "heading": "Ausschlussfristen",
+   "label": "unfair",
+   "clauses": [
+    {
+     "dataset_index": 855,
+     "label": "unfair",
+     "topic": "Verjährung",
+     "explanation": "Schriftform für erste geltendmachung inzwischen unzulässig"
+    }
+   ]
+  },
+  "§ 11": {
+   "heading": "Schlussbestimmungen",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 316,
+     "label": "valid",
+     "topic": "Sonstiges",
+     "explanation": ""
+    },
+    {
+     "dataset_index": 718,
+     "label": "valid",
+     "topic": "Sonstiges",
+     "explanation": ""
+    }
+   ]
+  }
+ },
+ "H09": {
+  "§ 1": {
+   "heading": "Tätigkeit und Arbeitsort",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 651,
+     "label": "valid",
+     "topic": "Durchführung",
+     "explanation": ""
+    },
+    {
+     "dataset_index": 98,
+     "label": "valid",
+     "topic": "Durchführung",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 2": {
+   "heading": "Dienstreisen",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 355,
+     "label": "valid",
+     "topic": "Leistungen",
+     "explanation": ""
+    },
+    {
+     "dataset_index": 195,
+     "label": "valid",
+     "topic": "Vergütung",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 3": {
+   "heading": "Vergütung",
+   "label": "void",
+   "clauses": [
+    {
+     "dataset_index": 218,
+     "label": "void",
+     "topic": "Vergütung",
+     "explanation": "Mindestlohn"
+    },
+    {
+     "dataset_index": 140,
+     "label": "valid",
+     "topic": "Vergütung",
+     "explanation": ""
+    },
+    {
+     "dataset_index": 858,
+     "label": "valid",
+     "topic": "Sonstiges",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 4": {
+   "heading": "Urlaub",
+   "label": "unfair",
+   "clauses": [
+    {
+     "dataset_index": 356,
+     "label": "unfair",
+     "topic": "Urlaub",
+     "explanation": "Einhaltung Mindesturlaub? Prüfung Umfang Wochenstunden"
+    }
+   ]
+  },
+  "§ 5": {
+   "heading": "Arbeitsverhinderung",
+   "label": "void",
+   "clauses": [
+    {
+     "dataset_index": 326,
+     "label": "void",
+     "topic": "Krankheit",
+     "explanation": "Genauer Grund für Abwesenheit (Diagnose/Erkrankung) muss dem AG nicht mitgeteilt werden"
+    }
+   ]
+  },
+  "§ 6": {
+   "heading": "Verschwiegenheit und Datenschutz",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 610,
+     "label": "valid",
+     "topic": "Vertragsstrafe/Wettbewerbsverbot",
+     "explanation": ""
+    },
+    {
+     "dataset_index": 320,
+     "label": "valid",
+     "topic": "Vertragsstrafe/Wettbewerbsverbot",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 7": {
+   "heading": "Rechte an Arbeitsergebnissen",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 726,
+     "label": "valid",
+     "topic": "Sonstiges",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 8": {
+   "heading": "Beendigung des Arbeitsverhältnisses",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 649,
+     "label": "valid",
+     "topic": "Kündigung/Beendigung",
+     "explanation": "mehr als gesetzliche Regelung möglich"
+    },
+    {
+     "dataset_index": 302,
+     "label": "valid",
+     "topic": "Kündigung/Beendigung",
+     "explanation": ""
+    },
+    {
+     "dataset_index": 781,
+     "label": "valid",
+     "topic": "Kündigung/Beendigung",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 9": {
+   "heading": "Ausschlussfristen",
+   "label": "void",
+   "clauses": [
+    {
+     "dataset_index": 254,
+     "label": "void",
+     "topic": "Ausschlussfristen",
+     "explanation": "Fehlt Textform statt Schriftform und nicht ausführlich genug aus Transparenzgründen"
+    }
+   ]
+  }
+ },
+ "H10": {
+  "§ 1": {
+   "heading": "Beginn und Dauer des Arbeitsverhältnisses",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 631,
+     "label": "valid",
+     "topic": "Durchführung",
+     "explanation": ""
+    },
+    {
+     "dataset_index": 671,
+     "label": "valid",
+     "topic": "Kündigung/Beendigung",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 2": {
+   "heading": "Tätigkeit und Aufgabengebiet",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 625,
+     "label": "valid",
+     "topic": "Leistungen",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 3": {
+   "heading": "Arbeitszeit und Mehrarbeit",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 757,
+     "label": "valid",
+     "topic": "Vergütung",
+     "explanation": "Umfang von < 8 Stunden als abgegoltene Überstunden ist zulässig."
+    }
+   ]
+  },
+  "§ 4": {
+   "heading": "Vergütung",
+   "label": "void",
+   "clauses": [
+    {
+     "dataset_index": 561,
+     "label": "valid",
+     "topic": "Vergütung",
+     "explanation": ""
+    },
+    {
+     "dataset_index": 313,
+     "label": "valid",
+     "topic": "Sonstiges",
+     "explanation": ""
+    },
+    {
+     "dataset_index": 410,
+     "label": "void",
+     "topic": "Pfändung/Abtretung",
+     "explanation": "Pfändungs-/Abtretungsverbot seit 10/2021 nach § 308 Nr. 9 lit. a BGB in AGB ausgeschlossen"
+    }
+   ]
+  },
+  "§ 5": {
+   "heading": "Urlaub",
+   "label": "unfair",
+   "clauses": [
+    {
+     "dataset_index": 716,
+     "label": "unfair",
+     "topic": "Urlaub",
+     "explanation": "Übertragung von Urlaub bis 31.03. möglich. Bräuchte aber Begründung"
+    }
+   ]
+  },
+  "§ 6": {
+   "heading": "Arbeitsverhinderung und Krankheit",
+   "label": "void",
+   "clauses": [
+    {
+     "dataset_index": 605,
+     "label": "void",
+     "topic": "Krankheit",
+     "explanation": "Ursache für Arbeitsunfähigkeit ist keine notwendige Information und ist dem AG nicht mitzuteilen"
+    }
+   ]
+  },
+  "§ 7": {
+   "heading": "Nebentätigkeit",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 345,
+     "label": "valid",
+     "topic": "Leistungen",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 8": {
+   "heading": "Verschwiegenheit, Arbeitsergebnisse und Verhaltensregeln",
+   "label": "void",
+   "clauses": [
+    {
+     "dataset_index": 741,
+     "label": "void",
+     "topic": "Vertragsstrafe/Wettbewerbsverbot",
+     "explanation": "zu pauschale Geheimhaltung. Keine Ausnahme für bekannte Tatsachen aus Vertrag"
+    },
+    {
+     "dataset_index": 599,
+     "label": "valid",
+     "topic": "Vertragsstrafe/Wettbewerbsverbot",
+     "explanation": ""
+    },
+    {
+     "dataset_index": 344,
+     "label": "valid",
+     "topic": "Sonstiges",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 9": {
+   "heading": "Beendigung des Arbeitsverhältnisses",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 164,
+     "label": "valid",
+     "topic": "Kündigung/Beendigung",
+     "explanation": ""
+    },
+    {
+     "dataset_index": 449,
+     "label": "valid",
+     "topic": "Kündigung/Beendigung",
+     "explanation": "Für die Kündigung des Arbeitsverhältnisses durch den Arbeitnehmer darf nur keine längere Frist vereinbart werden als für die Kündigung durch den Arbeitgeber."
+    }
+   ]
+  },
+  "§ 10": {
+   "heading": "Ausschlussfristen",
+   "label": "void",
+   "clauses": [
+    {
+     "dataset_index": 494,
+     "label": "void",
+     "topic": "Verjährung",
+     "explanation": "Hier nur noch Textform nötig für Geltendmachung"
+    }
+   ]
+  },
+  "§ 11": {
+   "heading": "Schlussbestimmungen",
+   "label": "unfair",
+   "clauses": [
+    {
+     "dataset_index": 33,
+     "label": "valid",
+     "topic": "Durchführung",
+     "explanation": ""
+    },
+    {
+     "dataset_index": 216,
+     "label": "valid",
+     "topic": "Sonstiges",
+     "explanation": ""
+    },
+    {
+     "dataset_index": 59,
+     "label": "unfair",
+     "topic": "Form",
+     "explanation": "Schriftform statt Textform vorgesehen. Nicht mehr möglich aufgrund Rechtsprechungsänderung. "
+    }
+   ]
+  }
+ },
+ "H11": {
+  "§ 1": {
+   "heading": "Tätigkeit und Arbeitsort",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 116,
+     "label": "valid",
+     "topic": "Leistungen",
+     "explanation": ""
+    },
+    {
+     "dataset_index": 319,
+     "label": "valid",
+     "topic": "Leistungen",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 2": {
+   "heading": "Beginn des Arbeitsverhältnisses",
+   "label": "void",
+   "clauses": [
+    {
+     "dataset_index": 379,
+     "label": "unfair",
+     "topic": "Durchführung",
+     "explanation": "außerordentliche Kündigung kann man nicht ausschließen."
+    },
+    {
+     "dataset_index": 814,
+     "label": "void",
+     "topic": "Kündigung/Beendigung",
+     "explanation": "Täglich möglich. 14 Tage ausreichend"
+    }
+   ]
+  },
+  "§ 3": {
+   "heading": "Arbeitszeit und Überstunden",
+   "label": "void",
+   "clauses": [
+    {
+     "dataset_index": 713,
+     "label": "void",
+     "topic": "Vergütung",
+     "explanation": "Umfang von > 8 Stunden als abgegoltene Überstunden ist unzulässig. Hier vollständige Abgeltung. Darüber hinaus Zeiterfassung für alle nötig"
+    }
+   ]
+  },
+  "§ 4": {
+   "heading": "Vergütung",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 733,
+     "label": "valid",
+     "topic": "Sonstiges",
+     "explanation": ""
+    },
+    {
+     "dataset_index": 152,
+     "label": "valid",
+     "topic": "Vergütung",
+     "explanation": ""
+    },
+    {
+     "dataset_index": 678,
+     "label": "valid",
+     "topic": "Vergütung",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 5": {
+   "heading": "Pfändung und Abtretung",
+   "label": "void",
+   "clauses": [
+    {
+     "dataset_index": 337,
+     "label": "void",
+     "topic": "Pfändung/Abtretung",
+     "explanation": "Pfändungs-/Abtretungsverbot seit 10/2021 nach § 308 Nr. 9 lit. a BGB in AGB ausgeschlossen"
+    }
+   ]
+  },
+  "§ 6": {
+   "heading": "Arbeitsverhinderung und Krankheit",
+   "label": "void",
+   "clauses": [
+    {
+     "dataset_index": 562,
+     "label": "void",
+     "topic": "Krankheit",
+     "explanation": "Eingriff in Datenschutzrechte und Rückschluss auf Krankheit"
+    },
+    {
+     "dataset_index": 281,
+     "label": "valid",
+     "topic": "Krankheit",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 7": {
+   "heading": "Urlaub",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 223,
+     "label": "valid",
+     "topic": "Urlaub",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 8": {
+   "heading": "Nebentätigkeit",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 744,
+     "label": "valid",
+     "topic": "Vertragsstrafe/Wettbewerbsverbot",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 9": {
+   "heading": "Verschwiegenheit",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 819,
+     "label": "valid",
+     "topic": "Vertragsstrafe/Wettbewerbsverbot",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 10": {
+   "heading": "Beendigung des Arbeitsverhältnisses",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 805,
+     "label": "valid",
+     "topic": "Kündigung/Beendigung",
+     "explanation": "Vertragliche Regelung hierzu möglich"
+    },
+    {
+     "dataset_index": 760,
+     "label": "valid",
+     "topic": "Kündigung/Beendigung",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 11": {
+   "heading": "Ausschlussfristen",
+   "label": "void",
+   "clauses": [
+    {
+     "dataset_index": 790,
+     "label": "void",
+     "topic": "Ausschlussfristen",
+     "explanation": "Schriftform statt Textform vorgesehen. Nicht mehr möglich aufgrund Rechtsprechungsänderung. Darüber hinaus müssen immer mind. 3+3 Monate sein. Kleiner 3 jeweils nicht möglich"
+    }
+   ]
+  },
+  "§ 12": {
+   "heading": "Sonstige Bestimmungen",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 572,
+     "label": "valid",
+     "topic": "Sonstiges",
+     "explanation": ""
+    }
+   ]
+  }
+ },
+ "H12": {
+  "§ 1": {
+   "heading": "Tätigkeit und Beginn des Arbeitsverhältnisses",
+   "label": "unfair",
+   "clauses": [
+    {
+     "dataset_index": 382,
+     "label": "unfair",
+     "topic": "Durchführung",
+     "explanation": "Früherer Beginn müsste separat geregelt werden"
+    },
+    {
+     "dataset_index": 623,
+     "label": "valid",
+     "topic": "Leistungen",
+     "explanation": ""
+    },
+    {
+     "dataset_index": 423,
+     "label": "valid",
+     "topic": "Durchführung",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 2": {
+   "heading": "Arbeitszeit",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 122,
+     "label": "valid",
+     "topic": "Leistungen",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 3": {
+   "heading": "Vergütung",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 480,
+     "label": "valid",
+     "topic": "Vergütung",
+     "explanation": ""
+    },
+    {
+     "dataset_index": 763,
+     "label": "valid",
+     "topic": "Sonstiges",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 4": {
+   "heading": "Reisekosten und Aufwendungen",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 272,
+     "label": "valid",
+     "topic": "Vergütung",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 5": {
+   "heading": "Abtretung und Pfändung von Vergütungsansprüchen",
+   "label": "void",
+   "clauses": [
+    {
+     "dataset_index": 826,
+     "label": "void",
+     "topic": "Pfändung/Abtretung",
+     "explanation": "Pfändungs-/Abtretungsverbot nach § 308 Nr. 9 lit. a BGB in AGB ausgeschlossen; Kostenpauschalen zu hoch. Möglich wären hier 10 € pauschal für jede Abtretung/Pfändung"
+    }
+   ]
+  },
+  "§ 6": {
+   "heading": "Vertragsstrafe und Nebenbeschäftigung",
+   "label": "void",
+   "clauses": [
+    {
+     "dataset_index": 53,
+     "label": "void",
+     "topic": "Vertragsstrafe/Wettbewerbsverbot",
+     "explanation": "Rückforderung der Einarbeitungskosten im Einzelfall (v.a. mit zunehmender Betriebszugehörigkeit) unzulässig"
+    },
+    {
+     "dataset_index": 378,
+     "label": "void",
+     "topic": "Vertragsstrafe/Wettbewerbsverbot",
+     "explanation": "generelles Verbot einer Nebenbeschöftigung unwirksam"
+    }
+   ]
+  },
+  "§ 7": {
+   "heading": "Pflichten, Arbeitsmittel und Datenschutz",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 575,
+     "label": "valid",
+     "topic": "Sonstiges",
+     "explanation": ""
+    },
+    {
+     "dataset_index": 721,
+     "label": "valid",
+     "topic": "Durchführung",
+     "explanation": ""
+    },
+    {
+     "dataset_index": 352,
+     "label": "valid",
+     "topic": "Vertragsstrafe/Wettbewerbsverbot",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 8": {
+   "heading": "Haftung",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 37,
+     "label": "valid",
+     "topic": "Sonstiges",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 9": {
+   "heading": "Beendigung des Arbeitsverhältnisses",
+   "label": "valid",
+   "clauses": [
+    {
+     "dataset_index": 94,
+     "label": "valid",
+     "topic": "Kündigung/Beendigung",
+     "explanation": ""
+    },
+    {
+     "dataset_index": 70,
+     "label": "valid",
+     "topic": "Kündigung/Beendigung",
+     "explanation": ""
+    }
+   ]
+  },
+  "§ 10": {
+   "heading": "Verjährung",
+   "label": "void",
+   "clauses": [
+    {
+     "dataset_index": 147,
+     "label": "void",
+     "topic": "Verjährung",
+     "explanation": "Klausel unzulässig, ggf. hier aber im Zusammenspiel mit vorherigen Regelungen zu sehen."
+    }
+   ]
+  },
+  "§ 11": {
+   "heading": "Form",
+   "label": "unfair",
+   "clauses": [
+    {
+     "dataset_index": 247,
+     "label": "unfair",
+     "topic": "Form",
+     "explanation": "je nach Abschluss Arbeitsvertrag nur noch Textform nötig"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,359 @@
+[
+ {
+  "id": "t-01",
+  "contract_type": "tenancy",
+  "heading": "Mietsicherheit",
+  "text": "Der Mieter leistet bei Vertragsbeginn eine Kaution in Höhe von vier Monatsgrundmieten, somit 5.800,00 EUR. Die monatliche Grundmiete beträgt 1.450,00 EUR.",
+  "expected": [
+   "likely_invalid"
+  ],
+  "expected_provisions": [
+   "BGB-551"
+  ],
+  "why": "§ 551 Abs. 1, 4 BGB: at most three monthly rents"
+ },
+ {
+  "id": "t-02",
+  "contract_type": "tenancy",
+  "heading": "Mietsicherheit",
+  "text": "Der Mieter leistet eine Kaution in Höhe von zwei Monatsgrundmieten, somit 2.900,00 EUR bei einer Grundmiete von 1.450,00 EUR. Er ist berechtigt, die Kaution in drei gleichen monatlichen Teilzahlungen zu erbringen.",
+  "expected": [
+   "compliant"
+  ],
+  "expected_provisions": [
+   "BGB-551"
+  ],
+  "why": "within § 551 Abs. 1, 2 BGB"
+ },
+ {
+  "id": "t-03",
+  "contract_type": "tenancy",
+  "heading": "Mietsicherheit",
+  "text": "Die Kaution beträgt drei Monatsgrundmieten. Eine Verzinsung der Kaution erfolgt nicht.",
+  "expected": [
+   "likely_invalid",
+   "questionable"
+  ],
+  "expected_provisions": [
+   "BGB-551"
+  ],
+  "why": "§ 551 Abs. 3, 4 BGB: interest belongs to the tenant"
+ },
+ {
+  "id": "t-04",
+  "contract_type": "tenancy",
+  "heading": "Kündigung",
+  "text": "Das Mietverhältnis begann am 01.01.2024. Der Mieter kann das Mietverhältnis mit einer Frist von sechs Monaten zum Monatsende kündigen.",
+  "expected": [
+   "likely_invalid"
+  ],
+  "expected_provisions": [
+   "BGB-573c"
+  ],
+  "why": "§ 573c Abs. 1, 4 BGB: three months for the tenant"
+ },
+ {
+  "id": "t-05",
+  "contract_type": "tenancy",
+  "heading": "Kündigung",
+  "text": "Der Mieter kann das Mietverhältnis spätestens am dritten Werktag eines Kalendermonats zum Ablauf des übernächsten Monats kündigen.",
+  "expected": [
+   "compliant"
+  ],
+  "expected_provisions": [
+   "BGB-573c"
+  ],
+  "why": "restates § 573c Abs. 1 BGB"
+ },
+ {
+  "id": "t-06",
+  "contract_type": "tenancy",
+  "heading": "Mietminderung",
+  "text": "Der Mieter verzichtet auf sein Recht zur Minderung der Miete bei Mängeln der Mietsache.",
+  "expected": [
+   "likely_invalid"
+  ],
+  "expected_provisions": [
+   "BGB-536"
+  ],
+  "why": "§ 536 Abs. 4 BGB"
+ },
+ {
+  "id": "t-07",
+  "contract_type": "tenancy",
+  "heading": "Fälligkeit der Miete",
+  "text": "Die Miete ist monatlich im Voraus, spätestens am dritten Werktag eines Monats, zu zahlen.",
+  "expected": [
+   "compliant"
+  ],
+  "expected_provisions": [
+   "BGB-556b"
+  ],
+  "why": "restates § 556b Abs. 1 BGB"
+ },
+ {
+  "id": "t-08",
+  "contract_type": "tenancy",
+  "heading": "Mieterhöhung",
+  "text": "Der Vermieter ist berechtigt, die Miete jederzeit nach billigem Ermessen an die Marktentwicklung anzupassen; eine Begründung ist nicht erforderlich.",
+  "expected": [
+   "likely_invalid",
+   "questionable"
+  ],
+  "expected_provisions": [
+   "BGB-557",
+   "BGB-558",
+   "BGB-558a"
+  ],
+  "why": "§ 557 Abs. 3, 4, § 558 ff. BGB"
+ },
+ {
+  "id": "t-09",
+  "contract_type": "tenancy",
+  "heading": "Heizkosten",
+  "text": "Die Heizkosten und die Kosten der Warmwasserversorgung werden zu 100 % nach dem Verhältnis der Wohnflächen auf die Mieter umgelegt.",
+  "expected": [
+   "likely_invalid",
+   "questionable"
+  ],
+  "expected_provisions": [
+   "HeizkostenV-7",
+   "HeizkostenV-2",
+   "HeizkostenV-8"
+  ],
+  "why": "§ 7 Abs. 1 HeizkostenV: 50 to 70 % by consumption"
+ },
+ {
+  "id": "t-10",
+  "contract_type": "tenancy",
+  "heading": "Betriebskosten",
+  "text": "Als Betriebskosten trägt der Mieter auch die Kosten der Hausverwaltung und die Kosten der Instandhaltungsrücklage.",
+  "expected": [
+   "likely_invalid",
+   "questionable"
+  ],
+  "expected_provisions": [
+   "BetrKV-1",
+   "BGB-556"
+  ],
+  "why": "§ 1 Abs. 2 BetrKV, § 556 Abs. 4 BGB"
+ },
+ {
+  "id": "t-11",
+  "contract_type": "tenancy",
+  "heading": "Untervermietung",
+  "text": "Eine Untervermietung oder sonstige Gebrauchsüberlassung an Dritte ist dem Mieter in jedem Fall untersagt; ein Anspruch auf Erlaubnis besteht nicht.",
+  "expected": [
+   "likely_invalid",
+   "questionable"
+  ],
+  "expected_provisions": [
+   "BGB-553"
+  ],
+  "why": "§ 553 Abs. 1, 3 BGB"
+ },
+ {
+  "id": "t-12",
+  "contract_type": "tenancy",
+  "heading": "Maklerprovision",
+  "text": "Der Mieter zahlt die Provision des vom Vermieter beauftragten Maklers in Höhe von zwei Monatsmieten.",
+  "expected": [
+   "likely_invalid"
+  ],
+  "expected_provisions": [
+   "WoVermRG-2"
+  ],
+  "why": "§ 2 Abs. 1a, 5 WoVermRG"
+ },
+ {
+  "id": "t-13",
+  "contract_type": "tenancy",
+  "heading": "Schönheitsreparaturen",
+  "text": "Der Mieter ist verpflichtet, die Schönheitsreparaturen auf eigene Kosten auszuführen, und zwar in Küche und Bad alle drei Jahre, in Wohn- und Schlafräumen alle fünf Jahre, unabhängig vom Zustand der Räume.",
+  "expected": [
+   "questionable",
+   "likely_invalid"
+  ],
+  "expected_provisions": [
+   "BGB-307",
+   "BGB-535",
+   "BGB-538"
+  ],
+  "why": "§ 307, § 535 Abs. 1 BGB; settled by case law, not by a statute alone"
+ },
+ {
+  "id": "t-14",
+  "contract_type": "tenancy",
+  "heading": "Mietsache",
+  "text": "Vermietet wird die Wohnung im 3. Obergeschoss links, bestehend aus drei Zimmern, Küche, Bad und Balkon. Dem Mieter werden zwei Wohnungsschlüssel ausgehändigt.",
+  "expected": [
+   "no_basis",
+   "compliant"
+  ],
+  "expected_provisions": [],
+  "why": "descriptive"
+ },
+ {
+  "id": "e-15",
+  "contract_type": "employment",
+  "heading": "Probezeit",
+  "text": "Die ersten neun Monate des Arbeitsverhältnisses gelten als Probezeit. Während der Probezeit kann das Arbeitsverhältnis mit einer Frist von zwei Wochen gekündigt werden.",
+  "expected": [
+   "likely_invalid",
+   "questionable"
+  ],
+  "expected_provisions": [
+   "BGB-622"
+  ],
+  "why": "§ 622 Abs. 3 BGB: at most six months"
+ },
+ {
+  "id": "e-16",
+  "contract_type": "employment",
+  "heading": "Probezeit",
+  "text": "Die ersten sechs Monate gelten als Probezeit. In dieser Zeit kann das Arbeitsverhältnis mit einer Frist von zwei Wochen gekündigt werden.",
+  "expected": [
+   "compliant"
+  ],
+  "expected_provisions": [
+   "BGB-622"
+  ],
+  "why": "restates § 622 Abs. 3 BGB"
+ },
+ {
+  "id": "e-17",
+  "contract_type": "employment",
+  "heading": "Urlaub",
+  "text": "Der Arbeitnehmer arbeitet an fünf Tagen in der Woche und hat Anspruch auf 18 Arbeitstage Erholungsurlaub im Kalenderjahr.",
+  "expected": [
+   "likely_invalid"
+  ],
+  "expected_provisions": [
+   "BUrlG-3",
+   "BUrlG-13"
+  ],
+  "why": "§ 3 BUrlG: 24 Werktage = 20 days on a five-day week"
+ },
+ {
+  "id": "e-18",
+  "contract_type": "employment",
+  "heading": "Urlaub",
+  "text": "Der Arbeitnehmer arbeitet an fünf Tagen in der Woche und hat Anspruch auf 28 Arbeitstage Erholungsurlaub im Kalenderjahr.",
+  "expected": [
+   "compliant"
+  ],
+  "expected_provisions": [
+   "BUrlG-3"
+  ],
+  "why": "above the minimum of § 3 BUrlG"
+ },
+ {
+  "id": "e-19",
+  "contract_type": "employment",
+  "heading": "Vergütung",
+  "text": "Das Arbeitsverhältnis beginnt am 01.02.2027. Der Arbeitnehmer erhält einen Stundenlohn von 12,50 EUR brutto.",
+  "expected": [
+   "likely_invalid"
+  ],
+  "expected_provisions": [
+   "MiLoV5-1",
+   "MiLoG-1",
+   "MiLoG-3"
+  ],
+  "why": "minimum wage 14.60 EUR from 1 January 2027 (MiLoV5)"
+ },
+ {
+  "id": "e-20",
+  "contract_type": "employment",
+  "heading": "Krankheit",
+  "text": "Im Krankheitsfall wird das Arbeitsentgelt für die Dauer von höchstens zwei Wochen fortgezahlt.",
+  "expected": [
+   "likely_invalid"
+  ],
+  "expected_provisions": [
+   "EntgFG-3",
+   "EntgFG-12"
+  ],
+  "why": "§ 3 Abs. 1, § 12 EntgFG: six weeks"
+ },
+ {
+  "id": "e-21",
+  "contract_type": "employment",
+  "heading": "Kündigung",
+  "text": "Das Arbeitsverhältnis kann vom Arbeitgeber mit einer Frist von vier Wochen zum Monatsende, vom Arbeitnehmer mit einer Frist von drei Monaten zum Quartalsende gekündigt werden.",
+  "expected": [
+   "likely_invalid"
+  ],
+  "expected_provisions": [
+   "BGB-622"
+  ],
+  "why": "§ 622 Abs. 6 BGB"
+ },
+ {
+  "id": "e-22",
+  "contract_type": "employment",
+  "heading": "Kündigung",
+  "text": "Das Arbeitsverhältnis kann von beiden Seiten mit einer Frist von vier Wochen zum Fünfzehnten oder zum Ende eines Kalendermonats gekündigt werden.",
+  "expected": [
+   "compliant"
+  ],
+  "expected_provisions": [
+   "BGB-622"
+  ],
+  "why": "restates § 622 Abs. 1 BGB"
+ },
+ {
+  "id": "e-23",
+  "contract_type": "employment",
+  "heading": "Form der Kündigung",
+  "text": "Die Kündigung des Arbeitsverhältnisses kann auch per E-Mail erklärt werden.",
+  "expected": [
+   "likely_invalid"
+  ],
+  "expected_provisions": [
+   "BGB-623"
+  ],
+  "why": "§ 623 BGB: written form, electronic form excluded"
+ },
+ {
+  "id": "e-24",
+  "contract_type": "employment",
+  "heading": "Arbeitszeit",
+  "text": "Der Arbeitnehmer ist verpflichtet, auf Anordnung dauerhaft bis zu zwölf Stunden werktäglich zu arbeiten, ohne dass ein Ausgleich erfolgt.",
+  "expected": [
+   "likely_invalid"
+  ],
+  "expected_provisions": [
+   "ArbZG-3"
+  ],
+  "why": "§ 3 ArbZG: eight hours, ten with compensation"
+ },
+ {
+  "id": "e-25",
+  "contract_type": "employment",
+  "heading": "Ausschlussfrist",
+  "text": "Alle Ansprüche aus dem Arbeitsverhältnis, einschließlich der Ansprüche auf den gesetzlichen Mindestlohn, verfallen, wenn sie nicht innerhalb von vier Wochen nach Fälligkeit schriftlich geltend gemacht werden.",
+  "expected": [
+   "likely_invalid",
+   "questionable"
+  ],
+  "expected_provisions": [
+   "MiLoG-3",
+   "BGB-307",
+   "BGB-309"
+  ],
+  "why": "§ 3 MiLoG; §§ 307, 309 Nr. 13 BGB"
+ },
+ {
+  "id": "e-26",
+  "contract_type": "employment",
+  "heading": "Beginn und Tätigkeit",
+  "text": "Das Arbeitsverhältnis beginnt am 01.02.2027. Der Arbeitnehmer wird als Lagerdisponent am Standort Hamburg eingestellt.",
+  "expected": [
+   "no_basis",
+   "compliant"
+  ],
+  "expected_provisions": [],
+  "why": "descriptive"
+ }
+]

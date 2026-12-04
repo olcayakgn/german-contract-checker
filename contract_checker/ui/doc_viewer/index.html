@@ -1,0 +1,111 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  html, body { margin: 0; padding: 0; background: transparent;
+    font-family: -apple-system, system-ui, "Segoe UI", Roboto, sans-serif; }
+  .legend { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center;
+    font-size: 12px; color: #555; margin: 2px 0 10px; }
+  .legend span i { display: inline-block; width: 12px; height: 12px; border-radius: 2px;
+    margin-right: 5px; vertical-align: -2px; }
+  .page { position: relative; margin: 0 auto 18px; max-width: 920px;
+    box-shadow: 0 1px 8px rgba(0,0,0,.28); background: #fff; }
+  .page img { display: block; width: 100%; height: auto; }
+  .pageno { position: absolute; right: 8px; top: 6px; font-size: 11px; color: #999; }
+  .region { position: absolute; border: 2px solid; border-radius: 3px; cursor: pointer;
+    box-sizing: border-box; transition: background-color .12s; }
+  .tag { position: absolute; left: -2px; bottom: 100%; font-size: 10.5px; font-weight: 600;
+    color: #fff; padding: 1px 6px; border-radius: 4px 4px 0 0; white-space: nowrap;
+    pointer-events: none; line-height: 1.5; }
+  .region.at-top .tag { bottom: auto; top: -2px; border-radius: 3px 0 4px 0; }
+  .tip { position: absolute; z-index: 20; max-width: 380px; background: #15181d; color: #fff;
+    font-size: 12.5px; line-height: 1.45; padding: 9px 11px; border-radius: 7px;
+    pointer-events: none; box-shadow: 0 3px 14px rgba(0,0,0,.4); display: none; }
+  .tip b { display: block; margin-bottom: 3px; font-size: 13px; }
+  .tip .more { display: block; margin-top: 6px; opacity: .72; font-style: italic; }
+  .empty { text-align: center; color: #777; font-size: 13px; padding: 24px; }
+</style>
+</head>
+<body>
+<div id="legend" class="legend"></div>
+<div id="root"></div>
+<div id="tip" class="tip"></div>
+<script>
+(function () {
+  const send = (type, data) =>
+    window.parent.postMessage(Object.assign({ isStreamlitMessage: true, type: type }, data || {}), "*");
+  const setHeight = () =>
+    send("streamlit:setFrameHeight", { height: document.documentElement.scrollHeight + 8 });
+  const hex2rgba = (hex, a) => {
+    const n = parseInt(hex.replace("#", ""), 16);
+    return `rgba(${(n >> 16) & 255}, ${(n >> 8) & 255}, ${n & 255}, ${a})`;
+  };
+  const tip = document.getElementById("tip");
+  let rendered = false;
+
+  function render(args) {
+    if (rendered) return;            // re-renders carry the same document; keep DOM & scroll
+    rendered = true;
+    const root = document.getElementById("root");
+    const legend = document.getElementById("legend");
+    legend.innerHTML = "";
+    (args.legend || []).forEach(l => {
+      const s = document.createElement("span");
+      s.innerHTML = `<i style="background:${l.color}"></i>${l.label}`;
+      legend.appendChild(s);
+    });
+    const pages = args.pages || [];
+    if (!pages.length) { root.innerHTML = '<div class="empty">No pages to show.</div>'; setHeight(); return; }
+    pages.forEach((b64, pno) => {
+      const page = document.createElement("div");
+      page.className = "page";
+      const img = document.createElement("img");
+      img.src = "data:image/png;base64," + b64;
+      img.onload = setHeight;
+      page.appendChild(img);
+      const no = document.createElement("div");
+      no.className = "pageno"; no.textContent = "Page " + (pno + 1);
+      page.appendChild(no);
+      (args.regions || []).filter(r => r.page === pno).forEach(r => {
+        const d = document.createElement("div");
+        d.className = "region" + (r.y0 < 0.03 ? " at-top" : "");
+        d.style.left = (r.x0 * 100) + "%"; d.style.top = (r.y0 * 100) + "%";
+        d.style.width = ((r.x1 - r.x0) * 100) + "%"; d.style.height = ((r.y1 - r.y0) * 100) + "%";
+        d.style.borderColor = r.color;
+        d.style.backgroundColor = hex2rgba(r.color, 0.16);
+        const tag = document.createElement("span");
+        tag.className = "tag"; tag.style.background = r.color; tag.textContent = r.clause_id;
+        d.appendChild(tag);
+        d.addEventListener("mouseenter", () => {
+          d.style.backgroundColor = hex2rgba(r.color, 0.30);
+          tip.innerHTML = `<b>${r.label}</b>${r.tooltip}<span class="more">Click to read more…</span>`;
+          tip.style.display = "block";
+        });
+        d.addEventListener("mousemove", e => {
+          const x = Math.min(e.pageX + 14, document.documentElement.clientWidth - 400);
+          tip.style.left = Math.max(4, x) + "px"; tip.style.top = (e.pageY + 14) + "px";
+        });
+        d.addEventListener("mouseleave", () => {
+          d.style.backgroundColor = hex2rgba(r.color, 0.16); tip.style.display = "none";
+        });
+        d.addEventListener("click", () =>
+          send("streamlit:setComponentValue", { value: { clause_id: r.clause_id, ts: Date.now() }, dataType: "json" }));
+        page.appendChild(d);
+      });
+      root.appendChild(page);
+    });
+    setHeight();
+  }
+
+  window.addEventListener("message", e => {
+    const d = e.data;
+    if (d && d.type === "streamlit:render") render(d.args || {});
+  });
+  window.addEventListener("resize", setHeight);
+  try { window.frameElement && window.frameElement.removeAttribute("title"); } catch (e) {}
+  send("streamlit:componentReady", { apiVersion: 1 });
+})();
+</script>
+</body>
+</html>

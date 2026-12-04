@@ -1,0 +1,650 @@
+{
+ "summary": {
+  "contracts": 3,
+  "refused": 0,
+  "sections": 32,
+  "void_sections": 9,
+  "void_flagged": 1,
+  "void_as_likely_invalid": 0,
+  "unfair_sections": 3,
+  "unfair_flagged": 2,
+  "valid_sections": 20,
+  "valid_flagged": 2,
+  "precision_flags_on_real_problems": [
+   3,
+   5
+  ],
+  "grounded": 10,
+  "skipped_by_triage": 0,
+  "problems_skipped_by_triage": 0,
+  "errors": 22,
+  "type_detected": {
+   "employment": 2,
+   "tenancy": 1
+  },
+  "by_topic": {
+   "Ausschlussfristen": [
+    0,
+    2
+   ],
+   "Durchführung": [
+    0,
+    1
+   ],
+   "Krankheit": [
+    1,
+    3
+   ],
+   "Kündigung/Beendigung": [
+    0,
+    1
+   ],
+   "Pfändung/Abtretung": [
+    0,
+    1
+   ],
+   "Sonstiges": [
+    0,
+    1
+   ],
+   "Urlaub": [
+    1,
+    2
+   ],
+   "Vergütung": [
+    0,
+    2
+   ],
+   "Verjährung": [
+    1,
+    1
+   ]
+  },
+  "tokens": 2102403,
+  "cost_usd": 1.6043,
+  "seconds_per_contract": 137.9
+ },
+ "contracts": [
+  {
+   "contract": "H08",
+   "sections_found": [
+    "Präambel",
+    "§ 1",
+    "§ 2",
+    "§ 3",
+    "§ 4",
+    "§ 5",
+    "§ 6",
+    "§ 7",
+    "§ 8",
+    "§ 9",
+    "§ 10",
+    "§ 11"
+   ],
+   "sections": [
+    {
+     "id": "§ 1",
+     "heading": "Tätigkeit und Beginn",
+     "truth": "valid",
+     "topics": [
+      "Durchführung"
+     ],
+     "why": "",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BGB-622"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 2",
+     "heading": "Arbeitszeit",
+     "truth": "valid",
+     "topics": [
+      "Leistungen"
+     ],
+     "why": "",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "ArbZG-3",
+      "ArbZG-9",
+      "BGB-611a",
+      "GewO-106"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 3",
+     "heading": "Vergütung",
+     "truth": "valid",
+     "topics": [
+      "Vergütung"
+     ],
+     "why": "",
+     "verdict": "no_basis",
+     "grounded": false,
+     "skipped_by_triage": false,
+     "cited": [],
+     "error": "OpenAIInvalidRequestError: Error code: 400 - {'error': {'message': 'Provider returned error', 'code': 400, 'metadata': {'raw': '{\"object\":\"error\",\"message\":\"Assistant message must have either content or tool_calls, but not none.\",\"type\":\"invalid_request_assistant_message\",\"param\":null,\"code\":\"3240\",\"raw_status_code\":400}', 'provider_name': 'Mistral', 'is_byok': False, 'previous_errors': [{'code': 400, 'message': 'Provider returned error', 'provider_name': 'Mistral', 'raw': '{\"object\":\"error\",\"message\":\"Assistant message must have either content or tool_calls, but not none.\",\"type\":\"invalid_request_assistant_message\",\"param\":null,\"code\":\"3240\",\"raw_status_code\":400}'}]}}, 'user_id': 'org_3B1VMJCiUczht4IoKzSQ2mRlyxs'}"
+    },
+    {
+     "id": "§ 4",
+     "heading": "Arbeitsmittel und Reisekosten",
+     "truth": "valid",
+     "topics": [
+      "Sonstiges",
+      "Vergütung"
+     ],
+     "why": "",
+     "verdict": "questionable",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BGB-669",
+      "BGB-670"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 5",
+     "heading": "Arbeitsverhinderung und Krankheit",
+     "truth": "void",
+     "topics": [
+      "Krankheit"
+     ],
+     "why": "Genauer Grund für Abwesenheit (Diagnose/Erkrankung) muss dem AG nicht mitgeteilt werden",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "EntgFG-5"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 6",
+     "heading": "Urlaub",
+     "truth": "unfair",
+     "topics": [
+      "Urlaub"
+     ],
+     "why": "lange Ankündigungszeit",
+     "verdict": "no_basis",
+     "grounded": false,
+     "skipped_by_triage": false,
+     "cited": [],
+     "error": "OpenAIInvalidRequestError: Error code: 400 - {'error': {'message': 'Provider returned error', 'code': 400, 'metadata': {'raw': '{\"object\":\"error\",\"message\":\"Assistant message must have either content or tool_calls, but not none.\",\"type\":\"invalid_request_assistant_message\",\"param\":null,\"code\":\"3240\",\"raw_status_code\":400}', 'provider_name': 'Mistral', 'is_byok': False, 'previous_errors': [{'code': 400, 'message': 'Provider returned error', 'provider_name': 'Mistral', 'raw': '{\"object\":\"error\",\"message\":\"Assistant message must have either content or tool_calls, but not none.\",\"type\":\"invalid_request_assistant_message\",\"param\":null,\"code\":\"3240\",\"raw_status_code\":400}'}]}}, 'user_id': 'org_3B1VMJCiUczht4IoKzSQ2mRlyxs'}"
+    },
+    {
+     "id": "§ 7",
+     "heading": "Nebentätigkeit",
+     "truth": "valid",
+     "topics": [
+      "Vertragsstrafe/Wettbewerbsverbot"
+     ],
+     "why": "",
+     "verdict": "no_basis",
+     "grounded": false,
+     "skipped_by_triage": false,
+     "cited": [],
+     "error": "OpenAIInvalidRequestError: Error code: 400 - {'error': {'message': 'Provider returned error', 'code': 400, 'metadata': {'raw': '{\"object\":\"error\",\"message\":\"Assistant message must have either content or tool_calls, but not none.\",\"type\":\"invalid_request_assistant_message\",\"param\":null,\"code\":\"3240\",\"raw_status_code\":400}', 'provider_name': 'Mistral', 'is_byok': False, 'previous_errors': [{'code': 400, 'message': 'Provider returned error', 'provider_name': 'Mistral', 'raw': '{\"object\":\"error\",\"message\":\"Assistant message must have either content or tool_calls, but not none.\",\"type\":\"invalid_request_assistant_message\",\"param\":null,\"code\":\"3240\",\"raw_status_code\":400}'}]}}, 'user_id': 'org_3B1VMJCiUczht4IoKzSQ2mRlyxs'}"
+    },
+    {
+     "id": "§ 8",
+     "heading": "Verschwiegenheit",
+     "truth": "valid",
+     "topics": [
+      "Vertragsstrafe/Wettbewerbsverbot"
+     ],
+     "why": "",
+     "verdict": "no_basis",
+     "grounded": false,
+     "skipped_by_triage": false,
+     "cited": [],
+     "error": "OpenAIInvalidRequestError: Error code: 400 - {'error': {'message': 'Provider returned error', 'code': 400, 'metadata': {'raw': '{\"object\":\"error\",\"message\":\"Assistant message must have either content or tool_calls, but not none.\",\"type\":\"invalid_request_assistant_message\",\"param\":null,\"code\":\"3240\",\"raw_status_code\":400}', 'provider_name': 'Mistral', 'is_byok': False, 'previous_errors': [{'code': 400, 'message': 'Provider returned error', 'provider_name': 'Mistral', 'raw': '{\"object\":\"error\",\"message\":\"Assistant message must have either content or tool_calls, but not none.\",\"type\":\"invalid_request_assistant_message\",\"param\":null,\"code\":\"3240\",\"raw_status_code\":400}'}]}}, 'user_id': 'org_3B1VMJCiUczht4IoKzSQ2mRlyxs'}"
+    },
+    {
+     "id": "§ 9",
+     "heading": "Beendigung des Arbeitsverhältnisses",
+     "truth": "valid",
+     "topics": [
+      "Kündigung/Beendigung"
+     ],
+     "why": "",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BGB-622"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 10",
+     "heading": "Ausschlussfristen",
+     "truth": "unfair",
+     "topics": [
+      "Verjährung"
+     ],
+     "why": "Schriftform für erste geltendmachung inzwischen unzulässig",
+     "verdict": "questionable",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BGB-307",
+      "BGB-310",
+      "MiLoG-3"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 11",
+     "heading": "Schlussbestimmungen",
+     "truth": "valid",
+     "topics": [
+      "Sonstiges"
+     ],
+     "why": "",
+     "verdict": "no_basis",
+     "grounded": false,
+     "skipped_by_triage": false,
+     "cited": [],
+     "error": "OpenAIInvalidRequestError: Error code: 400 - {'error': {'message': 'Provider returned error', 'code': 400, 'metadata': {'raw': '{\"object\":\"error\",\"message\":\"Assistant message must have either content or tool_calls, but not none.\",\"type\":\"invalid_request_assistant_message\",\"param\":null,\"code\":\"3240\",\"raw_status_code\":400}', 'provider_name': 'Mistral', 'is_byok': False, 'previous_errors': [{'code': 400, 'message': 'Provider returned error', 'provider_name': 'Mistral', 'raw': '{\"object\":\"error\",\"message\":\"Assistant message must have either content or tool_calls, but not none.\",\"type\":\"invalid_request_assistant_message\",\"param\":null,\"code\":\"3240\",\"raw_status_code\":400}'}]}}, 'user_id': 'org_3B1VMJCiUczht4IoKzSQ2mRlyxs'}"
+    }
+   ],
+   "terms_added_after_leak_check": 1,
+   "triage": {
+    "contract_type": "employment",
+    "analyse_as": "employment",
+    "supported": true,
+    "descriptive": [],
+    "note": "The contract uses the terms 'Arbeitnehmer' and 'Arbeitgeber' and contains clauses on probation, working hours, remuneration, vacation, and termination that are characteristic of an employment contract (Arbeitsvertrag)."
+   },
+   "overall_verdict": "no_basis",
+   "overall_summary": "",
+   "calls": 62,
+   "tokens": 1077443,
+   "cost_usd": 0.8329,
+   "seconds": 226.7
+  },
+  {
+   "contract": "H09",
+   "sections_found": [
+    "Präambel",
+    "§ 1",
+    "§ 2",
+    "§ 3",
+    "§ 4",
+    "§ 5",
+    "§ 6",
+    "§ 7",
+    "§ 8",
+    "§ 9"
+   ],
+   "sections": [
+    {
+     "id": "§ 1",
+     "heading": "Tätigkeit und Arbeitsort",
+     "truth": "valid",
+     "topics": [
+      "Durchführung"
+     ],
+     "why": "",
+     "verdict": "compliant",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BGB-611a",
+      "GewO-106"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 2",
+     "heading": "Dienstreisen",
+     "truth": "valid",
+     "topics": [
+      "Leistungen",
+      "Vergütung"
+     ],
+     "why": "",
+     "verdict": "no_basis",
+     "grounded": false,
+     "skipped_by_triage": false,
+     "cited": [],
+     "error": "OpenAIInvalidRequestError: Error code: 400 - {'error': {'message': 'Provider returned error', 'code': 400, 'metadata': {'raw': '{\"object\":\"error\",\"message\":\"Assistant message must have either content or tool_calls, but not none.\",\"type\":\"invalid_request_assistant_message\",\"param\":null,\"code\":\"3240\",\"raw_status_code\":400}', 'provider_name': 'Mistral', 'is_byok': False, 'previous_errors': [{'code': 400, 'message': 'Provider returned error', 'provider_name': 'Mistral', 'raw': '{\"object\":\"error\",\"message\":\"Assistant message must have either content or tool_calls, but not none.\",\"type\":\"invalid_request_assistant_message\",\"param\":null,\"code\":\"3240\",\"raw_status_code\":400}'}]}}, 'user_id': 'org_3B1VMJCiUczht4IoKzSQ2mRlyxs'}"
+    },
+    {
+     "id": "§ 3",
+     "heading": "Vergütung",
+     "truth": "void",
+     "topics": [
+      "Sonstiges",
+      "Vergütung"
+     ],
+     "why": "Mindestlohn",
+     "verdict": "no_basis",
+     "grounded": false,
+     "skipped_by_triage": false,
+     "cited": [],
+     "error": "OpenAIInvalidRequestError: Error code: 400 - {'error': {'message': 'Provider returned error', 'code': 400, 'metadata': {'raw': '{\"object\":\"error\",\"message\":\"Assistant message must have either content or tool_calls, but not none.\",\"type\":\"invalid_request_assistant_message\",\"param\":null,\"code\":\"3240\",\"raw_status_code\":400}', 'provider_name': 'Mistral', 'is_byok': False, 'previous_errors': [{'code': 400, 'message': 'Provider returned error', 'provider_name': 'Mistral', 'raw': '{\"object\":\"error\",\"message\":\"Assistant message must have either content or tool_calls, but not none.\",\"type\":\"invalid_request_assistant_message\",\"param\":null,\"code\":\"3240\",\"raw_status_code\":400}'}]}}, 'user_id': 'org_3B1VMJCiUczht4IoKzSQ2mRlyxs'}"
+    },
+    {
+     "id": "§ 4",
+     "heading": "Urlaub",
+     "truth": "unfair",
+     "topics": [
+      "Urlaub"
+     ],
+     "why": "Einhaltung Mindesturlaub? Prüfung Umfang Wochenstunden",
+     "verdict": "likely_invalid",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BUrlG-13",
+      "BUrlG-3"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 5",
+     "heading": "Arbeitsverhinderung",
+     "truth": "void",
+     "topics": [
+      "Krankheit"
+     ],
+     "why": "Genauer Grund für Abwesenheit (Diagnose/Erkrankung) muss dem AG nicht mitgeteilt werden",
+     "verdict": "questionable",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BGB-307",
+      "EntgFG-5"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 6",
+     "heading": "Verschwiegenheit und Datenschutz",
+     "truth": "valid",
+     "topics": [
+      "Vertragsstrafe/Wettbewerbsverbot"
+     ],
+     "why": "",
+     "verdict": "no_basis",
+     "grounded": false,
+     "skipped_by_triage": false,
+     "cited": [],
+     "error": "OpenAIInvalidRequestError: Error code: 400 - {'error': {'message': 'Provider returned error', 'code': 400, 'metadata': {'raw': '{\"object\":\"error\",\"message\":\"Assistant message must have either content or tool_calls, but not none.\",\"type\":\"invalid_request_assistant_message\",\"param\":null,\"code\":\"3240\",\"raw_status_code\":400}', 'provider_name': 'Mistral', 'is_byok': False, 'previous_errors': [{'code': 400, 'message': 'Provider returned error', 'provider_name': 'Mistral', 'raw': '{\"object\":\"error\",\"message\":\"Assistant message must have either content or tool_calls, but not none.\",\"type\":\"invalid_request_assistant_message\",\"param\":null,\"code\":\"3240\",\"raw_status_code\":400}'}]}}, 'user_id': 'org_3B1VMJCiUczht4IoKzSQ2mRlyxs'}"
+    },
+    {
+     "id": "§ 7",
+     "heading": "Rechte an Arbeitsergebnissen",
+     "truth": "valid",
+     "topics": [
+      "Sonstiges"
+     ],
+     "why": "",
+     "verdict": "questionable",
+     "grounded": true,
+     "skipped_by_triage": false,
+     "cited": [
+      "BGB-307",
+      "BGB-310"
+     ],
+     "error": ""
+    },
+    {
+     "id": "§ 8",
+     "heading": "Beendigung des Arbeitsverhältnisses",
+     "truth": "valid",
+     "topics": [
+      "Kündigung/Beendigung"
+     ],
+     "why": "mehr als gesetzliche Regelung möglich",
+     "verdict": "no_basis",
+     "grounded": false,
+     "skipped_by_triage": false,
+     "cited": [],
+     "error": "OpenAIInvalidRequestError: Error code: 400 - {'error': {'message': 'Provider returned error', 'code': 400, 'metadata': {'raw': '{\"object\":\"error\",\"message\":\"Assistant message must have either content or tool_calls, but not none.\",\"type\":\"invalid_request_assistant_message\",\"param\":null,\"code\":\"3240\",\"raw_status_code\":400}', 'provider_name': 'Mistral', 'is_byok': False, 'previous_errors': [{'code': 400, 'message': 'Provider returned error', 'provider_name': 'Mistral', 'raw': '{\"object\":\"error\",\"message\":\"Assistant message must have either content or tool_calls, but not none.\",\"type\":\"invalid_request_assistant_message\",\"param\":null,\"code\":\"3240\",\"raw_status_code\":400}'}]}}, 'user_id': 'org_3B1VMJCiUczht4IoKzSQ2mRlyxs'}"
+    },
+    {
+     "id": "§ 9",
+     "heading": "Ausschlussfristen",
+     "truth": "void",
+     "topics": [
+      "Ausschlussfristen"
+     ],
+     "why": "Fehlt Textform statt Schriftform und nicht ausführlich genug aus Transparenzgründen",
+     "verdict": "no_basis",
+     "grounded": false,
+     "skipped_by_triage": false,
+     "cited": [],
+     "error": "stopped after 14 iterations"
+    }
+   ],
+   "terms_added_after_leak_check": 0,
+   "triage": {
+    "contract_type": "employment",
+    "analyse_as": "employment",
+    "supported": true,
+    "descriptive": [],
+    "note": "The clauses explicitly use the terms 'Arbeitnehmer' and 'Arbeitgeber' and regulate work duties, remuneration, vacation, confidentiality, and termination of the employment relationship, which identifies the document as an employment contract (Arbeitsvertrag)."
+   },
+   "overall_verdict": "no_basis",
+   "overall_summary": "",
+   "calls": 55,
+   "tokens": 1024960,
+   "cost_usd": 0.7714,
+   "seconds": 186.9
+  },
+  {
+   "contract": "H11",
+   "sections_found": [
+    "Präambel",
+    "§ 1",
+    "§ 2",
+    "§ 3",
+    "§ 4",
+    "§ 5",
+    "§ 6",
+    "§ 7",
+    "§ 8",
+    "§ 9",
+    "§ 10",
+    "§ 11",
+    "§ 12"
+   ],
+   "sections": [
+    {
+     "id": "§ 1",
+     "heading": "Tätigkeit und Arbeitsort",
+     "truth": "valid",
+     "topics": [
+      "Leistungen"
+     ],
+     "why": "",
+     "verdict": "no_basis",
+     "grounded": false,
+     "skipped_by_triage": false,
+     "cited": [],
+     "error": "BudgetExceeded: spending cap of 1.60 USD reached"
+    },
+    {
+     "id": "§ 2",
+     "heading": "Beginn des Arbeitsverhältnisses",
+     "truth": "void",
+     "topics": [
+      "Durchführung",
+      "Kündigung/Beendigung"
+     ],
+     "why": "außerordentliche Kündigung kann man nicht ausschließen.; Täglich möglich. 14 Tage ausreichend",
+     "verdict": "no_basis",
+     "grounded": false,
+     "skipped_by_triage": false,
+     "cited": [],
+     "error": "BudgetExceeded: spending cap of 1.60 USD reached"
+    },
+    {
+     "id": "§ 3",
+     "heading": "Arbeitszeit und Überstunden",
+     "truth": "void",
+     "topics": [
+      "Vergütung"
+     ],
+     "why": "Umfang von > 8 Stunden als abgegoltene Überstunden ist unzulässig. Hier vollständige Abgeltung. Darüber hinaus Zeiterfassung für alle nötig",
+     "verdict": "no_basis",
+     "grounded": false,
+     "skipped_by_triage": false,
+     "cited": [],
+     "error": "BudgetExceeded: spending cap of 1.60 USD reached"
+    },
+    {
+     "id": "§ 4",
+     "heading": "Vergütung",
+     "truth": "valid",
+     "topics": [
+      "Sonstiges",
+      "Vergütung"
+     ],
+     "why": "",
+     "verdict": "no_basis",
+     "grounded": false,
+     "skipped_by_triage": false,
+     "cited": [],
+     "error": "BudgetExceeded: spending cap of 1.60 USD reached"
+    },
+    {
+     "id": "§ 5",
+     "heading": "Pfändung und Abtretung",
+     "truth": "void",
+     "topics": [
+      "Pfändung/Abtretung"
+     ],
+     "why": "Pfändungs-/Abtretungsverbot seit 10/2021 nach § 308 Nr. 9 lit. a BGB in AGB ausgeschlossen",
+     "verdict": "no_basis",
+     "grounded": false,
+     "skipped_by_triage": false,
+     "cited": [],
+     "error": "BudgetExceeded: spending cap of 1.60 USD reached"
+    },
+    {
+     "id": "§ 6",
+     "heading": "Arbeitsverhinderung und Krankheit",
+     "truth": "void",
+     "topics": [
+      "Krankheit"
+     ],
+     "why": "Eingriff in Datenschutzrechte und Rückschluss auf Krankheit",
+     "verdict": "no_basis",
+     "grounded": false,
+     "skipped_by_triage": false,
+     "cited": [],
+     "error": "BudgetExceeded: spending cap of 1.60 USD reached"
+    },
+    {
+     "id": "§ 7",
+     "heading": "Urlaub",
+     "truth": "valid",
+     "topics": [
+      "Urlaub"
+     ],
+     "why": "",
+     "verdict": "no_basis",
+     "grounded": false,
+     "skipped_by_triage": false,
+     "cited": [],
+     "error": "BudgetExceeded: spending cap of 1.60 USD reached"
+    },
+    {
+     "id": "§ 8",
+     "heading": "Nebentätigkeit",
+     "truth": "valid",
+     "topics": [
+      "Vertragsstrafe/Wettbewerbsverbot"
+     ],
+     "why": "",
+     "verdict": "no_basis",
+     "grounded": false,
+     "skipped_by_triage": false,
+     "cited": [],
+     "error": "BudgetExceeded: spending cap of 1.60 USD reached"
+    },
+    {
+     "id": "§ 9",
+     "heading": "Verschwiegenheit",
+     "truth": "valid",
+     "topics": [
+      "Vertragsstrafe/Wettbewerbsverbot"
+     ],
+     "why": "",
+     "verdict": "no_basis",
+     "grounded": false,
+     "skipped_by_triage": false,
+     "cited": [],
+     "error": "BudgetExceeded: spending cap of 1.60 USD reached"
+    },
+    {
+     "id": "§ 10",
+     "heading": "Beendigung des Arbeitsverhältnisses",
+     "truth": "valid",
+     "topics": [
+      "Kündigung/Beendigung"
+     ],
+     "why": "Vertragliche Regelung hierzu möglich",
+     "verdict": "no_basis",
+     "grounded": false,
+     "skipped_by_triage": false,
+     "cited": [],
+     "error": "BudgetExceeded: spending cap of 1.60 USD reached"
+    },
+    {
+     "id": "§ 11",
+     "heading": "Ausschlussfristen",
+     "truth": "void",
+     "topics": [
+      "Ausschlussfristen"
+     ],
+     "why": "Schriftform statt Textform vorgesehen. Nicht mehr möglich aufgrund Rechtsprechungsänderung. Darüber hinaus müssen immer mind. 3+3 Monate sein. Kleiner 3 jeweils nicht möglich",
+     "verdict": "no_basis",
+     "grounded": false,
+     "skipped_by_triage": false,
+     "cited": [],
+     "error": "BudgetExceeded: spending cap of 1.60 USD reached"
+    },
+    {
+     "id": "§ 12",
+     "heading": "Sonstige Bestimmungen",
+     "truth": "valid",
+     "topics": [
+      "Sonstiges"
+     ],
+     "why": "",
+     "verdict": "no_basis",
+     "grounded": false,
+     "skipped_by_triage": false,
+     "cited": [],
+     "error": "BudgetExceeded: spending cap of 1.60 USD reached"
+    }
+   ],
+   "terms_added_after_leak_check": 0,
+   "triage": {
+    "contract_type": "tenancy",
+    "analyse_as": "tenancy",
+    "supported": true,
+    "descriptive": [],
+    "note": "Planning step failed (BudgetExceeded); every selected clause is checked."
+   },
+   "overall_verdict": "",
+   "overall_summary": "",
+   "calls": 0,
+   "tokens": 0,
+   "cost_usd": 0.0,
+   "seconds": 0.2
+  }
+ ]
+}

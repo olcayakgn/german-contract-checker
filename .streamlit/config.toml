@@ -1,0 +1,51 @@
+# Streamlit hardening for a local, single-user tool.
+[server]
+address = "localhost"          # never bind to the network; the app has no authentication
+port = 8501
+maxUploadSize = 25             # MB; see contract_checker/safety/limits.py
+enableXsrfProtection = true
+enableCORS = false
+headless = false
+
+[browser]
+gatherUsageStats = false
+
+[client]
+showErrorDetails = "stacktrace"
+toolbarMode = "minimal"
+
+# Look: a sober palette (deep green on off-white) for a legal tool, with a dark sidebar.
+# Fonts are Streamlit's bundled ones on purpose: loading web fonts would be a network
+# request from an app whose promise is that it works locally.
+[theme]
+primaryColor = "#1f5f4a"
+baseRadius = "0.6rem"
+buttonRadius = "0.6rem"
+headingFontWeights = [650, 620, 600]
+headingFontSizes = ["2rem", "1.45rem", "1.15rem"]
+showWidgetBorder = true
+metricValueFontSize = "1.5rem"
+showSidebarBorder = false
+
+[theme.light]
+backgroundColor = "#f7f8f6"
+secondaryBackgroundColor = "#eceeeb"
+textColor = "#1b2420"
+borderColor = "#d9dedb"
+linkColor = "#1f5f4a"
+
+[theme.dark]
+primaryColor = "#6fc7a4"
+backgroundColor = "#111613"
+secondaryBackgroundColor = "#1b221e"
+textColor = "#e6ebe7"
+borderColor = "#2c3530"
+linkColor = "#7fd1b0"
+
+[theme.sidebar]
+backgroundColor = "#14261f"
+secondaryBackgroundColor = "#1d352b"
+textColor = "#e9efeb"
+primaryColor = "#7fd1b0"
+borderColor = "#2f4a3e"
+linkColor = "#9fe0c4"

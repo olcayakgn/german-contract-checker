@@ -1,0 +1,1068 @@
+[
+ {
+  "contract_id": "H01",
+  "employer": {
+   "name": "Spreewerk Medizintechnik GmbH",
+   "address": "Friedrichstraße 88, 10117 Berlin",
+   "represented_by": "Katrin Hellwig"
+  },
+  "employee": {
+   "name": "Jonas Reimann",
+   "address": "Lindenweg 7, 12055 Berlin",
+   "born": "17.09.1988"
+  },
+  "city": "Berlin",
+  "date": "02.12.2026",
+  "sections": [
+   {
+    "heading": "Vertragsbeginn und Dauer",
+    "clauses": [
+     772,
+     123
+    ]
+   },
+   {
+    "heading": "Tätigkeit und Aufgabengebiet",
+    "clauses": [
+     431
+    ]
+   },
+   {
+    "heading": "Arbeitszeit",
+    "clauses": [
+     863
+    ]
+   },
+   {
+    "heading": "Vergütung",
+    "clauses": [
+     395,
+     506,
+     125
+    ]
+   },
+   {
+    "heading": "Sonstige Leistungen",
+    "clauses": [
+     177
+    ]
+   },
+   {
+    "heading": "Urlaub",
+    "clauses": [
+     585
+    ]
+   },
+   {
+    "heading": "Arbeitsverhinderung und Krankheit",
+    "clauses": [
+     35,
+     809
+    ]
+   },
+   {
+    "heading": "Verschwiegenheit",
+    "clauses": [
+     888
+    ]
+   },
+   {
+    "heading": "Beendigung des Arbeitsverhältnisses",
+    "clauses": [
+     818
+    ]
+   },
+   {
+    "heading": "Ausschlussfristen",
+    "clauses": [
+     197
+    ]
+   },
+   {
+    "heading": "Schlussbestimmungen",
+    "clauses": [
+     630
+    ]
+   }
+  ]
+ },
+ {
+  "contract_id": "H02",
+  "employer": {
+   "name": "Rheinland Präzisionstechnik GmbH",
+   "address": "Industriestraße 14, 40545 Düsseldorf",
+   "represented_by": "Katharina Vogt"
+  },
+  "employee": {
+   "name": "Tobias Winkler",
+   "address": "Ahornweg 7, 04103 Leipzig",
+   "born": "22.11.1988"
+  },
+  "city": "Düsseldorf",
+  "date": "15.01.2026",
+  "sections": [
+   {
+    "heading": "Tätigkeit und Aufgabengebiet",
+    "clauses": [
+     328
+    ]
+   },
+   {
+    "heading": "Arbeitszeit",
+    "clauses": [
+     403
+    ]
+   },
+   {
+    "heading": "Vergütung",
+    "clauses": [
+     770,
+     26
+    ]
+   },
+   {
+    "heading": "Urlaub",
+    "clauses": [
+     865,
+     221,
+     210
+    ]
+   },
+   {
+    "heading": "Arbeitsverhinderung und Krankheit",
+    "clauses": [
+     121
+    ]
+   },
+   {
+    "heading": "Beendigung des Arbeitsverhältnisses",
+    "clauses": [
+     460
+    ]
+   },
+   {
+    "heading": "Verschwiegenheit und Herausgabe",
+    "clauses": [
+     715,
+     225
+    ]
+   },
+   {
+    "heading": "Arbeitsergebnisse",
+    "clauses": [
+     619
+    ]
+   },
+   {
+    "heading": "Arbeitsschutz",
+    "clauses": [
+     869
+    ]
+   },
+   {
+    "heading": "Schlussbestimmungen",
+    "clauses": [
+     588,
+     156
+    ]
+   }
+  ]
+ },
+ {
+  "contract_id": "H03",
+  "employer": {
+   "name": "Rheinland Logistik GmbH",
+   "address": "Industriestraße 14, 50667 Köln",
+   "represented_by": "Thomas Vogt"
+  },
+  "employee": {
+   "name": "Lena Brandt",
+   "address": "Musterweg 7, 50825 Köln",
+   "born": "12.03.1988"
+  },
+  "city": "Köln",
+  "date": "16.09.2026",
+  "sections": [
+   {
+    "heading": "Beginn und Tätigkeit",
+    "clauses": [
+     126,
+     309
+    ]
+   },
+   {
+    "heading": "Dienstort und Einsatz",
+    "clauses": [
+     325
+    ]
+   },
+   {
+    "heading": "Arbeitszeit",
+    "clauses": [
+     96
+    ]
+   },
+   {
+    "heading": "Vergütung",
+    "clauses": [
+     620,
+     798,
+     763
+    ]
+   },
+   {
+    "heading": "Arbeitsverhinderung und Krankheit",
+    "clauses": [
+     484
+    ]
+   },
+   {
+    "heading": "Nebentätigkeit",
+    "clauses": [
+     415
+    ]
+   },
+   {
+    "heading": "Vertragsstrafe",
+    "clauses": [
+     773
+    ]
+   },
+   {
+    "heading": "Verschwiegenheit und Datenschutz",
+    "clauses": [
+     689,
+     766
+    ]
+   },
+   {
+    "heading": "Pflichten und Arbeitsmittel",
+    "clauses": [
+     871,
+     241
+    ]
+   },
+   {
+    "heading": "Beendigung des Arbeitsverhältnisses",
+    "clauses": [
+     780
+    ]
+   },
+   {
+    "heading": "Form",
+    "clauses": [
+     848
+    ]
+   },
+   {
+    "heading": "Ausschlussfristen",
+    "clauses": [
+     199
+    ]
+   },
+   {
+    "heading": "Schlussbestimmungen",
+    "clauses": [
+     616
+    ]
+   }
+  ]
+ },
+ {
+  "contract_id": "H04",
+  "employer": {
+   "name": "Nordhafen Logistik GmbH",
+   "address": "Hafenstraße 31, 20457 Hamburg",
+   "represented_by": "Michael Sander"
+  },
+  "employee": {
+   "name": "Lena Vogt",
+   "address": "Eppendorfer Weg 22, 20259 Hamburg",
+   "born": "02.07.1994"
+  },
+  "city": "Hamburg",
+  "date": "09.12.2026",
+  "sections": [
+   {
+    "heading": "Tätigkeit und Aufgabengebiet",
+    "clauses": [
+     525,
+     501
+    ]
+   },
+   {
+    "heading": "Arbeitszeit",
+    "clauses": [
+     698
+    ]
+   },
+   {
+    "heading": "Vergütung",
+    "clauses": [
+     607,
+     447,
+     503
+    ]
+   },
+   {
+    "heading": "Fahrtkostenerstattung",
+    "clauses": [
+     300
+    ]
+   },
+   {
+    "heading": "Urlaub",
+    "clauses": [
+     50
+    ]
+   },
+   {
+    "heading": "Arbeitsverhinderung und Krankheit",
+    "clauses": [
+     785
+    ]
+   },
+   {
+    "heading": "Wettbewerbsbeschränkung",
+    "clauses": [
+     831
+    ]
+   },
+   {
+    "heading": "Verschwiegenheit",
+    "clauses": [
+     255
+    ]
+   },
+   {
+    "heading": "Beendigung des Arbeitsverhältnisses",
+    "clauses": [
+     422,
+     393,
+     504
+    ]
+   },
+   {
+    "heading": "Ausschlussfristen",
+    "clauses": [
+     546
+    ]
+   },
+   {
+    "heading": "Schlussbestimmungen",
+    "clauses": [
+     363,
+     866
+    ]
+   }
+  ]
+ },
+ {
+  "contract_id": "H05",
+  "employer": {
+   "name": "Elbtal Getränkevertrieb GmbH",
+   "address": "Am Speicher 3, 21073 Hamburg",
+   "represented_by": "Sabine Roth"
+  },
+  "employee": {
+   "name": "Julia Brenner",
+   "address": "Eichenstraße 9, 24103 Kiel",
+   "born": "03.07.1985"
+  },
+  "city": "Hamburg",
+  "date": "09.03.2026",
+  "sections": [
+   {
+    "heading": "Tätigkeit und Aufgabengebiet",
+    "clauses": [
+     451
+    ]
+   },
+   {
+    "heading": "Mitteilungspflichten",
+    "clauses": [
+     426
+    ]
+   },
+   {
+    "heading": "Probezeit und Kündigung",
+    "clauses": [
+     645,
+     644
+    ]
+   },
+   {
+    "heading": "Arbeitszeit",
+    "clauses": [
+     693,
+     467
+    ]
+   },
+   {
+    "heading": "Vergütung",
+    "clauses": [
+     444,
+     380,
+     182
+    ]
+   },
+   {
+    "heading": "Arbeitsverhinderung und Krankheit",
+    "clauses": [
+     609,
+     833
+    ]
+   },
+   {
+    "heading": "Urlaub",
+    "clauses": [
+     681
+    ]
+   },
+   {
+    "heading": "Vertragsstrafe",
+    "clauses": [
+     661
+    ]
+   },
+   {
+    "heading": "Verschwiegenheit",
+    "clauses": [
+     769
+    ]
+   },
+   {
+    "heading": "Arbeitsergebnisse",
+    "clauses": [
+     767
+    ]
+   },
+   {
+    "heading": "Aufrechnung und Abtretung",
+    "clauses": [
+     759
+    ]
+   }
+  ]
+ },
+ {
+  "contract_id": "H06",
+  "employer": {
+   "name": "Alpenlicht Kinotechnik GmbH",
+   "address": "Isarstraße 22, 80469 München",
+   "represented_by": "Sabine Hartmann"
+  },
+  "employee": {
+   "name": "Jonas Weidinger",
+   "address": "Schwabinger Weg 9, 80802 München",
+   "born": "27.06.1991"
+  },
+  "city": "München",
+  "date": "02.10.2026",
+  "sections": [
+   {
+    "heading": "Tätigkeit und Dienstort",
+    "clauses": [
+     688
+    ]
+   },
+   {
+    "heading": "Arbeitszeit und Überstunden",
+    "clauses": [
+     473,
+     587
+    ]
+   },
+   {
+    "heading": "Vergütung",
+    "clauses": [
+     80
+    ]
+   },
+   {
+    "heading": "Urlaub",
+    "clauses": [
+     92
+    ]
+   },
+   {
+    "heading": "Arbeitsverhinderung und Krankheit",
+    "clauses": [
+     440,
+     361
+    ]
+   },
+   {
+    "heading": "Vertragsstrafe",
+    "clauses": [
+     496
+    ]
+   },
+   {
+    "heading": "Verschwiegenheit und Datenschutz",
+    "clauses": [
+     668,
+     143
+    ]
+   },
+   {
+    "heading": "Arbeitsergebnisse und Arbeitsmittel",
+    "clauses": [
+     586,
+     459
+    ]
+   },
+   {
+    "heading": "Beendigung des Arbeitsverhältnisses",
+    "clauses": [
+     589,
+     108,
+     27
+    ]
+   },
+   {
+    "heading": "Ausschlussfristen",
+    "clauses": [
+     663
+    ]
+   },
+   {
+    "heading": "Schlussbestimmungen",
+    "clauses": [
+     745
+    ]
+   }
+  ]
+ },
+ {
+  "contract_id": "H07",
+  "employer": {
+   "name": "Frankenlicht Verlagsservice GmbH",
+   "address": "Königstraße 45, 90402 Nürnberg",
+   "represented_by": "Petra Lindner"
+  },
+  "employee": {
+   "name": "Tobias Krämer",
+   "address": "Gartenstraße 9, 90409 Nürnberg",
+   "born": "21.03.1986"
+  },
+  "city": "Nürnberg",
+  "date": "15.12.2026",
+  "sections": [
+   {
+    "heading": "Tätigkeit und Aufgabengebiet",
+    "clauses": [
+     736
+    ]
+   },
+   {
+    "heading": "Arbeitszeit",
+    "clauses": [
+     362
+    ]
+   },
+   {
+    "heading": "Überstunden",
+    "clauses": [
+     534
+    ]
+   },
+   {
+    "heading": "Vergütung",
+    "clauses": [
+     793
+    ]
+   },
+   {
+    "heading": "Sonderzahlungen",
+    "clauses": [
+     110
+    ]
+   },
+   {
+    "heading": "Urlaub",
+    "clauses": [
+     764
+    ]
+   },
+   {
+    "heading": "Arbeitsverhinderung und Krankheit",
+    "clauses": [
+     489,
+     875
+    ]
+   },
+   {
+    "heading": "Freistellung bei Erkrankung eines Kindes",
+    "clauses": [
+     183
+    ]
+   },
+   {
+    "heading": "Verschwiegenheit",
+    "clauses": [
+     536,
+     253
+    ]
+   },
+   {
+    "heading": "Arbeitsergebnisse und Erfindungen",
+    "clauses": [
+     387
+    ]
+   },
+   {
+    "heading": "Beendigung des Arbeitsverhältnisses",
+    "clauses": [
+     765
+    ]
+   },
+   {
+    "heading": "Ausschlussfristen",
+    "clauses": [
+     334
+    ]
+   }
+  ]
+ },
+ {
+  "contract_id": "H08",
+  "employer": {
+   "name": "Rheinpfad Consulting GmbH",
+   "address": "Hohe Straße 40, 50667 Köln",
+   "represented_by": "Anton Scheller"
+  },
+  "employee": {
+   "name": "Miriam Lorenz",
+   "address": "Bismarckweg 5, 53113 Bonn",
+   "born": "11.09.1991"
+  },
+  "city": "Köln",
+  "date": "21.06.2026",
+  "sections": [
+   {
+    "heading": "Tätigkeit und Beginn",
+    "clauses": [
+     491
+    ]
+   },
+   {
+    "heading": "Arbeitszeit",
+    "clauses": [
+     723
+    ]
+   },
+   {
+    "heading": "Vergütung",
+    "clauses": [
+     133
+    ]
+   },
+   {
+    "heading": "Arbeitsmittel und Reisekosten",
+    "clauses": [
+     674,
+     3
+    ]
+   },
+   {
+    "heading": "Arbeitsverhinderung und Krankheit",
+    "clauses": [
+     420,
+     853
+    ]
+   },
+   {
+    "heading": "Urlaub",
+    "clauses": [
+     592
+    ]
+   },
+   {
+    "heading": "Nebentätigkeit",
+    "clauses": [
+     700
+    ]
+   },
+   {
+    "heading": "Verschwiegenheit",
+    "clauses": [
+     859
+    ]
+   },
+   {
+    "heading": "Beendigung des Arbeitsverhältnisses",
+    "clauses": [
+     374
+    ]
+   },
+   {
+    "heading": "Ausschlussfristen",
+    "clauses": [
+     855
+    ]
+   },
+   {
+    "heading": "Schlussbestimmungen",
+    "clauses": [
+     316,
+     718
+    ]
+   }
+  ]
+ },
+ {
+  "contract_id": "H09",
+  "employer": {
+   "name": "Spreewerk Fördertechnik GmbH",
+   "address": "Gewerbering 41, 12459 Berlin",
+   "represented_by": "Dr. Martin Kessler"
+  },
+  "employee": {
+   "name": "Elif Aydin",
+   "address": "Köpenicker Allee 18, 10318 Berlin",
+   "born": "05.09.1985"
+  },
+  "city": "Berlin",
+  "date": "09.12.2026",
+  "sections": [
+   {
+    "heading": "Tätigkeit und Arbeitsort",
+    "clauses": [
+     651,
+     98
+    ]
+   },
+   {
+    "heading": "Dienstreisen",
+    "clauses": [
+     355,
+     195
+    ]
+   },
+   {
+    "heading": "Vergütung",
+    "clauses": [
+     218,
+     140,
+     858
+    ]
+   },
+   {
+    "heading": "Urlaub",
+    "clauses": [
+     356
+    ]
+   },
+   {
+    "heading": "Arbeitsverhinderung",
+    "clauses": [
+     326
+    ]
+   },
+   {
+    "heading": "Verschwiegenheit und Datenschutz",
+    "clauses": [
+     610,
+     320
+    ]
+   },
+   {
+    "heading": "Rechte an Arbeitsergebnissen",
+    "clauses": [
+     726
+    ]
+   },
+   {
+    "heading": "Beendigung des Arbeitsverhältnisses",
+    "clauses": [
+     649,
+     302,
+     781
+    ]
+   },
+   {
+    "heading": "Ausschlussfristen",
+    "clauses": [
+     254
+    ]
+   }
+  ]
+ },
+ {
+  "contract_id": "H10",
+  "employer": {
+   "name": "Aurum Veranstaltungstechnik GmbH",
+   "address": "Am Messeplatz 3, 50679 Köln",
+   "represented_by": "Markus Feldmann"
+  },
+  "employee": {
+   "name": "Yasmin Adler",
+   "address": "Kastanienallee 16, 50733 Köln",
+   "born": "30.05.1991"
+  },
+  "city": "Köln",
+  "date": "11.12.2026",
+  "sections": [
+   {
+    "heading": "Beginn und Dauer des Arbeitsverhältnisses",
+    "clauses": [
+     631,
+     671
+    ]
+   },
+   {
+    "heading": "Tätigkeit und Aufgabengebiet",
+    "clauses": [
+     625
+    ]
+   },
+   {
+    "heading": "Arbeitszeit und Mehrarbeit",
+    "clauses": [
+     757
+    ]
+   },
+   {
+    "heading": "Vergütung",
+    "clauses": [
+     561,
+     313,
+     410
+    ]
+   },
+   {
+    "heading": "Urlaub",
+    "clauses": [
+     716
+    ]
+   },
+   {
+    "heading": "Arbeitsverhinderung und Krankheit",
+    "clauses": [
+     605
+    ]
+   },
+   {
+    "heading": "Nebentätigkeit",
+    "clauses": [
+     345
+    ]
+   },
+   {
+    "heading": "Verschwiegenheit, Arbeitsergebnisse und Verhaltensregeln",
+    "clauses": [
+     741,
+     599,
+     344
+    ]
+   },
+   {
+    "heading": "Beendigung des Arbeitsverhältnisses",
+    "clauses": [
+     164,
+     449
+    ]
+   },
+   {
+    "heading": "Ausschlussfristen",
+    "clauses": [
+     494
+    ]
+   },
+   {
+    "heading": "Schlussbestimmungen",
+    "clauses": [
+     33,
+     216,
+     59
+    ]
+   }
+  ]
+ },
+ {
+  "contract_id": "H11",
+  "employer": {
+   "name": "Schnellräum Haushaltsservice GmbH",
+   "address": "Gewerbering 18, 90408 Nürnberg",
+   "represented_by": "Gerda Mühlbauer"
+  },
+  "employee": {
+   "name": "Dennis Ackermann",
+   "address": "Feldweg 11, 86150 Augsburg",
+   "born": "07.05.1983"
+  },
+  "city": "Nürnberg",
+  "date": "30.09.2026",
+  "sections": [
+   {
+    "heading": "Tätigkeit und Arbeitsort",
+    "clauses": [
+     116,
+     319
+    ]
+   },
+   {
+    "heading": "Beginn des Arbeitsverhältnisses",
+    "clauses": [
+     379,
+     814
+    ]
+   },
+   {
+    "heading": "Arbeitszeit und Überstunden",
+    "clauses": [
+     713
+    ]
+   },
+   {
+    "heading": "Vergütung",
+    "clauses": [
+     733,
+     152,
+     678
+    ]
+   },
+   {
+    "heading": "Pfändung und Abtretung",
+    "clauses": [
+     337
+    ]
+   },
+   {
+    "heading": "Arbeitsverhinderung und Krankheit",
+    "clauses": [
+     562,
+     281
+    ]
+   },
+   {
+    "heading": "Urlaub",
+    "clauses": [
+     223
+    ]
+   },
+   {
+    "heading": "Nebentätigkeit",
+    "clauses": [
+     744
+    ]
+   },
+   {
+    "heading": "Verschwiegenheit",
+    "clauses": [
+     819
+    ]
+   },
+   {
+    "heading": "Beendigung des Arbeitsverhältnisses",
+    "clauses": [
+     805,
+     760
+    ]
+   },
+   {
+    "heading": "Ausschlussfristen",
+    "clauses": [
+     790
+    ]
+   },
+   {
+    "heading": "Sonstige Bestimmungen",
+    "clauses": [
+     572
+    ]
+   }
+  ]
+ },
+ {
+  "contract_id": "H12",
+  "employer": {
+   "name": "Neckarhütte Automation GmbH",
+   "address": "Ludwigstraße 58, 70176 Stuttgart",
+   "represented_by": "Julia Sommerfeld"
+  },
+  "employee": {
+   "name": "Robert Keller",
+   "address": "Bebelstraße 12, 71634 Ludwigsburg",
+   "born": "19.04.1979"
+  },
+  "city": "Stuttgart",
+  "date": "16.12.2026",
+  "sections": [
+   {
+    "heading": "Tätigkeit und Beginn des Arbeitsverhältnisses",
+    "clauses": [
+     382,
+     623,
+     423
+    ]
+   },
+   {
+    "heading": "Arbeitszeit",
+    "clauses": [
+     122
+    ]
+   },
+   {
+    "heading": "Vergütung",
+    "clauses": [
+     480,
+     763
+    ]
+   },
+   {
+    "heading": "Reisekosten und Aufwendungen",
+    "clauses": [
+     272
+    ]
+   },
+   {
+    "heading": "Abtretung und Pfändung von Vergütungsansprüchen",
+    "clauses": [
+     826
+    ]
+   },
+   {
+    "heading": "Vertragsstrafe und Nebenbeschäftigung",
+    "clauses": [
+     53,
+     378
+    ]
+   },
+   {
+    "heading": "Pflichten, Arbeitsmittel und Datenschutz",
+    "clauses": [
+     575,
+     721,
+     352
+    ]
+   },
+   {
+    "heading": "Haftung",
+    "clauses": [
+     37
+    ]
+   },
+   {
+    "heading": "Beendigung des Arbeitsverhältnisses",
+    "clauses": [
+     94,
+     70
+    ]
+   },
+   {
+    "heading": "Verjährung",
+    "clauses": [
+     147
+    ]
+   },
+   {
+    "heading": "Form",
+    "clauses": [
+     247
+    ]
+   }
+  ]
+ }
+]
